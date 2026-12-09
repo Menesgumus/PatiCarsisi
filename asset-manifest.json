@@ -1,0 +1,293 @@
+{
+  "version": 1,
+  "notes": "All image files are crops from prior generated artwork; no runtime text or game effects are specified by images. White/cream background is retained. The card fronts have decorative names and symbols; use portraits for compact UI. Only cafe has five level images. No other assets are fabricated.",
+  "assets": [
+    {
+      "path": "public/assets/characters/tarcin.webp",
+      "width": 401,
+      "height": 537,
+      "category": "card",
+      "source": "masalsı_kedi_karakter_kartları.png"
+    },
+    {
+      "path": "public/assets/characters/portraits/tarcin.webp",
+      "width": 364,
+      "height": 302,
+      "category": "portrait",
+      "source": "masalsı_kedi_karakter_kartları.png"
+    },
+    {
+      "path": "public/assets/characters/pamuk.webp",
+      "width": 407,
+      "height": 537,
+      "category": "card",
+      "source": "masalsı_kedi_karakter_kartları.png"
+    },
+    {
+      "path": "public/assets/characters/portraits/pamuk.webp",
+      "width": 369,
+      "height": 302,
+      "category": "portrait",
+      "source": "masalsı_kedi_karakter_kartları.png"
+    },
+    {
+      "path": "public/assets/characters/zeytin.webp",
+      "width": 402,
+      "height": 537,
+      "category": "card",
+      "source": "masalsı_kedi_karakter_kartları.png"
+    },
+    {
+      "path": "public/assets/characters/portraits/zeytin.webp",
+      "width": 365,
+      "height": 302,
+      "category": "portrait",
+      "source": "masalsı_kedi_karakter_kartları.png"
+    },
+    {
+      "path": "public/assets/characters/misket.webp",
+      "width": 401,
+      "height": 545,
+      "category": "card",
+      "source": "masalsı_kedi_karakter_kartları.png"
+    },
+    {
+      "path": "public/assets/characters/portraits/misket.webp",
+      "width": 364,
+      "height": 302,
+      "category": "portrait",
+      "source": "masalsı_kedi_karakter_kartları.png"
+    },
+    {
+      "path": "public/assets/characters/karamel.webp",
+      "width": 407,
+      "height": 545,
+      "category": "card",
+      "source": "masalsı_kedi_karakter_kartları.png"
+    },
+    {
+      "path": "public/assets/characters/portraits/karamel.webp",
+      "width": 369,
+      "height": 302,
+      "category": "portrait",
+      "source": "masalsı_kedi_karakter_kartları.png"
+    },
+    {
+      "path": "public/assets/characters/gece.webp",
+      "width": 402,
+      "height": 545,
+      "category": "card",
+      "source": "masalsı_kedi_karakter_kartları.png"
+    },
+    {
+      "path": "public/assets/characters/portraits/gece.webp",
+      "width": 365,
+      "height": 302,
+      "category": "portrait",
+      "source": "masalsı_kedi_karakter_kartları.png"
+    },
+    {
+      "path": "public/assets/businesses/pati-kafe.webp",
+      "width": 401,
+      "height": 537,
+      "category": "card",
+      "source": "sevimli_kedi_dükkânları_kartları.png"
+    },
+    {
+      "path": "public/assets/businesses/portraits/pati-kafe.webp",
+      "width": 364,
+      "height": 302,
+      "category": "portrait",
+      "source": "sevimli_kedi_dükkânları_kartları.png"
+    },
+    {
+      "path": "public/assets/businesses/miyav-pastanesi.webp",
+      "width": 407,
+      "height": 537,
+      "category": "card",
+      "source": "sevimli_kedi_dükkânları_kartları.png"
+    },
+    {
+      "path": "public/assets/businesses/portraits/miyav-pastanesi.webp",
+      "width": 369,
+      "height": 302,
+      "category": "portrait",
+      "source": "sevimli_kedi_dükkânları_kartları.png"
+    },
+    {
+      "path": "public/assets/businesses/cicekli-pati.webp",
+      "width": 402,
+      "height": 537,
+      "category": "card",
+      "source": "sevimli_kedi_dükkânları_kartları.png"
+    },
+    {
+      "path": "public/assets/businesses/portraits/cicekli-pati.webp",
+      "width": 365,
+      "height": 302,
+      "category": "portrait",
+      "source": "sevimli_kedi_dükkânları_kartları.png"
+    },
+    {
+      "path": "public/assets/businesses/minik-kitapci.webp",
+      "width": 401,
+      "height": 545,
+      "category": "card",
+      "source": "sevimli_kedi_dükkânları_kartları.png"
+    },
+    {
+      "path": "public/assets/businesses/portraits/minik-kitapci.webp",
+      "width": 364,
+      "height": 302,
+      "category": "portrait",
+      "source": "sevimli_kedi_dükkânları_kartları.png"
+    },
+    {
+      "path": "public/assets/businesses/balikci-tezgahi.webp",
+      "width": 407,
+      "height": 545,
+      "category": "card",
+      "source": "sevimli_kedi_dükkânları_kartları.png"
+    },
+    {
+      "path": "public/assets/businesses/portraits/balikci-tezgahi.webp",
+      "width": 369,
+      "height": 302,
+      "category": "portrait",
+      "source": "sevimli_kedi_dükkânları_kartları.png"
+    },
+    {
+      "path": "public/assets/businesses/pati-butik.webp",
+      "width": 402,
+      "height": 545,
+      "category": "card",
+      "source": "sevimli_kedi_dükkânları_kartları.png"
+    },
+    {
+      "path": "public/assets/businesses/portraits/pati-butik.webp",
+      "width": 365,
+      "height": 302,
+      "category": "portrait",
+      "source": "sevimli_kedi_dükkânları_kartları.png"
+    },
+    {
+      "path": "public/assets/board/board-center.webp",
+      "width": 726,
+      "height": 695,
+      "category": "board-center",
+      "source": "pati_çarşısı_renkli_pazar_meydanı.png"
+    },
+    {
+      "path": "public/assets/businesses/levels/pati-kafe/level-1.webp",
+      "width": 220,
+      "height": 192,
+      "category": "cafe-level",
+      "source": "a_clean_colorful_high_quality_cartoon_game_asset.png"
+    },
+    {
+      "path": "public/assets/businesses/levels/pati-kafe/level-2.webp",
+      "width": 224,
+      "height": 216,
+      "category": "cafe-level",
+      "source": "a_clean_colorful_high_quality_cartoon_game_asset.png"
+    },
+    {
+      "path": "public/assets/businesses/levels/pati-kafe/level-3.webp",
+      "width": 252,
+      "height": 231,
+      "category": "cafe-level",
+      "source": "a_clean_colorful_high_quality_cartoon_game_asset.png"
+    },
+    {
+      "path": "public/assets/businesses/levels/pati-kafe/level-4.webp",
+      "width": 291,
+      "height": 234,
+      "category": "cafe-level",
+      "source": "a_clean_colorful_high_quality_cartoon_game_asset.png"
+    },
+    {
+      "path": "public/assets/businesses/levels/pati-kafe/level-5.webp",
+      "width": 326,
+      "height": 248,
+      "category": "cafe-level",
+      "source": "a_clean_colorful_high_quality_cartoon_game_asset.png"
+    },
+    {
+      "path": "public/assets/businesses/interiors/generic-shop.webp",
+      "width": 473,
+      "height": 236,
+      "category": "interior",
+      "source": "a_detailed_illustrated_game_asset_sheet_in_a_warm.png"
+    },
+    {
+      "path": "public/assets/businesses/interiors/pati-kafe.webp",
+      "width": 473,
+      "height": 236,
+      "category": "interior",
+      "source": "a_detailed_illustrated_game_asset_sheet_in_a_warm.png"
+    },
+    {
+      "path": "public/assets/items/sans-tilsimi.webp",
+      "width": 142,
+      "height": 166,
+      "category": "item",
+      "source": "a_detailed_illustrated_game_asset_sheet_in_a_warm.png"
+    },
+    {
+      "path": "public/assets/items/indirim-kuponu.webp",
+      "width": 118,
+      "height": 97,
+      "category": "item",
+      "source": "a_clean_colorful_high_quality_cartoon_game_asset.png"
+    },
+    {
+      "path": "public/assets/tokens/pril.webp",
+      "width": 107,
+      "height": 118,
+      "category": "token",
+      "source": "a_detailed_illustrated_game_asset_sheet_in_a_warm.png"
+    },
+    {
+      "path": "public/assets/tokens/mones.webp",
+      "width": 109,
+      "height": 118,
+      "category": "token",
+      "source": "a_detailed_illustrated_game_asset_sheet_in_a_warm.png"
+    },
+    {
+      "path": "public/assets/icons/coins.webp",
+      "width": 174,
+      "height": 112,
+      "category": "icon",
+      "source": "a_detailed_illustrated_game_asset_sheet_in_a_warm.png"
+    },
+    {
+      "path": "public/assets/icons/trophy.webp",
+      "width": 133,
+      "height": 116,
+      "category": "icon",
+      "source": "a_detailed_illustrated_game_asset_sheet_in_a_warm.png"
+    },
+    {
+      "path": "public/assets/icons/dice-pair.webp",
+      "width": 274,
+      "height": 171,
+      "category": "icon",
+      "source": "a_detailed_illustrated_game_asset_sheet_in_a_warm.png"
+    },
+    {
+      "path": "public/assets/cards/chance-back.webp",
+      "width": 140,
+      "height": 168,
+      "category": "card-back",
+      "source": "a_detailed_illustrated_game_asset_sheet_in_a_warm.png"
+    },
+    {
+      "path": "public/assets/cards/reward-back.webp",
+      "width": 137,
+      "height": 168,
+      "category": "card-back",
+      "source": "a_detailed_illustrated_game_asset_sheet_in_a_warm.png"
+    }
+  ]
+}

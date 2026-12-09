@@ -1,0 +1,2698 @@
+{
+  "manifestVersion": "1.0.0",
+  "generatedAt": "2026-12-01",
+  "summary": {
+    "existingWebpCount": 162,
+    "existingActiveInUiCount": 162,
+    "existingStandbyCount": 0,
+    "missingCoreCount": 0,
+    "missingOptionalCount": 11,
+    "missingCoreBreakdown": {
+      "businessLevelsRemaining": 0,
+      "businessLevelsCompletedPhase6A": 25,
+      "itemsRemaining": 0,
+      "itemsCompletedPhase6B": 18,
+      "upgradesRemaining": 0,
+      "upgradesCompletedPhase6B": 24,
+      "chanceCardsRemaining": 0,
+      "chanceCardsCompletedPhase6C": 40,
+      "rewardCardsRemaining": 0,
+      "rewardCardsCompletedPhase6C": 12,
+      "eventsRemaining": 0,
+      "eventsCompletedPhase6C": 2
+    },
+    "missingOptionalBreakdown": {
+      "abilityEmblems": 6,
+      "businessInteriors": 5
+    }
+  },
+  "existingAssets": [
+    {
+      "fileName": "board-center.webp",
+      "relativePath": "public/assets/board/board-center.webp",
+      "category": "board",
+      "width": 726,
+      "height": 695,
+      "fileSizeBytes": 144832,
+      "manifestKey": "BOARD_CENTER_SPEC",
+      "usedInComponents": [
+        "src/components/board/GameBoard.tsx",
+        "src/components/game/MainMenu.tsx"
+      ],
+      "status": "Aktif Kullanımda"
+    },
+    {
+      "fileName": "balikci-tezgahi.webp",
+      "relativePath": "public/assets/businesses/balikci-tezgahi.webp",
+      "category": "business-card",
+      "width": 407,
+      "height": 545,
+      "fileSizeBytes": 65020,
+      "manifestKey": "BUSINESS_CARD_ASSETS['balikci-tezgahi']",
+      "usedInComponents": [
+        "src/components/game/SetupWizard.tsx"
+      ],
+      "status": "Aktif Kullanımda"
+    },
+    {
+      "fileName": "cicekli-pati.webp",
+      "relativePath": "public/assets/businesses/cicekli-pati.webp",
+      "category": "business-card",
+      "width": 402,
+      "height": 537,
+      "fileSizeBytes": 71836,
+      "manifestKey": "BUSINESS_CARD_ASSETS['cicekli-pati']",
+      "usedInComponents": [
+        "src/components/game/SetupWizard.tsx"
+      ],
+      "status": "Aktif Kullanımda"
+    },
+    {
+      "fileName": "generic-shop.webp",
+      "relativePath": "public/assets/businesses/interiors/generic-shop.webp",
+      "category": "business-interior",
+      "width": 473,
+      "height": 236,
+      "fileSizeBytes": 38518,
+      "manifestKey": "BUSINESS_INTERIOR_ASSETS['generic']",
+      "usedInComponents": [
+        "src/components/business/BusinessDetailsModal.tsx"
+      ],
+      "status": "Aktif Kullanımda"
+    },
+    {
+      "fileName": "pati-kafe.webp",
+      "relativePath": "public/assets/businesses/interiors/pati-kafe.webp",
+      "category": "business-interior",
+      "width": 445,
+      "height": 236,
+      "fileSizeBytes": 38196,
+      "manifestKey": "BUSINESS_INTERIOR_ASSETS['pati-kafe']",
+      "usedInComponents": [
+        "src/components/business/BusinessDetailsModal.tsx"
+      ],
+      "status": "Aktif Kullanımda"
+    },
+    {
+      "fileName": "level-1.webp",
+      "relativePath": "public/assets/businesses/levels/balikci-tezgahi/level-1.webp",
+      "category": "business-level",
+      "width": 768,
+      "height": 768,
+      "fileSizeBytes": 118052,
+      "manifestKey": "BUSINESS_LEVEL_ASSETS['balikci-tezgahi'][1]",
+      "usedInComponents": [
+        "src/components/players/BusinessPanel.tsx",
+        "src/components/business/BusinessDetailsModal.tsx",
+        "src/components/business/BusinessAbilityModal.tsx",
+        "src/components/business/LevelUpCelebrationModal.tsx",
+        "src/components/game/GameScreen.tsx"
+      ],
+      "status": "Aktif Kullanımda (Phase 6A)"
+    },
+    {
+      "fileName": "level-2.webp",
+      "relativePath": "public/assets/businesses/levels/balikci-tezgahi/level-2.webp",
+      "category": "business-level",
+      "width": 768,
+      "height": 768,
+      "fileSizeBytes": 148098,
+      "manifestKey": "BUSINESS_LEVEL_ASSETS['balikci-tezgahi'][2]",
+      "usedInComponents": [
+        "src/components/players/BusinessPanel.tsx",
+        "src/components/business/BusinessDetailsModal.tsx",
+        "src/components/business/BusinessAbilityModal.tsx",
+        "src/components/business/LevelUpCelebrationModal.tsx",
+        "src/components/game/GameScreen.tsx"
+      ],
+      "status": "Aktif Kullanımda (Phase 6A)"
+    },
+    {
+      "fileName": "level-3.webp",
+      "relativePath": "public/assets/businesses/levels/balikci-tezgahi/level-3.webp",
+      "category": "business-level",
+      "width": 768,
+      "height": 768,
+      "fileSizeBytes": 175638,
+      "manifestKey": "BUSINESS_LEVEL_ASSETS['balikci-tezgahi'][3]",
+      "usedInComponents": [
+        "src/components/players/BusinessPanel.tsx",
+        "src/components/business/BusinessDetailsModal.tsx",
+        "src/components/business/BusinessAbilityModal.tsx",
+        "src/components/business/LevelUpCelebrationModal.tsx",
+        "src/components/game/GameScreen.tsx"
+      ],
+      "status": "Aktif Kullanımda (Phase 6A)"
+    },
+    {
+      "fileName": "level-4.webp",
+      "relativePath": "public/assets/businesses/levels/balikci-tezgahi/level-4.webp",
+      "category": "business-level",
+      "width": 768,
+      "height": 768,
+      "fileSizeBytes": 211154,
+      "manifestKey": "BUSINESS_LEVEL_ASSETS['balikci-tezgahi'][4]",
+      "usedInComponents": [
+        "src/components/players/BusinessPanel.tsx",
+        "src/components/business/BusinessDetailsModal.tsx",
+        "src/components/business/BusinessAbilityModal.tsx",
+        "src/components/business/LevelUpCelebrationModal.tsx",
+        "src/components/game/GameScreen.tsx"
+      ],
+      "status": "Aktif Kullanımda (Phase 6A)"
+    },
+    {
+      "fileName": "level-5.webp",
+      "relativePath": "public/assets/businesses/levels/balikci-tezgahi/level-5.webp",
+      "category": "business-level",
+      "width": 768,
+      "height": 768,
+      "fileSizeBytes": 241486,
+      "manifestKey": "BUSINESS_LEVEL_ASSETS['balikci-tezgahi'][5]",
+      "usedInComponents": [
+        "src/components/players/BusinessPanel.tsx",
+        "src/components/business/BusinessDetailsModal.tsx",
+        "src/components/business/BusinessAbilityModal.tsx",
+        "src/components/business/LevelUpCelebrationModal.tsx",
+        "src/components/game/GameScreen.tsx"
+      ],
+      "status": "Aktif Kullanımda (Phase 6A)"
+    },
+    {
+      "fileName": "level-1.webp",
+      "relativePath": "public/assets/businesses/levels/cicekli-pati/level-1.webp",
+      "category": "business-level",
+      "width": 768,
+      "height": 768,
+      "fileSizeBytes": 103250,
+      "manifestKey": "BUSINESS_LEVEL_ASSETS['cicekli-pati'][1]",
+      "usedInComponents": [
+        "src/components/players/BusinessPanel.tsx",
+        "src/components/business/BusinessDetailsModal.tsx",
+        "src/components/business/BusinessAbilityModal.tsx",
+        "src/components/business/LevelUpCelebrationModal.tsx",
+        "src/components/game/GameScreen.tsx"
+      ],
+      "status": "Aktif Kullanımda (Phase 6A)"
+    },
+    {
+      "fileName": "level-2.webp",
+      "relativePath": "public/assets/businesses/levels/cicekli-pati/level-2.webp",
+      "category": "business-level",
+      "width": 768,
+      "height": 768,
+      "fileSizeBytes": 134652,
+      "manifestKey": "BUSINESS_LEVEL_ASSETS['cicekli-pati'][2]",
+      "usedInComponents": [
+        "src/components/players/BusinessPanel.tsx",
+        "src/components/business/BusinessDetailsModal.tsx",
+        "src/components/business/BusinessAbilityModal.tsx",
+        "src/components/business/LevelUpCelebrationModal.tsx",
+        "src/components/game/GameScreen.tsx"
+      ],
+      "status": "Aktif Kullanımda (Phase 6A)"
+    },
+    {
+      "fileName": "level-3.webp",
+      "relativePath": "public/assets/businesses/levels/cicekli-pati/level-3.webp",
+      "category": "business-level",
+      "width": 768,
+      "height": 768,
+      "fileSizeBytes": 156084,
+      "manifestKey": "BUSINESS_LEVEL_ASSETS['cicekli-pati'][3]",
+      "usedInComponents": [
+        "src/components/players/BusinessPanel.tsx",
+        "src/components/business/BusinessDetailsModal.tsx",
+        "src/components/business/BusinessAbilityModal.tsx",
+        "src/components/business/LevelUpCelebrationModal.tsx",
+        "src/components/game/GameScreen.tsx"
+      ],
+      "status": "Aktif Kullanımda (Phase 6A)"
+    },
+    {
+      "fileName": "level-4.webp",
+      "relativePath": "public/assets/businesses/levels/cicekli-pati/level-4.webp",
+      "category": "business-level",
+      "width": 768,
+      "height": 768,
+      "fileSizeBytes": 183698,
+      "manifestKey": "BUSINESS_LEVEL_ASSETS['cicekli-pati'][4]",
+      "usedInComponents": [
+        "src/components/players/BusinessPanel.tsx",
+        "src/components/business/BusinessDetailsModal.tsx",
+        "src/components/business/BusinessAbilityModal.tsx",
+        "src/components/business/LevelUpCelebrationModal.tsx",
+        "src/components/game/GameScreen.tsx"
+      ],
+      "status": "Aktif Kullanımda (Phase 6A)"
+    },
+    {
+      "fileName": "level-5.webp",
+      "relativePath": "public/assets/businesses/levels/cicekli-pati/level-5.webp",
+      "category": "business-level",
+      "width": 768,
+      "height": 768,
+      "fileSizeBytes": 173522,
+      "manifestKey": "BUSINESS_LEVEL_ASSETS['cicekli-pati'][5]",
+      "usedInComponents": [
+        "src/components/players/BusinessPanel.tsx",
+        "src/components/business/BusinessDetailsModal.tsx",
+        "src/components/business/BusinessAbilityModal.tsx",
+        "src/components/business/LevelUpCelebrationModal.tsx",
+        "src/components/game/GameScreen.tsx"
+      ],
+      "status": "Aktif Kullanımda (Phase 6A)"
+    },
+    {
+      "fileName": "level-1.webp",
+      "relativePath": "public/assets/businesses/levels/minik-kitapci/level-1.webp",
+      "category": "business-level",
+      "width": 768,
+      "height": 768,
+      "fileSizeBytes": 135032,
+      "manifestKey": "BUSINESS_LEVEL_ASSETS['minik-kitapci'][1]",
+      "usedInComponents": [
+        "src/components/players/BusinessPanel.tsx",
+        "src/components/business/BusinessDetailsModal.tsx",
+        "src/components/business/BusinessAbilityModal.tsx",
+        "src/components/business/LevelUpCelebrationModal.tsx",
+        "src/components/game/GameScreen.tsx"
+      ],
+      "status": "Aktif Kullanımda (Phase 6A)"
+    },
+    {
+      "fileName": "level-2.webp",
+      "relativePath": "public/assets/businesses/levels/minik-kitapci/level-2.webp",
+      "category": "business-level",
+      "width": 768,
+      "height": 768,
+      "fileSizeBytes": 153080,
+      "manifestKey": "BUSINESS_LEVEL_ASSETS['minik-kitapci'][2]",
+      "usedInComponents": [
+        "src/components/players/BusinessPanel.tsx",
+        "src/components/business/BusinessDetailsModal.tsx",
+        "src/components/business/BusinessAbilityModal.tsx",
+        "src/components/business/LevelUpCelebrationModal.tsx",
+        "src/components/game/GameScreen.tsx"
+      ],
+      "status": "Aktif Kullanımda (Phase 6A)"
+    },
+    {
+      "fileName": "level-3.webp",
+      "relativePath": "public/assets/businesses/levels/minik-kitapci/level-3.webp",
+      "category": "business-level",
+      "width": 768,
+      "height": 768,
+      "fileSizeBytes": 167748,
+      "manifestKey": "BUSINESS_LEVEL_ASSETS['minik-kitapci'][3]",
+      "usedInComponents": [
+        "src/components/players/BusinessPanel.tsx",
+        "src/components/business/BusinessDetailsModal.tsx",
+        "src/components/business/BusinessAbilityModal.tsx",
+        "src/components/business/LevelUpCelebrationModal.tsx",
+        "src/components/game/GameScreen.tsx"
+      ],
+      "status": "Aktif Kullanımda (Phase 6A)"
+    },
+    {
+      "fileName": "level-4.webp",
+      "relativePath": "public/assets/businesses/levels/minik-kitapci/level-4.webp",
+      "category": "business-level",
+      "width": 768,
+      "height": 768,
+      "fileSizeBytes": 179818,
+      "manifestKey": "BUSINESS_LEVEL_ASSETS['minik-kitapci'][4]",
+      "usedInComponents": [
+        "src/components/players/BusinessPanel.tsx",
+        "src/components/business/BusinessDetailsModal.tsx",
+        "src/components/business/BusinessAbilityModal.tsx",
+        "src/components/business/LevelUpCelebrationModal.tsx",
+        "src/components/game/GameScreen.tsx"
+      ],
+      "status": "Aktif Kullanımda (Phase 6A)"
+    },
+    {
+      "fileName": "level-5.webp",
+      "relativePath": "public/assets/businesses/levels/minik-kitapci/level-5.webp",
+      "category": "business-level",
+      "width": 768,
+      "height": 768,
+      "fileSizeBytes": 196862,
+      "manifestKey": "BUSINESS_LEVEL_ASSETS['minik-kitapci'][5]",
+      "usedInComponents": [
+        "src/components/players/BusinessPanel.tsx",
+        "src/components/business/BusinessDetailsModal.tsx",
+        "src/components/business/BusinessAbilityModal.tsx",
+        "src/components/business/LevelUpCelebrationModal.tsx",
+        "src/components/game/GameScreen.tsx"
+      ],
+      "status": "Aktif Kullanımda (Phase 6A)"
+    },
+    {
+      "fileName": "level-1.webp",
+      "relativePath": "public/assets/businesses/levels/miyav-pastanesi/level-1.webp",
+      "category": "business-level",
+      "width": 768,
+      "height": 768,
+      "fileSizeBytes": 91616,
+      "manifestKey": "BUSINESS_LEVEL_ASSETS['miyav-pastanesi'][1]",
+      "usedInComponents": [
+        "src/components/players/BusinessPanel.tsx",
+        "src/components/business/BusinessDetailsModal.tsx",
+        "src/components/business/BusinessAbilityModal.tsx",
+        "src/components/business/LevelUpCelebrationModal.tsx",
+        "src/components/game/GameScreen.tsx"
+      ],
+      "status": "Aktif Kullanımda (Phase 6A)"
+    },
+    {
+      "fileName": "level-2.webp",
+      "relativePath": "public/assets/businesses/levels/miyav-pastanesi/level-2.webp",
+      "category": "business-level",
+      "width": 768,
+      "height": 768,
+      "fileSizeBytes": 114130,
+      "manifestKey": "BUSINESS_LEVEL_ASSETS['miyav-pastanesi'][2]",
+      "usedInComponents": [
+        "src/components/players/BusinessPanel.tsx",
+        "src/components/business/BusinessDetailsModal.tsx",
+        "src/components/business/BusinessAbilityModal.tsx",
+        "src/components/business/LevelUpCelebrationModal.tsx",
+        "src/components/game/GameScreen.tsx"
+      ],
+      "status": "Aktif Kullanımda (Phase 6A)"
+    },
+    {
+      "fileName": "level-3.webp",
+      "relativePath": "public/assets/businesses/levels/miyav-pastanesi/level-3.webp",
+      "category": "business-level",
+      "width": 768,
+      "height": 768,
+      "fileSizeBytes": 143828,
+      "manifestKey": "BUSINESS_LEVEL_ASSETS['miyav-pastanesi'][3]",
+      "usedInComponents": [
+        "src/components/players/BusinessPanel.tsx",
+        "src/components/business/BusinessDetailsModal.tsx",
+        "src/components/business/BusinessAbilityModal.tsx",
+        "src/components/business/LevelUpCelebrationModal.tsx",
+        "src/components/game/GameScreen.tsx"
+      ],
+      "status": "Aktif Kullanımda (Phase 6A)"
+    },
+    {
+      "fileName": "level-4.webp",
+      "relativePath": "public/assets/businesses/levels/miyav-pastanesi/level-4.webp",
+      "category": "business-level",
+      "width": 768,
+      "height": 768,
+      "fileSizeBytes": 145880,
+      "manifestKey": "BUSINESS_LEVEL_ASSETS['miyav-pastanesi'][4]",
+      "usedInComponents": [
+        "src/components/players/BusinessPanel.tsx",
+        "src/components/business/BusinessDetailsModal.tsx",
+        "src/components/business/BusinessAbilityModal.tsx",
+        "src/components/business/LevelUpCelebrationModal.tsx",
+        "src/components/game/GameScreen.tsx"
+      ],
+      "status": "Aktif Kullanımda (Phase 6A)"
+    },
+    {
+      "fileName": "level-5.webp",
+      "relativePath": "public/assets/businesses/levels/miyav-pastanesi/level-5.webp",
+      "category": "business-level",
+      "width": 768,
+      "height": 768,
+      "fileSizeBytes": 177164,
+      "manifestKey": "BUSINESS_LEVEL_ASSETS['miyav-pastanesi'][5]",
+      "usedInComponents": [
+        "src/components/players/BusinessPanel.tsx",
+        "src/components/business/BusinessDetailsModal.tsx",
+        "src/components/business/BusinessAbilityModal.tsx",
+        "src/components/business/LevelUpCelebrationModal.tsx",
+        "src/components/game/GameScreen.tsx"
+      ],
+      "status": "Aktif Kullanımda (Phase 6A)"
+    },
+    {
+      "fileName": "level-1.webp",
+      "relativePath": "public/assets/businesses/levels/pati-butik/level-1.webp",
+      "category": "business-level",
+      "width": 768,
+      "height": 768,
+      "fileSizeBytes": 126940,
+      "manifestKey": "BUSINESS_LEVEL_ASSETS['pati-butik'][1]",
+      "usedInComponents": [
+        "src/components/players/BusinessPanel.tsx",
+        "src/components/business/BusinessDetailsModal.tsx",
+        "src/components/business/BusinessAbilityModal.tsx",
+        "src/components/business/LevelUpCelebrationModal.tsx",
+        "src/components/game/GameScreen.tsx"
+      ],
+      "status": "Aktif Kullanımda (Phase 6A)"
+    },
+    {
+      "fileName": "level-2.webp",
+      "relativePath": "public/assets/businesses/levels/pati-butik/level-2.webp",
+      "category": "business-level",
+      "width": 768,
+      "height": 768,
+      "fileSizeBytes": 153906,
+      "manifestKey": "BUSINESS_LEVEL_ASSETS['pati-butik'][2]",
+      "usedInComponents": [
+        "src/components/players/BusinessPanel.tsx",
+        "src/components/business/BusinessDetailsModal.tsx",
+        "src/components/business/BusinessAbilityModal.tsx",
+        "src/components/business/LevelUpCelebrationModal.tsx",
+        "src/components/game/GameScreen.tsx"
+      ],
+      "status": "Aktif Kullanımda (Phase 6A)"
+    },
+    {
+      "fileName": "level-3.webp",
+      "relativePath": "public/assets/businesses/levels/pati-butik/level-3.webp",
+      "category": "business-level",
+      "width": 768,
+      "height": 768,
+      "fileSizeBytes": 168372,
+      "manifestKey": "BUSINESS_LEVEL_ASSETS['pati-butik'][3]",
+      "usedInComponents": [
+        "src/components/players/BusinessPanel.tsx",
+        "src/components/business/BusinessDetailsModal.tsx",
+        "src/components/business/BusinessAbilityModal.tsx",
+        "src/components/business/LevelUpCelebrationModal.tsx",
+        "src/components/game/GameScreen.tsx"
+      ],
+      "status": "Aktif Kullanımda (Phase 6A)"
+    },
+    {
+      "fileName": "level-4.webp",
+      "relativePath": "public/assets/businesses/levels/pati-butik/level-4.webp",
+      "category": "business-level",
+      "width": 768,
+      "height": 768,
+      "fileSizeBytes": 198178,
+      "manifestKey": "BUSINESS_LEVEL_ASSETS['pati-butik'][4]",
+      "usedInComponents": [
+        "src/components/players/BusinessPanel.tsx",
+        "src/components/business/BusinessDetailsModal.tsx",
+        "src/components/business/BusinessAbilityModal.tsx",
+        "src/components/business/LevelUpCelebrationModal.tsx",
+        "src/components/game/GameScreen.tsx"
+      ],
+      "status": "Aktif Kullanımda (Phase 6A)"
+    },
+    {
+      "fileName": "level-5.webp",
+      "relativePath": "public/assets/businesses/levels/pati-butik/level-5.webp",
+      "category": "business-level",
+      "width": 768,
+      "height": 768,
+      "fileSizeBytes": 211448,
+      "manifestKey": "BUSINESS_LEVEL_ASSETS['pati-butik'][5]",
+      "usedInComponents": [
+        "src/components/players/BusinessPanel.tsx",
+        "src/components/business/BusinessDetailsModal.tsx",
+        "src/components/business/BusinessAbilityModal.tsx",
+        "src/components/business/LevelUpCelebrationModal.tsx",
+        "src/components/game/GameScreen.tsx"
+      ],
+      "status": "Aktif Kullanımda (Phase 6A)"
+    },
+    {
+      "fileName": "level-1.webp",
+      "relativePath": "public/assets/businesses/levels/pati-kafe/level-1.webp",
+      "category": "business-level",
+      "width": 220,
+      "height": 192,
+      "fileSizeBytes": 12170,
+      "manifestKey": "BUSINESS_LEVEL_ASSETS['pati-kafe'][1]",
+      "usedInComponents": [
+        "src/components/players/BusinessPanel.tsx",
+        "src/components/business/BusinessDetailsModal.tsx",
+        "src/components/business/BusinessAbilityModal.tsx",
+        "src/components/business/LevelUpCelebrationModal.tsx",
+        "src/components/game/GameScreen.tsx"
+      ],
+      "status": "Aktif Kullanımda (Phase 6A)"
+    },
+    {
+      "fileName": "level-2.webp",
+      "relativePath": "public/assets/businesses/levels/pati-kafe/level-2.webp",
+      "category": "business-level",
+      "width": 224,
+      "height": 216,
+      "fileSizeBytes": 16546,
+      "manifestKey": "BUSINESS_LEVEL_ASSETS['pati-kafe'][2]",
+      "usedInComponents": [
+        "src/components/players/BusinessPanel.tsx",
+        "src/components/business/BusinessDetailsModal.tsx",
+        "src/components/business/BusinessAbilityModal.tsx",
+        "src/components/business/LevelUpCelebrationModal.tsx",
+        "src/components/game/GameScreen.tsx"
+      ],
+      "status": "Aktif Kullanımda (Phase 6A)"
+    },
+    {
+      "fileName": "level-3.webp",
+      "relativePath": "public/assets/businesses/levels/pati-kafe/level-3.webp",
+      "category": "business-level",
+      "width": 252,
+      "height": 231,
+      "fileSizeBytes": 21390,
+      "manifestKey": "BUSINESS_LEVEL_ASSETS['pati-kafe'][3]",
+      "usedInComponents": [
+        "src/components/players/BusinessPanel.tsx",
+        "src/components/business/BusinessDetailsModal.tsx",
+        "src/components/business/BusinessAbilityModal.tsx",
+        "src/components/business/LevelUpCelebrationModal.tsx",
+        "src/components/game/GameScreen.tsx"
+      ],
+      "status": "Aktif Kullanımda (Phase 6A)"
+    },
+    {
+      "fileName": "level-4.webp",
+      "relativePath": "public/assets/businesses/levels/pati-kafe/level-4.webp",
+      "category": "business-level",
+      "width": 291,
+      "height": 234,
+      "fileSizeBytes": 26166,
+      "manifestKey": "BUSINESS_LEVEL_ASSETS['pati-kafe'][4]",
+      "usedInComponents": [
+        "src/components/players/BusinessPanel.tsx",
+        "src/components/business/BusinessDetailsModal.tsx",
+        "src/components/business/BusinessAbilityModal.tsx",
+        "src/components/business/LevelUpCelebrationModal.tsx",
+        "src/components/game/GameScreen.tsx"
+      ],
+      "status": "Aktif Kullanımda (Phase 6A)"
+    },
+    {
+      "fileName": "level-5.webp",
+      "relativePath": "public/assets/businesses/levels/pati-kafe/level-5.webp",
+      "category": "business-level",
+      "width": 326,
+      "height": 248,
+      "fileSizeBytes": 33446,
+      "manifestKey": "BUSINESS_LEVEL_ASSETS['pati-kafe'][5]",
+      "usedInComponents": [
+        "src/components/players/BusinessPanel.tsx",
+        "src/components/business/BusinessDetailsModal.tsx",
+        "src/components/business/BusinessAbilityModal.tsx",
+        "src/components/business/LevelUpCelebrationModal.tsx",
+        "src/components/game/GameScreen.tsx"
+      ],
+      "status": "Aktif Kullanımda (Phase 6A)"
+    },
+    {
+      "fileName": "minik-kitapci.webp",
+      "relativePath": "public/assets/businesses/minik-kitapci.webp",
+      "category": "business-card",
+      "width": 401,
+      "height": 545,
+      "fileSizeBytes": 64492,
+      "manifestKey": "BUSINESS_CARD_ASSETS['minik-kitapci']",
+      "usedInComponents": [
+        "src/components/game/SetupWizard.tsx"
+      ],
+      "status": "Aktif Kullanımda"
+    },
+    {
+      "fileName": "miyav-pastanesi.webp",
+      "relativePath": "public/assets/businesses/miyav-pastanesi.webp",
+      "category": "business-card",
+      "width": 407,
+      "height": 537,
+      "fileSizeBytes": 64186,
+      "manifestKey": "BUSINESS_CARD_ASSETS['miyav-pastanesi']",
+      "usedInComponents": [
+        "src/components/game/SetupWizard.tsx"
+      ],
+      "status": "Aktif Kullanımda"
+    },
+    {
+      "fileName": "pati-butik.webp",
+      "relativePath": "public/assets/businesses/pati-butik.webp",
+      "category": "business-card",
+      "width": 402,
+      "height": 545,
+      "fileSizeBytes": 60566,
+      "manifestKey": "BUSINESS_CARD_ASSETS['pati-butik']",
+      "usedInComponents": [
+        "src/components/game/SetupWizard.tsx"
+      ],
+      "status": "Aktif Kullanımda"
+    },
+    {
+      "fileName": "pati-kafe.webp",
+      "relativePath": "public/assets/businesses/pati-kafe.webp",
+      "category": "business-card",
+      "width": 401,
+      "height": 537,
+      "fileSizeBytes": 65496,
+      "manifestKey": "BUSINESS_CARD_ASSETS['pati-kafe']",
+      "usedInComponents": [
+        "src/components/game/SetupWizard.tsx"
+      ],
+      "status": "Aktif Kullanımda"
+    },
+    {
+      "fileName": "balikci-tezgahi.webp",
+      "relativePath": "public/assets/businesses/portraits/balikci-tezgahi.webp",
+      "category": "business-portrait",
+      "width": 369,
+      "height": 302,
+      "fileSizeBytes": 40932,
+      "manifestKey": "BUSINESS_PORTRAIT_ASSETS['balikci-tezgahi']",
+      "usedInComponents": [
+        "src/components/ui/GameAssetImage.tsx",
+        "src/components/business/LevelUpCelebrationModal.tsx"
+      ],
+      "status": "Kayıtlı Yedek (Seviye 1-5 görseli eksik olursa işletme içi fallback)"
+    },
+    {
+      "fileName": "cicekli-pati.webp",
+      "relativePath": "public/assets/businesses/portraits/cicekli-pati.webp",
+      "category": "business-portrait",
+      "width": 365,
+      "height": 302,
+      "fileSizeBytes": 45026,
+      "manifestKey": "BUSINESS_PORTRAIT_ASSETS['cicekli-pati']",
+      "usedInComponents": [
+        "src/components/ui/GameAssetImage.tsx",
+        "src/components/business/LevelUpCelebrationModal.tsx"
+      ],
+      "status": "Kayıtlı Yedek (Seviye 1-5 görseli eksik olursa işletme içi fallback)"
+    },
+    {
+      "fileName": "minik-kitapci.webp",
+      "relativePath": "public/assets/businesses/portraits/minik-kitapci.webp",
+      "category": "business-portrait",
+      "width": 364,
+      "height": 302,
+      "fileSizeBytes": 39068,
+      "manifestKey": "BUSINESS_PORTRAIT_ASSETS['minik-kitapci']",
+      "usedInComponents": [
+        "src/components/ui/GameAssetImage.tsx",
+        "src/components/business/LevelUpCelebrationModal.tsx"
+      ],
+      "status": "Kayıtlı Yedek (Seviye 1-5 görseli eksik olursa işletme içi fallback)"
+    },
+    {
+      "fileName": "miyav-pastanesi.webp",
+      "relativePath": "public/assets/businesses/portraits/miyav-pastanesi.webp",
+      "category": "business-portrait",
+      "width": 369,
+      "height": 302,
+      "fileSizeBytes": 37826,
+      "manifestKey": "BUSINESS_PORTRAIT_ASSETS['miyav-pastanesi']",
+      "usedInComponents": [
+        "src/components/ui/GameAssetImage.tsx",
+        "src/components/business/LevelUpCelebrationModal.tsx"
+      ],
+      "status": "Kayıtlı Yedek (Seviye 1-5 görseli eksik olursa işletme içi fallback)"
+    },
+    {
+      "fileName": "pati-butik.webp",
+      "relativePath": "public/assets/businesses/portraits/pati-butik.webp",
+      "category": "business-portrait",
+      "width": 365,
+      "height": 302,
+      "fileSizeBytes": 36868,
+      "manifestKey": "BUSINESS_PORTRAIT_ASSETS['pati-butik']",
+      "usedInComponents": [
+        "src/components/ui/GameAssetImage.tsx",
+        "src/components/business/LevelUpCelebrationModal.tsx"
+      ],
+      "status": "Kayıtlı Yedek (Seviye 1-5 görseli eksik olursa işletme içi fallback)"
+    },
+    {
+      "fileName": "pati-kafe.webp",
+      "relativePath": "public/assets/businesses/portraits/pati-kafe.webp",
+      "category": "business-portrait",
+      "width": 364,
+      "height": 302,
+      "fileSizeBytes": 40672,
+      "manifestKey": "BUSINESS_PORTRAIT_ASSETS['pati-kafe']",
+      "usedInComponents": [
+        "src/components/ui/GameAssetImage.tsx",
+        "src/components/business/LevelUpCelebrationModal.tsx"
+      ],
+      "status": "Kayıtlı Yedek (Seviye 1-5 görseli eksik olursa işletme içi fallback)"
+    },
+    {
+      "fileName": "chance-back.webp",
+      "relativePath": "public/assets/cards/chance-back.webp",
+      "category": "card-back",
+      "width": 140,
+      "height": 168,
+      "fileSizeBytes": 7604,
+      "manifestKey": "CARD_BACK_ASSETS['chance-back']",
+      "usedInComponents": [
+        "src/components/cards/CardDrawModal.tsx",
+        "src/components/board/TileDetailModal.tsx",
+        "src/components/cards/TileOutcomeCard.tsx"
+      ],
+      "status": "Aktif Kullanımda"
+    },
+    {
+      "fileName": "reward-back.webp",
+      "relativePath": "public/assets/cards/reward-back.webp",
+      "category": "card-back",
+      "width": 137,
+      "height": 168,
+      "fileSizeBytes": 8058,
+      "manifestKey": "CARD_BACK_ASSETS['reward-back']",
+      "usedInComponents": [
+        "src/components/cards/CardDrawModal.tsx",
+        "src/components/board/TileDetailModal.tsx",
+        "src/components/cards/TileOutcomeCard.tsx"
+      ],
+      "status": "Aktif Kullanımda"
+    },
+    {
+      "fileName": "s01.webp",
+      "relativePath": "public/assets/chance-cards/s01.webp",
+      "category": "chance-card",
+      "width": 768,
+      "height": 512,
+      "fileSizeBytes": 114366,
+      "manifestKey": "CHANCE_CARD_ASSETS['S01']",
+      "usedInComponents": [
+        "src/components/cards/CardDrawModal.tsx"
+      ],
+      "status": "Aktif Kullanımda (Phase 6C)"
+    },
+    {
+      "fileName": "s02.webp",
+      "relativePath": "public/assets/chance-cards/s02.webp",
+      "category": "chance-card",
+      "width": 768,
+      "height": 512,
+      "fileSizeBytes": 104912,
+      "manifestKey": "CHANCE_CARD_ASSETS['S02']",
+      "usedInComponents": [
+        "src/components/cards/CardDrawModal.tsx"
+      ],
+      "status": "Aktif Kullanımda (Phase 6C)"
+    },
+    {
+      "fileName": "s03.webp",
+      "relativePath": "public/assets/chance-cards/s03.webp",
+      "category": "chance-card",
+      "width": 768,
+      "height": 512,
+      "fileSizeBytes": 110660,
+      "manifestKey": "CHANCE_CARD_ASSETS['S03']",
+      "usedInComponents": [
+        "src/components/cards/CardDrawModal.tsx"
+      ],
+      "status": "Aktif Kullanımda (Phase 6C)"
+    },
+    {
+      "fileName": "s04.webp",
+      "relativePath": "public/assets/chance-cards/s04.webp",
+      "category": "chance-card",
+      "width": 768,
+      "height": 512,
+      "fileSizeBytes": 118848,
+      "manifestKey": "CHANCE_CARD_ASSETS['S04']",
+      "usedInComponents": [
+        "src/components/cards/CardDrawModal.tsx"
+      ],
+      "status": "Aktif Kullanımda (Phase 6C)"
+    },
+    {
+      "fileName": "s05.webp",
+      "relativePath": "public/assets/chance-cards/s05.webp",
+      "category": "chance-card",
+      "width": 768,
+      "height": 512,
+      "fileSizeBytes": 106714,
+      "manifestKey": "CHANCE_CARD_ASSETS['S05']",
+      "usedInComponents": [
+        "src/components/cards/CardDrawModal.tsx"
+      ],
+      "status": "Aktif Kullanımda (Phase 6C)"
+    },
+    {
+      "fileName": "s06.webp",
+      "relativePath": "public/assets/chance-cards/s06.webp",
+      "category": "chance-card",
+      "width": 768,
+      "height": 512,
+      "fileSizeBytes": 118630,
+      "manifestKey": "CHANCE_CARD_ASSETS['S06']",
+      "usedInComponents": [
+        "src/components/cards/CardDrawModal.tsx"
+      ],
+      "status": "Aktif Kullanımda (Phase 6C)"
+    },
+    {
+      "fileName": "s07.webp",
+      "relativePath": "public/assets/chance-cards/s07.webp",
+      "category": "chance-card",
+      "width": 768,
+      "height": 512,
+      "fileSizeBytes": 117116,
+      "manifestKey": "CHANCE_CARD_ASSETS['S07']",
+      "usedInComponents": [
+        "src/components/cards/CardDrawModal.tsx"
+      ],
+      "status": "Aktif Kullanımda (Phase 6C)"
+    },
+    {
+      "fileName": "s08.webp",
+      "relativePath": "public/assets/chance-cards/s08.webp",
+      "category": "chance-card",
+      "width": 768,
+      "height": 512,
+      "fileSizeBytes": 97638,
+      "manifestKey": "CHANCE_CARD_ASSETS['S08']",
+      "usedInComponents": [
+        "src/components/cards/CardDrawModal.tsx"
+      ],
+      "status": "Aktif Kullanımda (Phase 6C)"
+    },
+    {
+      "fileName": "s09.webp",
+      "relativePath": "public/assets/chance-cards/s09.webp",
+      "category": "chance-card",
+      "width": 768,
+      "height": 512,
+      "fileSizeBytes": 113846,
+      "manifestKey": "CHANCE_CARD_ASSETS['S09']",
+      "usedInComponents": [
+        "src/components/cards/CardDrawModal.tsx"
+      ],
+      "status": "Aktif Kullanımda (Phase 6C)"
+    },
+    {
+      "fileName": "s10.webp",
+      "relativePath": "public/assets/chance-cards/s10.webp",
+      "category": "chance-card",
+      "width": 768,
+      "height": 512,
+      "fileSizeBytes": 105020,
+      "manifestKey": "CHANCE_CARD_ASSETS['S10']",
+      "usedInComponents": [
+        "src/components/cards/CardDrawModal.tsx"
+      ],
+      "status": "Aktif Kullanımda (Phase 6C)"
+    },
+    {
+      "fileName": "s11.webp",
+      "relativePath": "public/assets/chance-cards/s11.webp",
+      "category": "chance-card",
+      "width": 768,
+      "height": 512,
+      "fileSizeBytes": 108518,
+      "manifestKey": "CHANCE_CARD_ASSETS['S11']",
+      "usedInComponents": [
+        "src/components/cards/CardDrawModal.tsx"
+      ],
+      "status": "Aktif Kullanımda (Phase 6C)"
+    },
+    {
+      "fileName": "s12.webp",
+      "relativePath": "public/assets/chance-cards/s12.webp",
+      "category": "chance-card",
+      "width": 768,
+      "height": 512,
+      "fileSizeBytes": 90124,
+      "manifestKey": "CHANCE_CARD_ASSETS['S12']",
+      "usedInComponents": [
+        "src/components/cards/CardDrawModal.tsx"
+      ],
+      "status": "Aktif Kullanımda (Phase 6C)"
+    },
+    {
+      "fileName": "s13.webp",
+      "relativePath": "public/assets/chance-cards/s13.webp",
+      "category": "chance-card",
+      "width": 768,
+      "height": 512,
+      "fileSizeBytes": 129054,
+      "manifestKey": "CHANCE_CARD_ASSETS['S13']",
+      "usedInComponents": [
+        "src/components/cards/CardDrawModal.tsx"
+      ],
+      "status": "Aktif Kullanımda (Phase 6C)"
+    },
+    {
+      "fileName": "s14.webp",
+      "relativePath": "public/assets/chance-cards/s14.webp",
+      "category": "chance-card",
+      "width": 768,
+      "height": 512,
+      "fileSizeBytes": 127156,
+      "manifestKey": "CHANCE_CARD_ASSETS['S14']",
+      "usedInComponents": [
+        "src/components/cards/CardDrawModal.tsx"
+      ],
+      "status": "Aktif Kullanımda (Phase 6C)"
+    },
+    {
+      "fileName": "s15.webp",
+      "relativePath": "public/assets/chance-cards/s15.webp",
+      "category": "chance-card",
+      "width": 768,
+      "height": 512,
+      "fileSizeBytes": 133360,
+      "manifestKey": "CHANCE_CARD_ASSETS['S15']",
+      "usedInComponents": [
+        "src/components/cards/CardDrawModal.tsx"
+      ],
+      "status": "Aktif Kullanımda (Phase 6C)"
+    },
+    {
+      "fileName": "s16.webp",
+      "relativePath": "public/assets/chance-cards/s16.webp",
+      "category": "chance-card",
+      "width": 768,
+      "height": 512,
+      "fileSizeBytes": 105332,
+      "manifestKey": "CHANCE_CARD_ASSETS['S16']",
+      "usedInComponents": [
+        "src/components/cards/CardDrawModal.tsx"
+      ],
+      "status": "Aktif Kullanımda (Phase 6C)"
+    },
+    {
+      "fileName": "s17.webp",
+      "relativePath": "public/assets/chance-cards/s17.webp",
+      "category": "chance-card",
+      "width": 768,
+      "height": 512,
+      "fileSizeBytes": 121698,
+      "manifestKey": "CHANCE_CARD_ASSETS['S17']",
+      "usedInComponents": [
+        "src/components/cards/CardDrawModal.tsx"
+      ],
+      "status": "Aktif Kullanımda (Phase 6C)"
+    },
+    {
+      "fileName": "s18.webp",
+      "relativePath": "public/assets/chance-cards/s18.webp",
+      "category": "chance-card",
+      "width": 768,
+      "height": 512,
+      "fileSizeBytes": 112900,
+      "manifestKey": "CHANCE_CARD_ASSETS['S18']",
+      "usedInComponents": [
+        "src/components/cards/CardDrawModal.tsx"
+      ],
+      "status": "Aktif Kullanımda (Phase 6C)"
+    },
+    {
+      "fileName": "s19.webp",
+      "relativePath": "public/assets/chance-cards/s19.webp",
+      "category": "chance-card",
+      "width": 768,
+      "height": 512,
+      "fileSizeBytes": 126692,
+      "manifestKey": "CHANCE_CARD_ASSETS['S19']",
+      "usedInComponents": [
+        "src/components/cards/CardDrawModal.tsx"
+      ],
+      "status": "Aktif Kullanımda (Phase 6C)"
+    },
+    {
+      "fileName": "s20.webp",
+      "relativePath": "public/assets/chance-cards/s20.webp",
+      "category": "chance-card",
+      "width": 768,
+      "height": 512,
+      "fileSizeBytes": 130832,
+      "manifestKey": "CHANCE_CARD_ASSETS['S20']",
+      "usedInComponents": [
+        "src/components/cards/CardDrawModal.tsx"
+      ],
+      "status": "Aktif Kullanımda (Phase 6C)"
+    },
+    {
+      "fileName": "s21.webp",
+      "relativePath": "public/assets/chance-cards/s21.webp",
+      "category": "chance-card",
+      "width": 768,
+      "height": 512,
+      "fileSizeBytes": 136956,
+      "manifestKey": "CHANCE_CARD_ASSETS['S21']",
+      "usedInComponents": [
+        "src/components/cards/CardDrawModal.tsx"
+      ],
+      "status": "Aktif Kullanımda (Phase 6C)"
+    },
+    {
+      "fileName": "s22.webp",
+      "relativePath": "public/assets/chance-cards/s22.webp",
+      "category": "chance-card",
+      "width": 768,
+      "height": 512,
+      "fileSizeBytes": 129316,
+      "manifestKey": "CHANCE_CARD_ASSETS['S22']",
+      "usedInComponents": [
+        "src/components/cards/CardDrawModal.tsx"
+      ],
+      "status": "Aktif Kullanımda (Phase 6C)"
+    },
+    {
+      "fileName": "s23.webp",
+      "relativePath": "public/assets/chance-cards/s23.webp",
+      "category": "chance-card",
+      "width": 768,
+      "height": 512,
+      "fileSizeBytes": 105716,
+      "manifestKey": "CHANCE_CARD_ASSETS['S23']",
+      "usedInComponents": [
+        "src/components/cards/CardDrawModal.tsx"
+      ],
+      "status": "Aktif Kullanımda (Phase 6C)"
+    },
+    {
+      "fileName": "s24.webp",
+      "relativePath": "public/assets/chance-cards/s24.webp",
+      "category": "chance-card",
+      "width": 768,
+      "height": 512,
+      "fileSizeBytes": 106956,
+      "manifestKey": "CHANCE_CARD_ASSETS['S24']",
+      "usedInComponents": [
+        "src/components/cards/CardDrawModal.tsx"
+      ],
+      "status": "Aktif Kullanımda (Phase 6C)"
+    },
+    {
+      "fileName": "s25.webp",
+      "relativePath": "public/assets/chance-cards/s25.webp",
+      "category": "chance-card",
+      "width": 768,
+      "height": 512,
+      "fileSizeBytes": 119574,
+      "manifestKey": "CHANCE_CARD_ASSETS['S25']",
+      "usedInComponents": [
+        "src/components/cards/CardDrawModal.tsx"
+      ],
+      "status": "Aktif Kullanımda (Phase 6C)"
+    },
+    {
+      "fileName": "s26.webp",
+      "relativePath": "public/assets/chance-cards/s26.webp",
+      "category": "chance-card",
+      "width": 768,
+      "height": 512,
+      "fileSizeBytes": 121582,
+      "manifestKey": "CHANCE_CARD_ASSETS['S26']",
+      "usedInComponents": [
+        "src/components/cards/CardDrawModal.tsx"
+      ],
+      "status": "Aktif Kullanımda (Phase 6C)"
+    },
+    {
+      "fileName": "s27.webp",
+      "relativePath": "public/assets/chance-cards/s27.webp",
+      "category": "chance-card",
+      "width": 768,
+      "height": 512,
+      "fileSizeBytes": 124688,
+      "manifestKey": "CHANCE_CARD_ASSETS['S27']",
+      "usedInComponents": [
+        "src/components/cards/CardDrawModal.tsx"
+      ],
+      "status": "Aktif Kullanımda (Phase 6C)"
+    },
+    {
+      "fileName": "s28.webp",
+      "relativePath": "public/assets/chance-cards/s28.webp",
+      "category": "chance-card",
+      "width": 768,
+      "height": 512,
+      "fileSizeBytes": 120262,
+      "manifestKey": "CHANCE_CARD_ASSETS['S28']",
+      "usedInComponents": [
+        "src/components/cards/CardDrawModal.tsx"
+      ],
+      "status": "Aktif Kullanımda (Phase 6C)"
+    },
+    {
+      "fileName": "s29.webp",
+      "relativePath": "public/assets/chance-cards/s29.webp",
+      "category": "chance-card",
+      "width": 768,
+      "height": 512,
+      "fileSizeBytes": 126506,
+      "manifestKey": "CHANCE_CARD_ASSETS['S29']",
+      "usedInComponents": [
+        "src/components/cards/CardDrawModal.tsx"
+      ],
+      "status": "Aktif Kullanımda (Phase 6C)"
+    },
+    {
+      "fileName": "s30.webp",
+      "relativePath": "public/assets/chance-cards/s30.webp",
+      "category": "chance-card",
+      "width": 768,
+      "height": 512,
+      "fileSizeBytes": 125920,
+      "manifestKey": "CHANCE_CARD_ASSETS['S30']",
+      "usedInComponents": [
+        "src/components/cards/CardDrawModal.tsx"
+      ],
+      "status": "Aktif Kullanımda (Phase 6C)"
+    },
+    {
+      "fileName": "s31.webp",
+      "relativePath": "public/assets/chance-cards/s31.webp",
+      "category": "chance-card",
+      "width": 768,
+      "height": 512,
+      "fileSizeBytes": 149310,
+      "manifestKey": "CHANCE_CARD_ASSETS['S31']",
+      "usedInComponents": [
+        "src/components/cards/CardDrawModal.tsx"
+      ],
+      "status": "Aktif Kullanımda (Phase 6C)"
+    },
+    {
+      "fileName": "s32.webp",
+      "relativePath": "public/assets/chance-cards/s32.webp",
+      "category": "chance-card",
+      "width": 768,
+      "height": 512,
+      "fileSizeBytes": 141358,
+      "manifestKey": "CHANCE_CARD_ASSETS['S32']",
+      "usedInComponents": [
+        "src/components/cards/CardDrawModal.tsx"
+      ],
+      "status": "Aktif Kullanımda (Phase 6C)"
+    },
+    {
+      "fileName": "s33.webp",
+      "relativePath": "public/assets/chance-cards/s33.webp",
+      "category": "chance-card",
+      "width": 768,
+      "height": 512,
+      "fileSizeBytes": 148684,
+      "manifestKey": "CHANCE_CARD_ASSETS['S33']",
+      "usedInComponents": [
+        "src/components/cards/CardDrawModal.tsx"
+      ],
+      "status": "Aktif Kullanımda (Phase 6C)"
+    },
+    {
+      "fileName": "s34.webp",
+      "relativePath": "public/assets/chance-cards/s34.webp",
+      "category": "chance-card",
+      "width": 768,
+      "height": 512,
+      "fileSizeBytes": 133120,
+      "manifestKey": "CHANCE_CARD_ASSETS['S34']",
+      "usedInComponents": [
+        "src/components/cards/CardDrawModal.tsx"
+      ],
+      "status": "Aktif Kullanımda (Phase 6C)"
+    },
+    {
+      "fileName": "s35.webp",
+      "relativePath": "public/assets/chance-cards/s35.webp",
+      "category": "chance-card",
+      "width": 768,
+      "height": 512,
+      "fileSizeBytes": 161358,
+      "manifestKey": "CHANCE_CARD_ASSETS['S35']",
+      "usedInComponents": [
+        "src/components/cards/CardDrawModal.tsx"
+      ],
+      "status": "Aktif Kullanımda (Phase 6C)"
+    },
+    {
+      "fileName": "s36.webp",
+      "relativePath": "public/assets/chance-cards/s36.webp",
+      "category": "chance-card",
+      "width": 768,
+      "height": 512,
+      "fileSizeBytes": 131442,
+      "manifestKey": "CHANCE_CARD_ASSETS['S36']",
+      "usedInComponents": [
+        "src/components/cards/CardDrawModal.tsx"
+      ],
+      "status": "Aktif Kullanımda (Phase 6C)"
+    },
+    {
+      "fileName": "s37.webp",
+      "relativePath": "public/assets/chance-cards/s37.webp",
+      "category": "chance-card",
+      "width": 768,
+      "height": 512,
+      "fileSizeBytes": 159876,
+      "manifestKey": "CHANCE_CARD_ASSETS['S37']",
+      "usedInComponents": [
+        "src/components/cards/CardDrawModal.tsx"
+      ],
+      "status": "Aktif Kullanımda (Phase 6C)"
+    },
+    {
+      "fileName": "s38.webp",
+      "relativePath": "public/assets/chance-cards/s38.webp",
+      "category": "chance-card",
+      "width": 768,
+      "height": 512,
+      "fileSizeBytes": 157340,
+      "manifestKey": "CHANCE_CARD_ASSETS['S38']",
+      "usedInComponents": [
+        "src/components/cards/CardDrawModal.tsx"
+      ],
+      "status": "Aktif Kullanımda (Phase 6C)"
+    },
+    {
+      "fileName": "s39.webp",
+      "relativePath": "public/assets/chance-cards/s39.webp",
+      "category": "chance-card",
+      "width": 768,
+      "height": 512,
+      "fileSizeBytes": 151128,
+      "manifestKey": "CHANCE_CARD_ASSETS['S39']",
+      "usedInComponents": [
+        "src/components/cards/CardDrawModal.tsx"
+      ],
+      "status": "Aktif Kullanımda (Phase 6C)"
+    },
+    {
+      "fileName": "s40.webp",
+      "relativePath": "public/assets/chance-cards/s40.webp",
+      "category": "chance-card",
+      "width": 768,
+      "height": 512,
+      "fileSizeBytes": 134738,
+      "manifestKey": "CHANCE_CARD_ASSETS['S40']",
+      "usedInComponents": [
+        "src/components/cards/CardDrawModal.tsx"
+      ],
+      "status": "Aktif Kullanımda (Phase 6C)"
+    },
+    {
+      "fileName": "gece.webp",
+      "relativePath": "public/assets/characters/gece.webp",
+      "category": "character-card",
+      "width": 402,
+      "height": 545,
+      "fileSizeBytes": 55892,
+      "manifestKey": "CHARACTER_CARD_ASSETS['gece']",
+      "usedInComponents": [
+        "src/components/game/SetupWizard.tsx"
+      ],
+      "status": "Aktif Kullanımda"
+    },
+    {
+      "fileName": "karamel.webp",
+      "relativePath": "public/assets/characters/karamel.webp",
+      "category": "character-card",
+      "width": 407,
+      "height": 545,
+      "fileSizeBytes": 63480,
+      "manifestKey": "CHARACTER_CARD_ASSETS['karamel']",
+      "usedInComponents": [
+        "src/components/game/SetupWizard.tsx"
+      ],
+      "status": "Aktif Kullanımda"
+    },
+    {
+      "fileName": "misket.webp",
+      "relativePath": "public/assets/characters/misket.webp",
+      "category": "character-card",
+      "width": 401,
+      "height": 545,
+      "fileSizeBytes": 65836,
+      "manifestKey": "CHARACTER_CARD_ASSETS['misket']",
+      "usedInComponents": [
+        "src/components/game/SetupWizard.tsx"
+      ],
+      "status": "Aktif Kullanımda"
+    },
+    {
+      "fileName": "pamuk.webp",
+      "relativePath": "public/assets/characters/pamuk.webp",
+      "category": "character-card",
+      "width": 407,
+      "height": 537,
+      "fileSizeBytes": 57296,
+      "manifestKey": "CHARACTER_CARD_ASSETS['pamuk']",
+      "usedInComponents": [
+        "src/components/game/SetupWizard.tsx"
+      ],
+      "status": "Aktif Kullanımda"
+    },
+    {
+      "fileName": "gece.webp",
+      "relativePath": "public/assets/characters/portraits/gece.webp",
+      "category": "character-portrait",
+      "width": 365,
+      "height": 302,
+      "fileSizeBytes": 30272,
+      "manifestKey": "CHARACTER_PORTRAIT_ASSETS['gece']",
+      "usedInComponents": [
+        "src/components/players/ActivePlayerPanel.tsx",
+        "src/components/game/GameScreen.tsx",
+        "src/components/game/StartingRollScreen.tsx",
+        "src/components/game/TurnHandoverOverlay.tsx",
+        "src/components/game/GameOverScreen.tsx"
+      ],
+      "status": "Aktif Kullanımda"
+    },
+    {
+      "fileName": "karamel.webp",
+      "relativePath": "public/assets/characters/portraits/karamel.webp",
+      "category": "character-portrait",
+      "width": 369,
+      "height": 302,
+      "fileSizeBytes": 35082,
+      "manifestKey": "CHARACTER_PORTRAIT_ASSETS['karamel']",
+      "usedInComponents": [
+        "src/components/players/ActivePlayerPanel.tsx",
+        "src/components/game/GameScreen.tsx",
+        "src/components/game/StartingRollScreen.tsx",
+        "src/components/game/TurnHandoverOverlay.tsx",
+        "src/components/game/GameOverScreen.tsx"
+      ],
+      "status": "Aktif Kullanımda"
+    },
+    {
+      "fileName": "misket.webp",
+      "relativePath": "public/assets/characters/portraits/misket.webp",
+      "category": "character-portrait",
+      "width": 364,
+      "height": 302,
+      "fileSizeBytes": 37510,
+      "manifestKey": "CHARACTER_PORTRAIT_ASSETS['misket']",
+      "usedInComponents": [
+        "src/components/players/ActivePlayerPanel.tsx",
+        "src/components/game/GameScreen.tsx",
+        "src/components/game/StartingRollScreen.tsx",
+        "src/components/game/TurnHandoverOverlay.tsx",
+        "src/components/game/GameOverScreen.tsx"
+      ],
+      "status": "Aktif Kullanımda"
+    },
+    {
+      "fileName": "pamuk.webp",
+      "relativePath": "public/assets/characters/portraits/pamuk.webp",
+      "category": "character-portrait",
+      "width": 369,
+      "height": 302,
+      "fileSizeBytes": 31000,
+      "manifestKey": "CHARACTER_PORTRAIT_ASSETS['pamuk']",
+      "usedInComponents": [
+        "src/components/players/ActivePlayerPanel.tsx",
+        "src/components/game/GameScreen.tsx",
+        "src/components/game/StartingRollScreen.tsx",
+        "src/components/game/TurnHandoverOverlay.tsx",
+        "src/components/game/GameOverScreen.tsx"
+      ],
+      "status": "Aktif Kullanımda"
+    },
+    {
+      "fileName": "tarcin.webp",
+      "relativePath": "public/assets/characters/portraits/tarcin.webp",
+      "category": "character-portrait",
+      "width": 364,
+      "height": 302,
+      "fileSizeBytes": 35432,
+      "manifestKey": "CHARACTER_PORTRAIT_ASSETS['tarcin']",
+      "usedInComponents": [
+        "src/components/players/ActivePlayerPanel.tsx",
+        "src/components/game/GameScreen.tsx",
+        "src/components/game/StartingRollScreen.tsx",
+        "src/components/game/TurnHandoverOverlay.tsx",
+        "src/components/game/GameOverScreen.tsx"
+      ],
+      "status": "Aktif Kullanımda"
+    },
+    {
+      "fileName": "zeytin.webp",
+      "relativePath": "public/assets/characters/portraits/zeytin.webp",
+      "category": "character-portrait",
+      "width": 365,
+      "height": 302,
+      "fileSizeBytes": 31020,
+      "manifestKey": "CHARACTER_PORTRAIT_ASSETS['zeytin']",
+      "usedInComponents": [
+        "src/components/players/ActivePlayerPanel.tsx",
+        "src/components/game/GameScreen.tsx",
+        "src/components/game/StartingRollScreen.tsx",
+        "src/components/game/TurnHandoverOverlay.tsx",
+        "src/components/game/GameOverScreen.tsx"
+      ],
+      "status": "Aktif Kullanımda"
+    },
+    {
+      "fileName": "tarcin.webp",
+      "relativePath": "public/assets/characters/tarcin.webp",
+      "category": "character-card",
+      "width": 401,
+      "height": 537,
+      "fileSizeBytes": 62436,
+      "manifestKey": "CHARACTER_CARD_ASSETS['tarcin']",
+      "usedInComponents": [
+        "src/components/game/SetupWizard.tsx"
+      ],
+      "status": "Aktif Kullanımda"
+    },
+    {
+      "fileName": "zeytin.webp",
+      "relativePath": "public/assets/characters/zeytin.webp",
+      "category": "character-card",
+      "width": 402,
+      "height": 537,
+      "fileSizeBytes": 58738,
+      "manifestKey": "CHARACTER_CARD_ASSETS['zeytin']",
+      "usedInComponents": [
+        "src/components/game/SetupWizard.tsx"
+      ],
+      "status": "Aktif Kullanımda"
+    },
+    {
+      "fileName": "flower-festival.webp",
+      "relativePath": "public/assets/events/flower-festival.webp",
+      "category": "event",
+      "width": 768,
+      "height": 512,
+      "fileSizeBytes": 168214,
+      "manifestKey": "EVENT_ASSETS['flower-festival']",
+      "usedInComponents": [
+        "src/components/cards/SpecialEventModal.tsx",
+        "src/components/cards/TileOutcomeCard.tsx"
+      ],
+      "status": "Aktif Kullanımda (Phase 6C)"
+    },
+    {
+      "fileName": "night-market.webp",
+      "relativePath": "public/assets/events/night-market.webp",
+      "category": "event",
+      "width": 768,
+      "height": 512,
+      "fileSizeBytes": 159652,
+      "manifestKey": "EVENT_ASSETS['night-market']",
+      "usedInComponents": [
+        "src/components/cards/SpecialEventModal.tsx",
+        "src/components/cards/TileOutcomeCard.tsx"
+      ],
+      "status": "Aktif Kullanımda (Phase 6C)"
+    },
+    {
+      "fileName": "coins.webp",
+      "relativePath": "public/assets/icons/coins.webp",
+      "category": "icon",
+      "width": 174,
+      "height": 112,
+      "fileSizeBytes": 5884,
+      "manifestKey": "ICON_ASSETS['coins']",
+      "usedInComponents": [
+        "src/components/players/ActivePlayerPanel.tsx"
+      ],
+      "status": "Aktif Kullanımda"
+    },
+    {
+      "fileName": "dice-pair.webp",
+      "relativePath": "public/assets/icons/dice-pair.webp",
+      "category": "icon",
+      "width": 274,
+      "height": 171,
+      "fileSizeBytes": 8640,
+      "manifestKey": "ICON_ASSETS['dice-pair']",
+      "usedInComponents": [
+        "src/components/game/StartingRollScreen.tsx"
+      ],
+      "status": "Aktif Kullanımda"
+    },
+    {
+      "fileName": "trophy.webp",
+      "relativePath": "public/assets/icons/trophy.webp",
+      "category": "icon",
+      "width": 133,
+      "height": 116,
+      "fileSizeBytes": 4826,
+      "manifestKey": "ICON_ASSETS['trophy']",
+      "usedInComponents": [
+        "src/components/game/GameOverScreen.tsx"
+      ],
+      "status": "Aktif Kullanımda"
+    },
+    {
+      "fileName": "altin-kurdele.webp",
+      "relativePath": "public/assets/items/altin-kurdele.webp",
+      "category": "item",
+      "width": 512,
+      "height": 512,
+      "fileSizeBytes": 44358,
+      "manifestKey": "ITEM_ASSETS['altin-kurdele']",
+      "usedInComponents": [
+        "src/components/inventory/InventoryBar.tsx",
+        "src/components/inventory/ItemDetailModal.tsx",
+        "src/components/shop/ShopModal.tsx",
+        "src/components/shop/UpgradeShopModal.tsx",
+        "src/components/cards/DiceModifierModal.tsx",
+        "src/components/cards/DoubleDiceModal.tsx",
+        "src/components/cards/ExpenseDefenseModal.tsx",
+        "src/components/cards/RewardInventoryModal.tsx",
+        "src/components/shop/FullInventoryReplaceModal.tsx"
+      ],
+      "status": "Aktif Kullanımda (Phase 6B)"
+    },
+    {
+      "fileName": "carsi-pasaportu.webp",
+      "relativePath": "public/assets/items/carsi-pasaportu.webp",
+      "category": "item",
+      "width": 512,
+      "height": 512,
+      "fileSizeBytes": 71704,
+      "manifestKey": "ITEM_ASSETS['carsi-pasaportu']",
+      "usedInComponents": [
+        "src/components/inventory/InventoryBar.tsx",
+        "src/components/inventory/ItemDetailModal.tsx",
+        "src/components/shop/ShopModal.tsx",
+        "src/components/shop/UpgradeShopModal.tsx",
+        "src/components/cards/DiceModifierModal.tsx",
+        "src/components/cards/DoubleDiceModal.tsx",
+        "src/components/cards/ExpenseDefenseModal.tsx",
+        "src/components/cards/RewardInventoryModal.tsx",
+        "src/components/shop/FullInventoryReplaceModal.tsx"
+      ],
+      "status": "Aktif Kullanımda (Phase 6B)"
+    },
+    {
+      "fileName": "cifte-zar.webp",
+      "relativePath": "public/assets/items/cifte-zar.webp",
+      "category": "item",
+      "width": 512,
+      "height": 512,
+      "fileSizeBytes": 65990,
+      "manifestKey": "ITEM_ASSETS['cifte-zar']",
+      "usedInComponents": [
+        "src/components/inventory/InventoryBar.tsx",
+        "src/components/inventory/ItemDetailModal.tsx",
+        "src/components/shop/ShopModal.tsx",
+        "src/components/shop/UpgradeShopModal.tsx",
+        "src/components/cards/DiceModifierModal.tsx",
+        "src/components/cards/DoubleDiceModal.tsx",
+        "src/components/cards/ExpenseDefenseModal.tsx",
+        "src/components/cards/RewardInventoryModal.tsx",
+        "src/components/shop/FullInventoryReplaceModal.tsx"
+      ],
+      "status": "Aktif Kullanımda (Phase 6B)"
+    },
+    {
+      "fileName": "hediye-paketi.webp",
+      "relativePath": "public/assets/items/hediye-paketi.webp",
+      "category": "item",
+      "width": 512,
+      "height": 512,
+      "fileSizeBytes": 48384,
+      "manifestKey": "ITEM_ASSETS['hediye-paketi']",
+      "usedInComponents": [
+        "src/components/inventory/InventoryBar.tsx",
+        "src/components/inventory/ItemDetailModal.tsx",
+        "src/components/shop/ShopModal.tsx",
+        "src/components/shop/UpgradeShopModal.tsx",
+        "src/components/cards/DiceModifierModal.tsx",
+        "src/components/cards/DoubleDiceModal.tsx",
+        "src/components/cards/ExpenseDefenseModal.tsx",
+        "src/components/cards/RewardInventoryModal.tsx",
+        "src/components/shop/FullInventoryReplaceModal.tsx"
+      ],
+      "status": "Aktif Kullanımda (Phase 6B)"
+    },
+    {
+      "fileName": "hizli-teslimat.webp",
+      "relativePath": "public/assets/items/hizli-teslimat.webp",
+      "category": "item",
+      "width": 512,
+      "height": 512,
+      "fileSizeBytes": 57480,
+      "manifestKey": "ITEM_ASSETS['hizli-teslimat']",
+      "usedInComponents": [
+        "src/components/inventory/InventoryBar.tsx",
+        "src/components/inventory/ItemDetailModal.tsx",
+        "src/components/shop/ShopModal.tsx",
+        "src/components/shop/UpgradeShopModal.tsx",
+        "src/components/cards/DiceModifierModal.tsx",
+        "src/components/cards/DoubleDiceModal.tsx",
+        "src/components/cards/ExpenseDefenseModal.tsx",
+        "src/components/cards/RewardInventoryModal.tsx",
+        "src/components/shop/FullInventoryReplaceModal.tsx"
+      ],
+      "status": "Aktif Kullanımda (Phase 6B)"
+    },
+    {
+      "fileName": "indirim-kuponu.webp",
+      "relativePath": "public/assets/items/indirim-kuponu.webp",
+      "category": "item",
+      "width": 118,
+      "height": 97,
+      "fileSizeBytes": 4626,
+      "manifestKey": "ITEM_ASSETS['indirim-kuponu']",
+      "usedInComponents": [
+        "src/components/inventory/InventoryBar.tsx",
+        "src/components/inventory/ItemDetailModal.tsx",
+        "src/components/shop/ShopModal.tsx",
+        "src/components/shop/UpgradeShopModal.tsx",
+        "src/components/cards/DiceModifierModal.tsx",
+        "src/components/cards/DoubleDiceModal.tsx",
+        "src/components/cards/ExpenseDefenseModal.tsx",
+        "src/components/cards/RewardInventoryModal.tsx",
+        "src/components/shop/FullInventoryReplaceModal.tsx"
+      ],
+      "status": "Aktif Kullanımda"
+    },
+    {
+      "fileName": "kestirme-bilet.webp",
+      "relativePath": "public/assets/items/kestirme-bilet.webp",
+      "category": "item",
+      "width": 512,
+      "height": 512,
+      "fileSizeBytes": 68220,
+      "manifestKey": "ITEM_ASSETS['kestirme-bilet']",
+      "usedInComponents": [
+        "src/components/inventory/InventoryBar.tsx",
+        "src/components/inventory/ItemDetailModal.tsx",
+        "src/components/shop/ShopModal.tsx",
+        "src/components/shop/UpgradeShopModal.tsx",
+        "src/components/cards/DiceModifierModal.tsx",
+        "src/components/cards/DoubleDiceModal.tsx",
+        "src/components/cards/ExpenseDefenseModal.tsx",
+        "src/components/cards/RewardInventoryModal.tsx",
+        "src/components/shop/FullInventoryReplaceModal.tsx"
+      ],
+      "status": "Aktif Kullanımda (Phase 6B)"
+    },
+    {
+      "fileName": "kurabiye-kutusu.webp",
+      "relativePath": "public/assets/items/kurabiye-kutusu.webp",
+      "category": "item",
+      "width": 512,
+      "height": 512,
+      "fileSizeBytes": 54242,
+      "manifestKey": "ITEM_ASSETS['kurabiye-kutusu']",
+      "usedInComponents": [
+        "src/components/inventory/InventoryBar.tsx",
+        "src/components/inventory/ItemDetailModal.tsx",
+        "src/components/shop/ShopModal.tsx",
+        "src/components/shop/UpgradeShopModal.tsx",
+        "src/components/cards/DiceModifierModal.tsx",
+        "src/components/cards/DoubleDiceModal.tsx",
+        "src/components/cards/ExpenseDefenseModal.tsx",
+        "src/components/cards/RewardInventoryModal.tsx",
+        "src/components/shop/FullInventoryReplaceModal.tsx"
+      ],
+      "status": "Aktif Kullanımda (Phase 6B)"
+    },
+    {
+      "fileName": "musteri-cani.webp",
+      "relativePath": "public/assets/items/musteri-cani.webp",
+      "category": "item",
+      "width": 512,
+      "height": 512,
+      "fileSizeBytes": 55412,
+      "manifestKey": "ITEM_ASSETS['musteri-cani']",
+      "usedInComponents": [
+        "src/components/inventory/InventoryBar.tsx",
+        "src/components/inventory/ItemDetailModal.tsx",
+        "src/components/shop/ShopModal.tsx",
+        "src/components/shop/UpgradeShopModal.tsx",
+        "src/components/cards/DiceModifierModal.tsx",
+        "src/components/cards/DoubleDiceModal.tsx",
+        "src/components/cards/ExpenseDefenseModal.tsx",
+        "src/components/cards/RewardInventoryModal.tsx",
+        "src/components/shop/FullInventoryReplaceModal.tsx"
+      ],
+      "status": "Aktif Kullanımda (Phase 6B)"
+    },
+    {
+      "fileName": "ortak-ikram.webp",
+      "relativePath": "public/assets/items/ortak-ikram.webp",
+      "category": "item",
+      "width": 512,
+      "height": 512,
+      "fileSizeBytes": 49658,
+      "manifestKey": "ITEM_ASSETS['ortak-ikram']",
+      "usedInComponents": [
+        "src/components/inventory/InventoryBar.tsx",
+        "src/components/inventory/ItemDetailModal.tsx",
+        "src/components/shop/ShopModal.tsx",
+        "src/components/shop/UpgradeShopModal.tsx",
+        "src/components/cards/DiceModifierModal.tsx",
+        "src/components/cards/DoubleDiceModal.tsx",
+        "src/components/cards/ExpenseDefenseModal.tsx",
+        "src/components/cards/RewardInventoryModal.tsx",
+        "src/components/shop/FullInventoryReplaceModal.tsx"
+      ],
+      "status": "Aktif Kullanımda (Phase 6B)"
+    },
+    {
+      "fileName": "pati-haritasi.webp",
+      "relativePath": "public/assets/items/pati-haritasi.webp",
+      "category": "item",
+      "width": 512,
+      "height": 512,
+      "fileSizeBytes": 87242,
+      "manifestKey": "ITEM_ASSETS['pati-haritasi']",
+      "usedInComponents": [
+        "src/components/inventory/InventoryBar.tsx",
+        "src/components/inventory/ItemDetailModal.tsx",
+        "src/components/shop/ShopModal.tsx",
+        "src/components/shop/UpgradeShopModal.tsx",
+        "src/components/cards/DiceModifierModal.tsx",
+        "src/components/cards/DoubleDiceModal.tsx",
+        "src/components/cards/ExpenseDefenseModal.tsx",
+        "src/components/cards/RewardInventoryModal.tsx",
+        "src/components/shop/FullInventoryReplaceModal.tsx"
+      ],
+      "status": "Aktif Kullanımda (Phase 6B)"
+    },
+    {
+      "fileName": "pazar-kuponu.webp",
+      "relativePath": "public/assets/items/pazar-kuponu.webp",
+      "category": "item",
+      "width": 512,
+      "height": 512,
+      "fileSizeBytes": 65004,
+      "manifestKey": "ITEM_ASSETS['pazar-kuponu']",
+      "usedInComponents": [
+        "src/components/inventory/InventoryBar.tsx",
+        "src/components/inventory/ItemDetailModal.tsx",
+        "src/components/shop/ShopModal.tsx",
+        "src/components/shop/UpgradeShopModal.tsx",
+        "src/components/cards/DiceModifierModal.tsx",
+        "src/components/cards/DoubleDiceModal.tsx",
+        "src/components/cards/ExpenseDefenseModal.tsx",
+        "src/components/cards/RewardInventoryModal.tsx",
+        "src/components/shop/FullInventoryReplaceModal.tsx"
+      ],
+      "status": "Aktif Kullanımda (Phase 6B)"
+    },
+    {
+      "fileName": "reklam-brosuru.webp",
+      "relativePath": "public/assets/items/reklam-brosuru.webp",
+      "category": "item",
+      "width": 512,
+      "height": 512,
+      "fileSizeBytes": 74762,
+      "manifestKey": "ITEM_ASSETS['reklam-brosuru']",
+      "usedInComponents": [
+        "src/components/inventory/InventoryBar.tsx",
+        "src/components/inventory/ItemDetailModal.tsx",
+        "src/components/shop/ShopModal.tsx",
+        "src/components/shop/UpgradeShopModal.tsx",
+        "src/components/cards/DiceModifierModal.tsx",
+        "src/components/cards/DoubleDiceModal.tsx",
+        "src/components/cards/ExpenseDefenseModal.tsx",
+        "src/components/cards/RewardInventoryModal.tsx",
+        "src/components/shop/FullInventoryReplaceModal.tsx"
+      ],
+      "status": "Aktif Kullanımda (Phase 6B)"
+    },
+    {
+      "fileName": "sans-tilsimi.webp",
+      "relativePath": "public/assets/items/sans-tilsimi.webp",
+      "category": "item",
+      "width": 142,
+      "height": 166,
+      "fileSizeBytes": 7234,
+      "manifestKey": "ITEM_ASSETS['sans-tilsimi']",
+      "usedInComponents": [
+        "src/components/inventory/InventoryBar.tsx",
+        "src/components/inventory/ItemDetailModal.tsx",
+        "src/components/shop/ShopModal.tsx",
+        "src/components/shop/UpgradeShopModal.tsx",
+        "src/components/cards/DiceModifierModal.tsx",
+        "src/components/cards/DoubleDiceModal.tsx",
+        "src/components/cards/ExpenseDefenseModal.tsx",
+        "src/components/cards/RewardInventoryModal.tsx",
+        "src/components/shop/FullInventoryReplaceModal.tsx"
+      ],
+      "status": "Aktif Kullanımda"
+    },
+    {
+      "fileName": "semsiye.webp",
+      "relativePath": "public/assets/items/semsiye.webp",
+      "category": "item",
+      "width": 512,
+      "height": 512,
+      "fileSizeBytes": 61870,
+      "manifestKey": "ITEM_ASSETS['semsiye']",
+      "usedInComponents": [
+        "src/components/inventory/InventoryBar.tsx",
+        "src/components/inventory/ItemDetailModal.tsx",
+        "src/components/shop/ShopModal.tsx",
+        "src/components/shop/UpgradeShopModal.tsx",
+        "src/components/cards/DiceModifierModal.tsx",
+        "src/components/cards/DoubleDiceModal.tsx",
+        "src/components/cards/ExpenseDefenseModal.tsx",
+        "src/components/cards/RewardInventoryModal.tsx",
+        "src/components/shop/FullInventoryReplaceModal.tsx"
+      ],
+      "status": "Aktif Kullanımda (Phase 6B)"
+    },
+    {
+      "fileName": "sigorta-policesi.webp",
+      "relativePath": "public/assets/items/sigorta-policesi.webp",
+      "category": "item",
+      "width": 512,
+      "height": 512,
+      "fileSizeBytes": 67628,
+      "manifestKey": "ITEM_ASSETS['sigorta-policesi']",
+      "usedInComponents": [
+        "src/components/inventory/InventoryBar.tsx",
+        "src/components/inventory/ItemDetailModal.tsx",
+        "src/components/shop/ShopModal.tsx",
+        "src/components/shop/UpgradeShopModal.tsx",
+        "src/components/cards/DiceModifierModal.tsx",
+        "src/components/cards/DoubleDiceModal.tsx",
+        "src/components/cards/ExpenseDefenseModal.tsx",
+        "src/components/cards/RewardInventoryModal.tsx",
+        "src/components/shop/FullInventoryReplaceModal.tsx"
+      ],
+      "status": "Aktif Kullanımda (Phase 6B)"
+    },
+    {
+      "fileName": "takas-fisi.webp",
+      "relativePath": "public/assets/items/takas-fisi.webp",
+      "category": "item",
+      "width": 512,
+      "height": 512,
+      "fileSizeBytes": 47114,
+      "manifestKey": "ITEM_ASSETS['takas-fisi']",
+      "usedInComponents": [
+        "src/components/inventory/InventoryBar.tsx",
+        "src/components/inventory/ItemDetailModal.tsx",
+        "src/components/shop/ShopModal.tsx",
+        "src/components/shop/UpgradeShopModal.tsx",
+        "src/components/cards/DiceModifierModal.tsx",
+        "src/components/cards/DoubleDiceModal.tsx",
+        "src/components/cards/ExpenseDefenseModal.tsx",
+        "src/components/cards/RewardInventoryModal.tsx",
+        "src/components/shop/FullInventoryReplaceModal.tsx"
+      ],
+      "status": "Aktif Kullanımda (Phase 6B)"
+    },
+    {
+      "fileName": "tamir-cantasi.webp",
+      "relativePath": "public/assets/items/tamir-cantasi.webp",
+      "category": "item",
+      "width": 512,
+      "height": 512,
+      "fileSizeBytes": 73108,
+      "manifestKey": "ITEM_ASSETS['tamir-cantasi']",
+      "usedInComponents": [
+        "src/components/inventory/InventoryBar.tsx",
+        "src/components/inventory/ItemDetailModal.tsx",
+        "src/components/shop/ShopModal.tsx",
+        "src/components/shop/UpgradeShopModal.tsx",
+        "src/components/cards/DiceModifierModal.tsx",
+        "src/components/cards/DoubleDiceModal.tsx",
+        "src/components/cards/ExpenseDefenseModal.tsx",
+        "src/components/cards/RewardInventoryModal.tsx",
+        "src/components/shop/FullInventoryReplaceModal.tsx"
+      ],
+      "status": "Aktif Kullanımda (Phase 6B)"
+    },
+    {
+      "fileName": "tekrar-sansi.webp",
+      "relativePath": "public/assets/items/tekrar-sansi.webp",
+      "category": "item",
+      "width": 512,
+      "height": 512,
+      "fileSizeBytes": 67552,
+      "manifestKey": "ITEM_ASSETS['tekrar-sansi']",
+      "usedInComponents": [
+        "src/components/inventory/InventoryBar.tsx",
+        "src/components/inventory/ItemDetailModal.tsx",
+        "src/components/shop/ShopModal.tsx",
+        "src/components/shop/UpgradeShopModal.tsx",
+        "src/components/cards/DiceModifierModal.tsx",
+        "src/components/cards/DoubleDiceModal.tsx",
+        "src/components/cards/ExpenseDefenseModal.tsx",
+        "src/components/cards/RewardInventoryModal.tsx",
+        "src/components/shop/FullInventoryReplaceModal.tsx"
+      ],
+      "status": "Aktif Kullanımda (Phase 6B)"
+    },
+    {
+      "fileName": "vitrin-cilasi.webp",
+      "relativePath": "public/assets/items/vitrin-cilasi.webp",
+      "category": "item",
+      "width": 512,
+      "height": 512,
+      "fileSizeBytes": 47298,
+      "manifestKey": "ITEM_ASSETS['vitrin-cilasi']",
+      "usedInComponents": [
+        "src/components/inventory/InventoryBar.tsx",
+        "src/components/inventory/ItemDetailModal.tsx",
+        "src/components/shop/ShopModal.tsx",
+        "src/components/shop/UpgradeShopModal.tsx",
+        "src/components/cards/DiceModifierModal.tsx",
+        "src/components/cards/DoubleDiceModal.tsx",
+        "src/components/cards/ExpenseDefenseModal.tsx",
+        "src/components/cards/RewardInventoryModal.tsx",
+        "src/components/shop/FullInventoryReplaceModal.tsx"
+      ],
+      "status": "Aktif Kullanımda (Phase 6B)"
+    },
+    {
+      "fileName": "r01.webp",
+      "relativePath": "public/assets/reward-cards/r01.webp",
+      "category": "reward-card",
+      "width": 768,
+      "height": 512,
+      "fileSizeBytes": 100522,
+      "manifestKey": "REWARD_CARD_ASSETS['R01']",
+      "usedInComponents": [
+        "src/components/cards/CardDrawModal.tsx"
+      ],
+      "status": "Aktif Kullanımda (Phase 6C)"
+    },
+    {
+      "fileName": "r02.webp",
+      "relativePath": "public/assets/reward-cards/r02.webp",
+      "category": "reward-card",
+      "width": 768,
+      "height": 512,
+      "fileSizeBytes": 100396,
+      "manifestKey": "REWARD_CARD_ASSETS['R02']",
+      "usedInComponents": [
+        "src/components/cards/CardDrawModal.tsx"
+      ],
+      "status": "Aktif Kullanımda (Phase 6C)"
+    },
+    {
+      "fileName": "r03.webp",
+      "relativePath": "public/assets/reward-cards/r03.webp",
+      "category": "reward-card",
+      "width": 768,
+      "height": 512,
+      "fileSizeBytes": 96140,
+      "manifestKey": "REWARD_CARD_ASSETS['R03']",
+      "usedInComponents": [
+        "src/components/cards/CardDrawModal.tsx"
+      ],
+      "status": "Aktif Kullanımda (Phase 6C)"
+    },
+    {
+      "fileName": "r04.webp",
+      "relativePath": "public/assets/reward-cards/r04.webp",
+      "category": "reward-card",
+      "width": 768,
+      "height": 512,
+      "fileSizeBytes": 91044,
+      "manifestKey": "REWARD_CARD_ASSETS['R04']",
+      "usedInComponents": [
+        "src/components/cards/CardDrawModal.tsx"
+      ],
+      "status": "Aktif Kullanımda (Phase 6C)"
+    },
+    {
+      "fileName": "r05.webp",
+      "relativePath": "public/assets/reward-cards/r05.webp",
+      "category": "reward-card",
+      "width": 768,
+      "height": 512,
+      "fileSizeBytes": 122730,
+      "manifestKey": "REWARD_CARD_ASSETS['R05']",
+      "usedInComponents": [
+        "src/components/cards/CardDrawModal.tsx"
+      ],
+      "status": "Aktif Kullanımda (Phase 6C)"
+    },
+    {
+      "fileName": "r06.webp",
+      "relativePath": "public/assets/reward-cards/r06.webp",
+      "category": "reward-card",
+      "width": 768,
+      "height": 512,
+      "fileSizeBytes": 86334,
+      "manifestKey": "REWARD_CARD_ASSETS['R06']",
+      "usedInComponents": [
+        "src/components/cards/CardDrawModal.tsx"
+      ],
+      "status": "Aktif Kullanımda (Phase 6C)"
+    },
+    {
+      "fileName": "r07.webp",
+      "relativePath": "public/assets/reward-cards/r07.webp",
+      "category": "reward-card",
+      "width": 768,
+      "height": 512,
+      "fileSizeBytes": 91332,
+      "manifestKey": "REWARD_CARD_ASSETS['R07']",
+      "usedInComponents": [
+        "src/components/cards/CardDrawModal.tsx"
+      ],
+      "status": "Aktif Kullanımda (Phase 6C)"
+    },
+    {
+      "fileName": "r08.webp",
+      "relativePath": "public/assets/reward-cards/r08.webp",
+      "category": "reward-card",
+      "width": 768,
+      "height": 512,
+      "fileSizeBytes": 95892,
+      "manifestKey": "REWARD_CARD_ASSETS['R08']",
+      "usedInComponents": [
+        "src/components/cards/CardDrawModal.tsx"
+      ],
+      "status": "Aktif Kullanımda (Phase 6C)"
+    },
+    {
+      "fileName": "r09.webp",
+      "relativePath": "public/assets/reward-cards/r09.webp",
+      "category": "reward-card",
+      "width": 768,
+      "height": 512,
+      "fileSizeBytes": 87396,
+      "manifestKey": "REWARD_CARD_ASSETS['R09']",
+      "usedInComponents": [
+        "src/components/cards/CardDrawModal.tsx"
+      ],
+      "status": "Aktif Kullanımda (Phase 6C)"
+    },
+    {
+      "fileName": "r10.webp",
+      "relativePath": "public/assets/reward-cards/r10.webp",
+      "category": "reward-card",
+      "width": 768,
+      "height": 512,
+      "fileSizeBytes": 87172,
+      "manifestKey": "REWARD_CARD_ASSETS['R10']",
+      "usedInComponents": [
+        "src/components/cards/CardDrawModal.tsx"
+      ],
+      "status": "Aktif Kullanımda (Phase 6C)"
+    },
+    {
+      "fileName": "r11.webp",
+      "relativePath": "public/assets/reward-cards/r11.webp",
+      "category": "reward-card",
+      "width": 768,
+      "height": 512,
+      "fileSizeBytes": 93328,
+      "manifestKey": "REWARD_CARD_ASSETS['R11']",
+      "usedInComponents": [
+        "src/components/cards/CardDrawModal.tsx"
+      ],
+      "status": "Aktif Kullanımda (Phase 6C)"
+    },
+    {
+      "fileName": "r12.webp",
+      "relativePath": "public/assets/reward-cards/r12.webp",
+      "category": "reward-card",
+      "width": 768,
+      "height": 512,
+      "fileSizeBytes": 100238,
+      "manifestKey": "REWARD_CARD_ASSETS['R12']",
+      "usedInComponents": [
+        "src/components/cards/CardDrawModal.tsx"
+      ],
+      "status": "Aktif Kullanımda (Phase 6C)"
+    },
+    {
+      "fileName": "mones.webp",
+      "relativePath": "public/assets/tokens/mones.webp",
+      "category": "token",
+      "width": 109,
+      "height": 118,
+      "fileSizeBytes": 2672,
+      "manifestKey": "TOKEN_ASSETS['mones']",
+      "usedInComponents": [
+        "src/components/board/PlayerToken.tsx"
+      ],
+      "status": "Aktif Kullanımda"
+    },
+    {
+      "fileName": "pril.webp",
+      "relativePath": "public/assets/tokens/pril.webp",
+      "category": "token",
+      "width": 107,
+      "height": 118,
+      "fileSizeBytes": 3220,
+      "manifestKey": "TOKEN_ASSETS['pril']",
+      "usedInComponents": [
+        "src/components/board/PlayerToken.tsx"
+      ],
+      "status": "Aktif Kullanımda"
+    },
+    {
+      "fileName": "u01.webp",
+      "relativePath": "public/assets/upgrades/u01.webp",
+      "category": "upgrade",
+      "width": 512,
+      "height": 512,
+      "fileSizeBytes": 70450,
+      "manifestKey": "UPGRADE_ASSETS['U01']",
+      "usedInComponents": [
+        "src/components/shop/UpgradeShopModal.tsx",
+        "src/components/business/BusinessDetailsModal.tsx",
+        "src/components/business/LevelUpCelebrationModal.tsx"
+      ],
+      "status": "Aktif Kullanımda (Phase 6B)"
+    },
+    {
+      "fileName": "u02.webp",
+      "relativePath": "public/assets/upgrades/u02.webp",
+      "category": "upgrade",
+      "width": 512,
+      "height": 512,
+      "fileSizeBytes": 88714,
+      "manifestKey": "UPGRADE_ASSETS['U02']",
+      "usedInComponents": [
+        "src/components/shop/UpgradeShopModal.tsx",
+        "src/components/business/BusinessDetailsModal.tsx",
+        "src/components/business/LevelUpCelebrationModal.tsx"
+      ],
+      "status": "Aktif Kullanımda (Phase 6B)"
+    },
+    {
+      "fileName": "u03.webp",
+      "relativePath": "public/assets/upgrades/u03.webp",
+      "category": "upgrade",
+      "width": 512,
+      "height": 512,
+      "fileSizeBytes": 74070,
+      "manifestKey": "UPGRADE_ASSETS['U03']",
+      "usedInComponents": [
+        "src/components/shop/UpgradeShopModal.tsx",
+        "src/components/business/BusinessDetailsModal.tsx",
+        "src/components/business/LevelUpCelebrationModal.tsx"
+      ],
+      "status": "Aktif Kullanımda (Phase 6B)"
+    },
+    {
+      "fileName": "u04.webp",
+      "relativePath": "public/assets/upgrades/u04.webp",
+      "category": "upgrade",
+      "width": 512,
+      "height": 512,
+      "fileSizeBytes": 60018,
+      "manifestKey": "UPGRADE_ASSETS['U04']",
+      "usedInComponents": [
+        "src/components/shop/UpgradeShopModal.tsx",
+        "src/components/business/BusinessDetailsModal.tsx",
+        "src/components/business/LevelUpCelebrationModal.tsx"
+      ],
+      "status": "Aktif Kullanımda (Phase 6B)"
+    },
+    {
+      "fileName": "u05.webp",
+      "relativePath": "public/assets/upgrades/u05.webp",
+      "category": "upgrade",
+      "width": 512,
+      "height": 512,
+      "fileSizeBytes": 73100,
+      "manifestKey": "UPGRADE_ASSETS['U05']",
+      "usedInComponents": [
+        "src/components/shop/UpgradeShopModal.tsx",
+        "src/components/business/BusinessDetailsModal.tsx",
+        "src/components/business/LevelUpCelebrationModal.tsx"
+      ],
+      "status": "Aktif Kullanımda (Phase 6B)"
+    },
+    {
+      "fileName": "u06.webp",
+      "relativePath": "public/assets/upgrades/u06.webp",
+      "category": "upgrade",
+      "width": 512,
+      "height": 512,
+      "fileSizeBytes": 71690,
+      "manifestKey": "UPGRADE_ASSETS['U06']",
+      "usedInComponents": [
+        "src/components/shop/UpgradeShopModal.tsx",
+        "src/components/business/BusinessDetailsModal.tsx",
+        "src/components/business/LevelUpCelebrationModal.tsx"
+      ],
+      "status": "Aktif Kullanımda (Phase 6B)"
+    },
+    {
+      "fileName": "u07.webp",
+      "relativePath": "public/assets/upgrades/u07.webp",
+      "category": "upgrade",
+      "width": 512,
+      "height": 512,
+      "fileSizeBytes": 69058,
+      "manifestKey": "UPGRADE_ASSETS['U07']",
+      "usedInComponents": [
+        "src/components/shop/UpgradeShopModal.tsx",
+        "src/components/business/BusinessDetailsModal.tsx",
+        "src/components/business/LevelUpCelebrationModal.tsx"
+      ],
+      "status": "Aktif Kullanımda (Phase 6B)"
+    },
+    {
+      "fileName": "u08.webp",
+      "relativePath": "public/assets/upgrades/u08.webp",
+      "category": "upgrade",
+      "width": 512,
+      "height": 512,
+      "fileSizeBytes": 63550,
+      "manifestKey": "UPGRADE_ASSETS['U08']",
+      "usedInComponents": [
+        "src/components/shop/UpgradeShopModal.tsx",
+        "src/components/business/BusinessDetailsModal.tsx",
+        "src/components/business/LevelUpCelebrationModal.tsx"
+      ],
+      "status": "Aktif Kullanımda (Phase 6B)"
+    },
+    {
+      "fileName": "u09.webp",
+      "relativePath": "public/assets/upgrades/u09.webp",
+      "category": "upgrade",
+      "width": 512,
+      "height": 512,
+      "fileSizeBytes": 63030,
+      "manifestKey": "UPGRADE_ASSETS['U09']",
+      "usedInComponents": [
+        "src/components/shop/UpgradeShopModal.tsx",
+        "src/components/business/BusinessDetailsModal.tsx",
+        "src/components/business/LevelUpCelebrationModal.tsx"
+      ],
+      "status": "Aktif Kullanımda (Phase 6B)"
+    },
+    {
+      "fileName": "u10.webp",
+      "relativePath": "public/assets/upgrades/u10.webp",
+      "category": "upgrade",
+      "width": 512,
+      "height": 512,
+      "fileSizeBytes": 59544,
+      "manifestKey": "UPGRADE_ASSETS['U10']",
+      "usedInComponents": [
+        "src/components/shop/UpgradeShopModal.tsx",
+        "src/components/business/BusinessDetailsModal.tsx",
+        "src/components/business/LevelUpCelebrationModal.tsx"
+      ],
+      "status": "Aktif Kullanımda (Phase 6B)"
+    },
+    {
+      "fileName": "u11.webp",
+      "relativePath": "public/assets/upgrades/u11.webp",
+      "category": "upgrade",
+      "width": 512,
+      "height": 512,
+      "fileSizeBytes": 68596,
+      "manifestKey": "UPGRADE_ASSETS['U11']",
+      "usedInComponents": [
+        "src/components/shop/UpgradeShopModal.tsx",
+        "src/components/business/BusinessDetailsModal.tsx",
+        "src/components/business/LevelUpCelebrationModal.tsx"
+      ],
+      "status": "Aktif Kullanımda (Phase 6B)"
+    },
+    {
+      "fileName": "u12.webp",
+      "relativePath": "public/assets/upgrades/u12.webp",
+      "category": "upgrade",
+      "width": 512,
+      "height": 512,
+      "fileSizeBytes": 73748,
+      "manifestKey": "UPGRADE_ASSETS['U12']",
+      "usedInComponents": [
+        "src/components/shop/UpgradeShopModal.tsx",
+        "src/components/business/BusinessDetailsModal.tsx",
+        "src/components/business/LevelUpCelebrationModal.tsx"
+      ],
+      "status": "Aktif Kullanımda (Phase 6B)"
+    },
+    {
+      "fileName": "u13.webp",
+      "relativePath": "public/assets/upgrades/u13.webp",
+      "category": "upgrade",
+      "width": 512,
+      "height": 512,
+      "fileSizeBytes": 94234,
+      "manifestKey": "UPGRADE_ASSETS['U13']",
+      "usedInComponents": [
+        "src/components/shop/UpgradeShopModal.tsx",
+        "src/components/business/BusinessDetailsModal.tsx",
+        "src/components/business/LevelUpCelebrationModal.tsx"
+      ],
+      "status": "Aktif Kullanımda (Phase 6B)"
+    },
+    {
+      "fileName": "u14.webp",
+      "relativePath": "public/assets/upgrades/u14.webp",
+      "category": "upgrade",
+      "width": 512,
+      "height": 512,
+      "fileSizeBytes": 77848,
+      "manifestKey": "UPGRADE_ASSETS['U14']",
+      "usedInComponents": [
+        "src/components/shop/UpgradeShopModal.tsx",
+        "src/components/business/BusinessDetailsModal.tsx",
+        "src/components/business/LevelUpCelebrationModal.tsx"
+      ],
+      "status": "Aktif Kullanımda (Phase 6B)"
+    },
+    {
+      "fileName": "u15.webp",
+      "relativePath": "public/assets/upgrades/u15.webp",
+      "category": "upgrade",
+      "width": 512,
+      "height": 512,
+      "fileSizeBytes": 63196,
+      "manifestKey": "UPGRADE_ASSETS['U15']",
+      "usedInComponents": [
+        "src/components/shop/UpgradeShopModal.tsx",
+        "src/components/business/BusinessDetailsModal.tsx",
+        "src/components/business/LevelUpCelebrationModal.tsx"
+      ],
+      "status": "Aktif Kullanımda (Phase 6B)"
+    },
+    {
+      "fileName": "u16.webp",
+      "relativePath": "public/assets/upgrades/u16.webp",
+      "category": "upgrade",
+      "width": 512,
+      "height": 512,
+      "fileSizeBytes": 62974,
+      "manifestKey": "UPGRADE_ASSETS['U16']",
+      "usedInComponents": [
+        "src/components/shop/UpgradeShopModal.tsx",
+        "src/components/business/BusinessDetailsModal.tsx",
+        "src/components/business/LevelUpCelebrationModal.tsx"
+      ],
+      "status": "Aktif Kullanımda (Phase 6B)"
+    },
+    {
+      "fileName": "u17.webp",
+      "relativePath": "public/assets/upgrades/u17.webp",
+      "category": "upgrade",
+      "width": 512,
+      "height": 512,
+      "fileSizeBytes": 88408,
+      "manifestKey": "UPGRADE_ASSETS['U17']",
+      "usedInComponents": [
+        "src/components/shop/UpgradeShopModal.tsx",
+        "src/components/business/BusinessDetailsModal.tsx",
+        "src/components/business/LevelUpCelebrationModal.tsx"
+      ],
+      "status": "Aktif Kullanımda (Phase 6B)"
+    },
+    {
+      "fileName": "u18.webp",
+      "relativePath": "public/assets/upgrades/u18.webp",
+      "category": "upgrade",
+      "width": 512,
+      "height": 512,
+      "fileSizeBytes": 73800,
+      "manifestKey": "UPGRADE_ASSETS['U18']",
+      "usedInComponents": [
+        "src/components/shop/UpgradeShopModal.tsx",
+        "src/components/business/BusinessDetailsModal.tsx",
+        "src/components/business/LevelUpCelebrationModal.tsx"
+      ],
+      "status": "Aktif Kullanımda (Phase 6B)"
+    },
+    {
+      "fileName": "u19.webp",
+      "relativePath": "public/assets/upgrades/u19.webp",
+      "category": "upgrade",
+      "width": 512,
+      "height": 512,
+      "fileSizeBytes": 102712,
+      "manifestKey": "UPGRADE_ASSETS['U19']",
+      "usedInComponents": [
+        "src/components/shop/UpgradeShopModal.tsx",
+        "src/components/business/BusinessDetailsModal.tsx",
+        "src/components/business/LevelUpCelebrationModal.tsx"
+      ],
+      "status": "Aktif Kullanımda (Phase 6B)"
+    },
+    {
+      "fileName": "u20.webp",
+      "relativePath": "public/assets/upgrades/u20.webp",
+      "category": "upgrade",
+      "width": 512,
+      "height": 512,
+      "fileSizeBytes": 86334,
+      "manifestKey": "UPGRADE_ASSETS['U20']",
+      "usedInComponents": [
+        "src/components/shop/UpgradeShopModal.tsx",
+        "src/components/business/BusinessDetailsModal.tsx",
+        "src/components/business/LevelUpCelebrationModal.tsx"
+      ],
+      "status": "Aktif Kullanımda (Phase 6B)"
+    },
+    {
+      "fileName": "u21.webp",
+      "relativePath": "public/assets/upgrades/u21.webp",
+      "category": "upgrade",
+      "width": 512,
+      "height": 512,
+      "fileSizeBytes": 75516,
+      "manifestKey": "UPGRADE_ASSETS['U21']",
+      "usedInComponents": [
+        "src/components/shop/UpgradeShopModal.tsx",
+        "src/components/business/BusinessDetailsModal.tsx",
+        "src/components/business/LevelUpCelebrationModal.tsx"
+      ],
+      "status": "Aktif Kullanımda (Phase 6B)"
+    },
+    {
+      "fileName": "u22.webp",
+      "relativePath": "public/assets/upgrades/u22.webp",
+      "category": "upgrade",
+      "width": 512,
+      "height": 512,
+      "fileSizeBytes": 82488,
+      "manifestKey": "UPGRADE_ASSETS['U22']",
+      "usedInComponents": [
+        "src/components/shop/UpgradeShopModal.tsx",
+        "src/components/business/BusinessDetailsModal.tsx",
+        "src/components/business/LevelUpCelebrationModal.tsx"
+      ],
+      "status": "Aktif Kullanımda (Phase 6B)"
+    },
+    {
+      "fileName": "u23.webp",
+      "relativePath": "public/assets/upgrades/u23.webp",
+      "category": "upgrade",
+      "width": 512,
+      "height": 512,
+      "fileSizeBytes": 79260,
+      "manifestKey": "UPGRADE_ASSETS['U23']",
+      "usedInComponents": [
+        "src/components/shop/UpgradeShopModal.tsx",
+        "src/components/business/BusinessDetailsModal.tsx",
+        "src/components/business/LevelUpCelebrationModal.tsx"
+      ],
+      "status": "Aktif Kullanımda (Phase 6B)"
+    },
+    {
+      "fileName": "u24.webp",
+      "relativePath": "public/assets/upgrades/u24.webp",
+      "category": "upgrade",
+      "width": 512,
+      "height": 512,
+      "fileSizeBytes": 69180,
+      "manifestKey": "UPGRADE_ASSETS['U24']",
+      "usedInComponents": [
+        "src/components/shop/UpgradeShopModal.tsx",
+        "src/components/business/BusinessDetailsModal.tsx",
+        "src/components/business/LevelUpCelebrationModal.tsx"
+      ],
+      "status": "Aktif Kullanımda (Phase 6B)"
+    }
+  ],
+  "missingCoreAssets": [],
+  "missingOptionalAssets": [
+    {
+      "id": "sicak-ikram",
+      "turkishName": "Sıcak İkram (İşletme Yeteneği Amblemi)",
+      "category": "abilities",
+      "scope": "optional",
+      "targetSubPhase": "6D",
+      "visualContent": "Madalyon/rozet tarzı imza yetenek illüstrasyonu: \"Sıcak İkram\" (pati-kafe) — Özel kahve ikramıyla kasana anında +7 PP ekler. Maç boyunca yalnızca bir kez kullanılabilir. Üzerinde sayı veya yazı bulunmaz.",
+      "expectedFileName": "sicak-ikram.webp",
+      "expectedDirectory": "public/assets/abilities",
+      "recommendedAspectRatio": "1:1",
+      "recommendedResolution": "256x256",
+      "usedInComponents": [
+        "src/components/business/BusinessAbilityModal.tsx",
+        "src/components/business/BusinessAbilityButton.tsx"
+      ],
+      "priority": "P4-İsteğe Bağlı",
+      "currentFallbackBehavior": "BusinessAbilityModal.tsx işletme seviye görseli + Lucide Sparkles/Tag ikonu kullanıyor"
+    },
+    {
+      "id": "gunun-tatlisi",
+      "turkishName": "Günün Tatlısı (İşletme Yeteneği Amblemi)",
+      "category": "abilities",
+      "scope": "optional",
+      "targetSubPhase": "6D",
+      "visualContent": "Madalyon/rozet tarzı imza yetenek illüstrasyonu: \"Günün Tatlısı\" (miyav-pastanesi) — Özel tatlı sunumuyla +2 PP ve +1 İtibar kazandırır. Maç boyunca yalnızca bir kez kullanılabilir. Üzerinde sayı veya yazı bulunmaz.",
+      "expectedFileName": "gunun-tatlisi.webp",
+      "expectedDirectory": "public/assets/abilities",
+      "recommendedAspectRatio": "1:1",
+      "recommendedResolution": "256x256",
+      "usedInComponents": [
+        "src/components/business/BusinessAbilityModal.tsx",
+        "src/components/business/BusinessAbilityButton.tsx"
+      ],
+      "priority": "P4-İsteğe Bağlı",
+      "currentFallbackBehavior": "BusinessAbilityModal.tsx işletme seviye görseli + Lucide Sparkles/Tag ikonu kullanıyor"
+    },
+    {
+      "id": "bahar-buketi",
+      "turkishName": "Bahar Buketi (İşletme Yeteneği Amblemi)",
+      "category": "abilities",
+      "scope": "optional",
+      "targetSubPhase": "6D",
+      "visualContent": "Madalyon/rozet tarzı imza yetenek illüstrasyonu: \"Bahar Buketi\" (cicekli-pati) — Taze bahar aranjmanıyla +2 PP ve +1 İtibar kazandırır. Maç boyunca yalnızca bir kez kullanılabilir. Üzerinde sayı veya yazı bulunmaz.",
+      "expectedFileName": "bahar-buketi.webp",
+      "expectedDirectory": "public/assets/abilities",
+      "recommendedAspectRatio": "1:1",
+      "recommendedResolution": "256x256",
+      "usedInComponents": [
+        "src/components/business/BusinessAbilityModal.tsx",
+        "src/components/business/BusinessAbilityButton.tsx"
+      ],
+      "priority": "P4-İsteğe Bağlı",
+      "currentFallbackBehavior": "BusinessAbilityModal.tsx işletme seviye görseli + Lucide Sparkles/Tag ikonu kullanıyor"
+    },
+    {
+      "id": "okuma-kulubu",
+      "turkishName": "Okuma Kulübü (İşletme Yeteneği Amblemi)",
+      "category": "abilities",
+      "scope": "optional",
+      "targetSubPhase": "6D",
+      "visualContent": "Madalyon/rozet tarzı imza yetenek illüstrasyonu: \"Okuma Kulübü\" (minik-kitapci) — Geliştirme mağazasında bir geliştirme alımında en fazla 7 PP indirim sağlar (toplam indirim fiyatın yarısını aşamaz). Üzerinde sayı veya yazı bulunmaz.",
+      "expectedFileName": "okuma-kulubu.webp",
+      "expectedDirectory": "public/assets/abilities",
+      "recommendedAspectRatio": "1:1",
+      "recommendedResolution": "256x256",
+      "usedInComponents": [
+        "src/components/business/BusinessAbilityModal.tsx",
+        "src/components/business/BusinessAbilityButton.tsx"
+      ],
+      "priority": "P4-İsteğe Bağlı",
+      "currentFallbackBehavior": "BusinessAbilityModal.tsx işletme seviye görseli + Lucide Sparkles/Tag ikonu kullanıyor"
+    },
+    {
+      "id": "sabah-bereketi",
+      "turkishName": "Sabah Bereketi (İşletme Yeteneği Amblemi)",
+      "category": "abilities",
+      "scope": "optional",
+      "targetSubPhase": "6D",
+      "visualContent": "Madalyon/rozet tarzı imza yetenek illüstrasyonu: \"Sabah Bereketi\" (balikci-tezgahi) — Günün ilk taze tezgâhıyla kasana anında +7 PP ekler. Maç boyunca yalnızca bir kez kullanılabilir. Üzerinde sayı veya yazı bulunmaz.",
+      "expectedFileName": "sabah-bereketi.webp",
+      "expectedDirectory": "public/assets/abilities",
+      "recommendedAspectRatio": "1:1",
+      "recommendedResolution": "256x256",
+      "usedInComponents": [
+        "src/components/business/BusinessAbilityModal.tsx",
+        "src/components/business/BusinessAbilityButton.tsx"
+      ],
+      "priority": "P4-İsteğe Bağlı",
+      "currentFallbackBehavior": "BusinessAbilityModal.tsx işletme seviye görseli + Lucide Sparkles/Tag ikonu kullanıyor"
+    },
+    {
+      "id": "ozel-tasarim",
+      "turkishName": "Özel Tasarım (İşletme Yeteneği Amblemi)",
+      "category": "abilities",
+      "scope": "optional",
+      "targetSubPhase": "6D",
+      "visualContent": "Madalyon/rozet tarzı imza yetenek illüstrasyonu: \"Özel Tasarım\" (pati-butik) — Eşya mağazasında bir eşya alımında en fazla 7 PP indirim sağlar (toplam indirim fiyatın yarısını aşamaz). Üzerinde sayı veya yazı bulunmaz.",
+      "expectedFileName": "ozel-tasarim.webp",
+      "expectedDirectory": "public/assets/abilities",
+      "recommendedAspectRatio": "1:1",
+      "recommendedResolution": "256x256",
+      "usedInComponents": [
+        "src/components/business/BusinessAbilityModal.tsx",
+        "src/components/business/BusinessAbilityButton.tsx"
+      ],
+      "priority": "P4-İsteğe Bağlı",
+      "currentFallbackBehavior": "BusinessAbilityModal.tsx işletme seviye görseli + Lucide Sparkles/Tag ikonu kullanıyor"
+    },
+    {
+      "id": "miyav-pastanesi-interior",
+      "turkishName": "Miyav Pastanesi — Özel İç Mekân",
+      "category": "businesses-interior",
+      "scope": "optional",
+      "targetSubPhase": "6D",
+      "visualContent": "Miyav Pastanesi işletmesinin sıcak iç mekân ve müşteri alanı illüstrasyonu (Pati kurabiyeleri ve meyveli tartlarıyla ünlü butik pastane.)",
+      "expectedFileName": "miyav-pastanesi.webp",
+      "expectedDirectory": "public/assets/businesses/interiors",
+      "recommendedAspectRatio": "2:1",
+      "recommendedResolution": "900x472",
+      "usedInComponents": [
+        "src/components/business/BusinessDetailsModal.tsx"
+      ],
+      "priority": "P4-İsteğe Bağlı",
+      "currentFallbackBehavior": "resolveBusinessInteriorSpec() → /assets/businesses/interiors/generic-shop.webp"
+    },
+    {
+      "id": "cicekli-pati-interior",
+      "turkishName": "Çiçekli Pati — Özel İç Mekân",
+      "category": "businesses-interior",
+      "scope": "optional",
+      "targetSubPhase": "6D",
+      "visualContent": "Çiçekli Pati işletmesinin sıcak iç mekân ve müşteri alanı illüstrasyonu (Mevsim buketleri ve kokulu saksılarla bezeli rengârenk dükkân.)",
+      "expectedFileName": "cicekli-pati.webp",
+      "expectedDirectory": "public/assets/businesses/interiors",
+      "recommendedAspectRatio": "2:1",
+      "recommendedResolution": "900x472",
+      "usedInComponents": [
+        "src/components/business/BusinessDetailsModal.tsx"
+      ],
+      "priority": "P4-İsteğe Bağlı",
+      "currentFallbackBehavior": "resolveBusinessInteriorSpec() → /assets/businesses/interiors/generic-shop.webp"
+    },
+    {
+      "id": "minik-kitapci-interior",
+      "turkishName": "Minik Kitapçı — Özel İç Mekân",
+      "category": "businesses-interior",
+      "scope": "optional",
+      "targetSubPhase": "6D",
+      "visualContent": "Minik Kitapçı işletmesinin sıcak iç mekân ve müşteri alanı illüstrasyonu (Ahşap rafları masal kitapları ve defterlerle dolu huzurlu sığınak.)",
+      "expectedFileName": "minik-kitapci.webp",
+      "expectedDirectory": "public/assets/businesses/interiors",
+      "recommendedAspectRatio": "2:1",
+      "recommendedResolution": "900x472",
+      "usedInComponents": [
+        "src/components/business/BusinessDetailsModal.tsx"
+      ],
+      "priority": "P4-İsteğe Bağlı",
+      "currentFallbackBehavior": "resolveBusinessInteriorSpec() → /assets/businesses/interiors/generic-shop.webp"
+    },
+    {
+      "id": "balikci-tezgahi-interior",
+      "turkishName": "Balıkçı Tezgâhı — Özel İç Mekân",
+      "category": "businesses-interior",
+      "scope": "optional",
+      "targetSubPhase": "6D",
+      "visualContent": "Balıkçı Tezgâhı işletmesinin sıcak iç mekân ve müşteri alanı illüstrasyonu (Her sabah taze yakalanmış balıkların sunulduğu neşeli tezgâh.)",
+      "expectedFileName": "balikci-tezgahi.webp",
+      "expectedDirectory": "public/assets/businesses/interiors",
+      "recommendedAspectRatio": "2:1",
+      "recommendedResolution": "900x472",
+      "usedInComponents": [
+        "src/components/business/BusinessDetailsModal.tsx"
+      ],
+      "priority": "P4-İsteğe Bağlı",
+      "currentFallbackBehavior": "resolveBusinessInteriorSpec() → /assets/businesses/interiors/generic-shop.webp"
+    },
+    {
+      "id": "pati-butik-interior",
+      "turkishName": "Pati Butik — Özel İç Mekân",
+      "category": "businesses-interior",
+      "scope": "optional",
+      "targetSubPhase": "6D",
+      "visualContent": "Pati Butik işletmesinin sıcak iç mekân ve müşteri alanı illüstrasyonu (El dikimi kurdeleler, fularlar ve zarif tasmalar sunan moda evi.)",
+      "expectedFileName": "pati-butik.webp",
+      "expectedDirectory": "public/assets/businesses/interiors",
+      "recommendedAspectRatio": "2:1",
+      "recommendedResolution": "900x472",
+      "usedInComponents": [
+        "src/components/business/BusinessDetailsModal.tsx"
+      ],
+      "priority": "P4-İsteğe Bağlı",
+      "currentFallbackBehavior": "resolveBusinessInteriorSpec() → /assets/businesses/interiors/generic-shop.webp"
+    }
+  ]
+}

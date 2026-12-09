@@ -1,0 +1,74 @@
+@import "tailwindcss";
+
+:root {
+  --bg-parchment: #F7F0E3;
+  --bg-card: #FFFBF2;
+  --bg-card-soft: #F3E9D6;
+  --ink-dark: #3E3025;
+  --ink-muted: #6E5B4B;
+  --mones-primary: #51725D;
+  --mones-soft: #E5EFE8;
+  --pril-primary: #B46E7C;
+  --pril-soft: #F5E6EA;
+  --gold-accent: #B88D49;
+  --wood-frame: #93683F;
+  --wood-dark: #6D4B2B;
+  --chance-accent: #A58BC7;
+  --reward-accent: #E8BC61;
+  --font-display: "Palatino Linotype", "Book Antiqua", Palatino, Georgia, serif;
+  --font-sans: "Segoe UI", -apple-system, BlinkMacSystemFont, "Roboto", "Helvetica Neue", Arial, sans-serif;
+}
+
+@layer base {
+  html,
+  body {
+    height: 100%;
+    margin: 0;
+    padding: 0;
+    background-color: var(--bg-parchment);
+    color: var(--ink-dark);
+    font-family: var(--font-sans);
+    -webkit-font-smoothing: antialiased;
+    overflow-x: hidden;
+  }
+}
+
+.font-display {
+  font-family: var(--font-display);
+}
+
+.storybook-surface {
+  background-color: var(--bg-parchment);
+  background-image: radial-gradient(circle at 18% 12%, rgba(232, 188, 97, 0.12), transparent 46%),
+    radial-gradient(circle at 85% 88%, rgba(147, 104, 63, 0.08), transparent 44%);
+}
+
+.card-parchment {
+  background-color: var(--bg-card);
+  border: 1.5px solid #D9C3A1;
+  box-shadow:
+    0 6px 20px -6px rgba(62, 48, 37, 0.14),
+    inset 0 1px 0 rgba(255, 255, 255, 0.85);
+}
+
+.wood-frame {
+  border: 2px solid var(--wood-frame);
+  box-shadow:
+    0 8px 24px -6px rgba(62, 48, 37, 0.22),
+    inset 0 1px 0 rgba(255, 248, 232, 0.55);
+}
+
+.pb-safe {
+  padding-bottom: max(0.5rem, env(safe-area-inset-bottom));
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
