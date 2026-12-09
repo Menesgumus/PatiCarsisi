@@ -1,0 +1,56 @@
+# Pati Çarşısı — Proje Devir Teslimi
+
+Pati Çarşısı, Mönes ve Pril için tasarlanmış iki oyunculu, yerel pass-and-play ekonomik kutu oyunudur. İstemci tek Next.js App Router sayfasında çalışır. Tarayıcı, aktif maç ve ayarlar için yerel depolama kullanır.
+
+## Doğrulanmış sürüm
+
+Phase 1–5 oyun kurallarını, Phase 6.0 düzeltmeleri, Phase 6A–6C işletme seviyeleri, eşya, geliştirme ve kart görsellerini kapsar. Phase 6D beş işletme iç mekânı, altı imza yeteneği amblemi ve dar kapsamlı mağaza cilasını ekledi.
+
+Son doğrulamada **120/120 birim testi** ve **49/49 Chromium E2E** geçti. TypeScript, ESLint ve üretim derlemesi çıkış kodu 0 ile tamamlandı. Ekran ölçümleri ve test kapsamı [Phase 6D raporunda](PHASE_6D_REPORT.md).
+
+[Merkezi manifest](phase-6-asset-manifest.json) 173 canlı yolu, ölçüleri ve SHA-256 değerlerini içerir. Envanter 34 temel görsel, 30 işletme seviyesi, 20 eşya, 24 geliştirme, 40 şans kartı, 12 ödül kartı, 2 etkinlik, 5 yeni iç mekân ve 6 amblemden oluşur. Temel grubun içinde Pati Kafe ve genel iç mekân bulunur. Kökteki eski manifest ilk görsel paketin tarihsel kaydıdır.
+
+## Kaynak haritası
+
+| Alan | Giriş noktaları |
+|---|---|
+| Next.js 16.4.6, React 19.3.1, Tailwind CSS 4, Zustand 5 | [Layout](../src/app/layout.tsx), [sayfa](../src/app/page.tsx), [uygulama](../src/components/game/PatiCarsisiApp.tsx), [oyun ekranı](../src/components/game/GameScreen.tsx) |
+| Motor ve kataloglar | [Tur geçişleri](../src/game-engine/transitions.ts), [ekonomi](../src/game-data/economy.ts), [yetenekler](../src/game-data/business-abilities.ts) |
+| Görsel çözümleme | [Registry](../src/game-data/assets.ts), [tarayıcı](../src/lib/asset-scanner.ts), [AssetProvider](../src/components/ui/AssetProvider.tsx), [GameAssetImage](../src/components/ui/GameAssetImage.tsx) |
+| Kayıt ve devam etme | [Zustand store](../src/stores/use-game-store.ts), [kayıt](../src/lib/storage/persistence.ts), [migrasyon](../src/lib/storage/migration.ts), [doğrulama](../src/lib/storage/validator.ts), [rehydration](../src/game-engine/rehydrate.ts) |
+
+## Korunan kurallar
+
+- Kayıt şeması **v5**. v1–v4 kayıtlarını taşıyan migrasyonlar ve yenilemede çift gelir, ödül veya satın almayı engelleyen kontroller motor kapsamındadır.
+- 28 kare, zar ve RNG tüketim sırası, deste karıştırma sırası, kart ve etkinlik etkileri, fiyatlar ve seviye eşikleri korunur. Skor formülü `PP + floor(toplam ödenen geliştirme bedeli × 0,60) + itibar × 5`.
+- İki mağaza bir ortak satın alma hakkı kullanır. Oyuncuya ait imza yeteneği maçta bir kez kullanılır. İndirim, başarılı alışveriş ve pozitif katkıyla tüketilir. Toplam indirim tavanı `ceil(taban fiyat × 0,5)`.
+- Çarşı Desteği, Sonsuz Çarşı’nın eşit turda kapanışı ve oyuncuya özel bilgilerin gizliliği korunur. Görsel değişiklikleri bu kurallardan bağımsız doğrulayın.
+
+## Git ile çalışma ve geri dönüş
+
+Depo [Menesgumus/PatiCarsisi](https://github.com/Menesgumus/PatiCarsisi), ana branch `main`. Phase 6C başlangıç noktası [b89ddf3](https://github.com/Menesgumus/PatiCarsisi/commit/b89ddf3d4eb657c667a457fb5607c92b404767fd).
+
+1. Faz başında `git status`, `git branch --show-current` ve `git remote -v` ile çalışma yerini doğrulayın.
+2. `git fetch origin` sonrasında yerel HEAD ile `origin/main` geçmişini karşılaştırın. Uygunsa `git pull --ff-only` kullanın.
+3. Önceki faz raporunu ve bu belgeyi okuyun. Kullanıcı değişikliklerini koruyun ve iki aracın aynı çalışma kopyasını eşzamanlı düzenlemesini önleyin.
+4. Her doğrulanmış fazı ayrı commit olarak gönderin. Geçmiş ayrışırsa farkları değerlendirin. Force push ve yıkıcı temizleme komutları kapsam dışıdır.
+
+Phase 6D öncesi ZIP, proje klasörünün yanındaki yerel `PatiCarsisi_Backups` dizininde `PatiCarsisi_Pre_Phase_6D_2026-12-09_23-49-57.zip` adıyla durur. Yanındaki `.sha256.txt` dosyası canlı 173 WebP’nin başlangıç hash’lerini içerir. Geri yüklemek için ZIP’i boş bir kardeş klasöre açın, `public/assets/` hash’lerini karşılaştırın, ardından `npm ci` ve doğrulama komutlarını çalıştırın. Arşiv yerelde saklanır.
+
+## Çalıştırma ve doğrulama
+
+```sh
+npm ci
+npm run dev
+npm exec --offline --yes=false -- tsc --noEmit
+npm run lint
+npm run test
+npm run build
+npm run test:e2e
+```
+
+Üretim derlemesini `npm run start` ile çalıştırın. Playwright kurulu Chromium ile çalışır. Arşiv ekran görüntülerinin üzerine yazmamak için güncel testleri ve kaynak eşlemelerini geçici kopyaya alın. 3100 meşgulse test yapılandırmasının geçici kopyasında boş bir port seçin. Üretim sunucusunu ayrı başlatın ve Playwright’ın bu sunucuyu kullanmasını sağlayın.
+
+## Bilinen sınırlar ve sonraki faz
+
+Phase 6D responsive doğrulaması Chromium emülasyonuyla yapıldı. Fiziksel cihaz ve Safari kapsamı açık. Kayıt tek tarayıcı profiline bağlıdır ve sekmeler arası değişikliği store bildirir. Phase 6E ses kapsamı, açık kullanıcı onayı ve temiz, senkronize bir `main` üzerinde başlayabilir. Bu fazda deployment yapılmadı.

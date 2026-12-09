@@ -1,12 +1,12 @@
 {
-  "manifestVersion": "1.0.0",
-  "generatedAt": "2026-12-01",
+  "manifestVersion": "1.1.0",
+  "generatedAt": "2026-12-09",
   "summary": {
-    "existingWebpCount": 162,
-    "existingActiveInUiCount": 162,
+    "existingWebpCount": 173,
+    "existingActiveInUiCount": 173,
     "existingStandbyCount": 0,
     "missingCoreCount": 0,
-    "missingOptionalCount": 11,
+    "missingOptionalCount": 0,
     "missingCoreBreakdown": {
       "businessLevelsRemaining": 0,
       "businessLevelsCompletedPhase6A": 25,
@@ -22,6 +22,10 @@
       "eventsCompletedPhase6C": 2
     },
     "missingOptionalBreakdown": {
+      "abilityEmblems": 0,
+      "businessInteriors": 0
+    },
+    "completedPhase6D": {
       "abilityEmblems": 6,
       "businessInteriors": 5
     }
@@ -39,7 +43,8 @@
         "src/components/board/GameBoard.tsx",
         "src/components/game/MainMenu.tsx"
       ],
-      "status": "Aktif Kullanımda"
+      "status": "Aktif Kullanımda",
+      "sha256": "a88fb29b49f398b837eb42aa24ad9509e28540ae5a13ddd62916492cfa77e8cd"
     },
     {
       "fileName": "balikci-tezgahi.webp",
@@ -52,7 +57,8 @@
       "usedInComponents": [
         "src/components/game/SetupWizard.tsx"
       ],
-      "status": "Aktif Kullanımda"
+      "status": "Aktif Kullanımda",
+      "sha256": "9426cc8056f834c95bd6e5392790de7186eb4aa860747b36338937598d2a1c13"
     },
     {
       "fileName": "cicekli-pati.webp",
@@ -65,7 +71,8 @@
       "usedInComponents": [
         "src/components/game/SetupWizard.tsx"
       ],
-      "status": "Aktif Kullanımda"
+      "status": "Aktif Kullanımda",
+      "sha256": "ccbe0771c7481c7b1291df45b7555c8bbc4d34b09ab5ea653a68d976fb54fb14"
     },
     {
       "fileName": "generic-shop.webp",
@@ -78,7 +85,8 @@
       "usedInComponents": [
         "src/components/business/BusinessDetailsModal.tsx"
       ],
-      "status": "Aktif Kullanımda"
+      "status": "Aktif Kullanımda",
+      "sha256": "147172c3aeff648189e11e0934883753bf58ae0dcf940685dd2323ce515675b3"
     },
     {
       "fileName": "pati-kafe.webp",
@@ -91,7 +99,8 @@
       "usedInComponents": [
         "src/components/business/BusinessDetailsModal.tsx"
       ],
-      "status": "Aktif Kullanımda"
+      "status": "Aktif Kullanımda",
+      "sha256": "e1358149b1a1555ae01d2fe1ef7595eab5149154717ef49e0d6c38e9cfe590cf"
     },
     {
       "fileName": "level-1.webp",
@@ -108,7 +117,8 @@
         "src/components/business/LevelUpCelebrationModal.tsx",
         "src/components/game/GameScreen.tsx"
       ],
-      "status": "Aktif Kullanımda (Phase 6A)"
+      "status": "Aktif Kullanımda (Phase 6A)",
+      "sha256": "c25171aa4b122ca7e23d058844f82ed9f1b3db9197709a47c0e28e0de98668ad"
     },
     {
       "fileName": "level-2.webp",
@@ -125,7 +135,8 @@
         "src/components/business/LevelUpCelebrationModal.tsx",
         "src/components/game/GameScreen.tsx"
       ],
-      "status": "Aktif Kullanımda (Phase 6A)"
+      "status": "Aktif Kullanımda (Phase 6A)",
+      "sha256": "e954b5be56cdff70028dc58444401f2e909ce046c73d2ba02e66c7da50b5cd0b"
     },
     {
       "fileName": "level-3.webp",
@@ -142,7 +153,8 @@
         "src/components/business/LevelUpCelebrationModal.tsx",
         "src/components/game/GameScreen.tsx"
       ],
-      "status": "Aktif Kullanımda (Phase 6A)"
+      "status": "Aktif Kullanımda (Phase 6A)",
+      "sha256": "51faa3e7d10b0b752987b6964fce5ed91d53d471fc4dbca0c893f61b1763a458"
     },
     {
       "fileName": "level-4.webp",
@@ -159,7 +171,8 @@
         "src/components/business/LevelUpCelebrationModal.tsx",
         "src/components/game/GameScreen.tsx"
       ],
-      "status": "Aktif Kullanımda (Phase 6A)"
+      "status": "Aktif Kullanımda (Phase 6A)",
+      "sha256": "d8aae20751aa924daea8d0454204a070d72c06f3e2409d15a48809506386ecdb"
     },
     {
       "fileName": "level-5.webp",
@@ -176,7 +189,8 @@
         "src/components/business/LevelUpCelebrationModal.tsx",
         "src/components/game/GameScreen.tsx"
       ],
-      "status": "Aktif Kullanımda (Phase 6A)"
+      "status": "Aktif Kullanımda (Phase 6A)",
+      "sha256": "522a7352c9177bbf8b6deb0c6306b73d8e0e19e7c09dc947426a473416a0db85"
     },
     {
       "fileName": "level-1.webp",
@@ -193,7 +207,8 @@
         "src/components/business/LevelUpCelebrationModal.tsx",
         "src/components/game/GameScreen.tsx"
       ],
-      "status": "Aktif Kullanımda (Phase 6A)"
+      "status": "Aktif Kullanımda (Phase 6A)",
+      "sha256": "58b31e9a94f07ef8ccb29855c3df81cf67b474b75275fe8be578befec20707b7"
     },
     {
       "fileName": "level-2.webp",
@@ -210,7 +225,8 @@
         "src/components/business/LevelUpCelebrationModal.tsx",
         "src/components/game/GameScreen.tsx"
       ],
-      "status": "Aktif Kullanımda (Phase 6A)"
+      "status": "Aktif Kullanımda (Phase 6A)",
+      "sha256": "c583c36d5b18dd6c91cd4de1cc1a3f4e9f8fb30c2e796830885d84e1f299fc7c"
     },
     {
       "fileName": "level-3.webp",
@@ -227,7 +243,8 @@
         "src/components/business/LevelUpCelebrationModal.tsx",
         "src/components/game/GameScreen.tsx"
       ],
-      "status": "Aktif Kullanımda (Phase 6A)"
+      "status": "Aktif Kullanımda (Phase 6A)",
+      "sha256": "4939a07476ae674880e1623b02df1b53e9446322f094ce87fe3dca80788fa404"
     },
     {
       "fileName": "level-4.webp",
@@ -244,7 +261,8 @@
         "src/components/business/LevelUpCelebrationModal.tsx",
         "src/components/game/GameScreen.tsx"
       ],
-      "status": "Aktif Kullanımda (Phase 6A)"
+      "status": "Aktif Kullanımda (Phase 6A)",
+      "sha256": "2e272314b2ab0ecfe22b25d96dd95722a5e35f3e946ac63c88383d18b919ff7a"
     },
     {
       "fileName": "level-5.webp",
@@ -261,7 +279,8 @@
         "src/components/business/LevelUpCelebrationModal.tsx",
         "src/components/game/GameScreen.tsx"
       ],
-      "status": "Aktif Kullanımda (Phase 6A)"
+      "status": "Aktif Kullanımda (Phase 6A)",
+      "sha256": "4f2d64643f498abd8bc67c77b05277bf5e3b837b2f458474c567ee0974adc787"
     },
     {
       "fileName": "level-1.webp",
@@ -278,7 +297,8 @@
         "src/components/business/LevelUpCelebrationModal.tsx",
         "src/components/game/GameScreen.tsx"
       ],
-      "status": "Aktif Kullanımda (Phase 6A)"
+      "status": "Aktif Kullanımda (Phase 6A)",
+      "sha256": "20fce99367e4f1dbff7e4dea87fb0bc7c3e713bda6f20c87fb730a8669971399"
     },
     {
       "fileName": "level-2.webp",
@@ -295,7 +315,8 @@
         "src/components/business/LevelUpCelebrationModal.tsx",
         "src/components/game/GameScreen.tsx"
       ],
-      "status": "Aktif Kullanımda (Phase 6A)"
+      "status": "Aktif Kullanımda (Phase 6A)",
+      "sha256": "1f6bc0ac90161413fb48f742eb3e5622a95e1b2e908cdf9f51f4a7924a1cfd12"
     },
     {
       "fileName": "level-3.webp",
@@ -312,7 +333,8 @@
         "src/components/business/LevelUpCelebrationModal.tsx",
         "src/components/game/GameScreen.tsx"
       ],
-      "status": "Aktif Kullanımda (Phase 6A)"
+      "status": "Aktif Kullanımda (Phase 6A)",
+      "sha256": "bd6c316f7dbea79cdc980507e147fbf940ee5677bfb171859c5f50838e286e3f"
     },
     {
       "fileName": "level-4.webp",
@@ -329,7 +351,8 @@
         "src/components/business/LevelUpCelebrationModal.tsx",
         "src/components/game/GameScreen.tsx"
       ],
-      "status": "Aktif Kullanımda (Phase 6A)"
+      "status": "Aktif Kullanımda (Phase 6A)",
+      "sha256": "dcafb8dcf444071bc4ecbd3501024eec9bb85a24b3204207f49400ea4f4eee5b"
     },
     {
       "fileName": "level-5.webp",
@@ -346,7 +369,8 @@
         "src/components/business/LevelUpCelebrationModal.tsx",
         "src/components/game/GameScreen.tsx"
       ],
-      "status": "Aktif Kullanımda (Phase 6A)"
+      "status": "Aktif Kullanımda (Phase 6A)",
+      "sha256": "24f7fa5f94fc25e1e7bf1bebbe565eb8642face5e7d43962d3f8c5bbfcba54a6"
     },
     {
       "fileName": "level-1.webp",
@@ -363,7 +387,8 @@
         "src/components/business/LevelUpCelebrationModal.tsx",
         "src/components/game/GameScreen.tsx"
       ],
-      "status": "Aktif Kullanımda (Phase 6A)"
+      "status": "Aktif Kullanımda (Phase 6A)",
+      "sha256": "971268f2c76322f3db7297d58653142ea679b314f8a5d0450652473b77f70b34"
     },
     {
       "fileName": "level-2.webp",
@@ -380,7 +405,8 @@
         "src/components/business/LevelUpCelebrationModal.tsx",
         "src/components/game/GameScreen.tsx"
       ],
-      "status": "Aktif Kullanımda (Phase 6A)"
+      "status": "Aktif Kullanımda (Phase 6A)",
+      "sha256": "290c55070ff79a383f3a04e4ca2506c4bc4cbbdf91ebf63b11e87bfcbf22f068"
     },
     {
       "fileName": "level-3.webp",
@@ -397,7 +423,8 @@
         "src/components/business/LevelUpCelebrationModal.tsx",
         "src/components/game/GameScreen.tsx"
       ],
-      "status": "Aktif Kullanımda (Phase 6A)"
+      "status": "Aktif Kullanımda (Phase 6A)",
+      "sha256": "dd85bac8ab48f2c9ad67c46cf5d5d828fc2ce42dad8a5a89fbda473f6483370f"
     },
     {
       "fileName": "level-4.webp",
@@ -414,7 +441,8 @@
         "src/components/business/LevelUpCelebrationModal.tsx",
         "src/components/game/GameScreen.tsx"
       ],
-      "status": "Aktif Kullanımda (Phase 6A)"
+      "status": "Aktif Kullanımda (Phase 6A)",
+      "sha256": "28d27facd7e4c1563fa913576b062ec7ac19c1288ec035ec89b82c559603f451"
     },
     {
       "fileName": "level-5.webp",
@@ -431,7 +459,8 @@
         "src/components/business/LevelUpCelebrationModal.tsx",
         "src/components/game/GameScreen.tsx"
       ],
-      "status": "Aktif Kullanımda (Phase 6A)"
+      "status": "Aktif Kullanımda (Phase 6A)",
+      "sha256": "2bb2b01988413794a109517a73998dbcff4bc5de6ea90b2f83eaf6391ee9d21f"
     },
     {
       "fileName": "level-1.webp",
@@ -448,7 +477,8 @@
         "src/components/business/LevelUpCelebrationModal.tsx",
         "src/components/game/GameScreen.tsx"
       ],
-      "status": "Aktif Kullanımda (Phase 6A)"
+      "status": "Aktif Kullanımda (Phase 6A)",
+      "sha256": "97018955d125f8d5ec6d6598cbbfd2f612db3aaf91db3bc237fbf0e420cb6723"
     },
     {
       "fileName": "level-2.webp",
@@ -465,7 +495,8 @@
         "src/components/business/LevelUpCelebrationModal.tsx",
         "src/components/game/GameScreen.tsx"
       ],
-      "status": "Aktif Kullanımda (Phase 6A)"
+      "status": "Aktif Kullanımda (Phase 6A)",
+      "sha256": "93ceed1bb5877f43fff763969f4ae5b13012c7ea02eae33c3a48f8d67a8e4852"
     },
     {
       "fileName": "level-3.webp",
@@ -482,7 +513,8 @@
         "src/components/business/LevelUpCelebrationModal.tsx",
         "src/components/game/GameScreen.tsx"
       ],
-      "status": "Aktif Kullanımda (Phase 6A)"
+      "status": "Aktif Kullanımda (Phase 6A)",
+      "sha256": "f6c0202294a79cffa1dbf5b68a4123d48a783ae6a12928c2dfb1bbeb31165f27"
     },
     {
       "fileName": "level-4.webp",
@@ -499,7 +531,8 @@
         "src/components/business/LevelUpCelebrationModal.tsx",
         "src/components/game/GameScreen.tsx"
       ],
-      "status": "Aktif Kullanımda (Phase 6A)"
+      "status": "Aktif Kullanımda (Phase 6A)",
+      "sha256": "fa60715fc338551288c5ab94948cd486a3a2da16e450dc1f71c09da536b0f591"
     },
     {
       "fileName": "level-5.webp",
@@ -516,7 +549,8 @@
         "src/components/business/LevelUpCelebrationModal.tsx",
         "src/components/game/GameScreen.tsx"
       ],
-      "status": "Aktif Kullanımda (Phase 6A)"
+      "status": "Aktif Kullanımda (Phase 6A)",
+      "sha256": "0429f96698eae1846cc740d63ddc936bdb4005d67168ebc64f9684fa87a7386f"
     },
     {
       "fileName": "level-1.webp",
@@ -533,7 +567,8 @@
         "src/components/business/LevelUpCelebrationModal.tsx",
         "src/components/game/GameScreen.tsx"
       ],
-      "status": "Aktif Kullanımda (Phase 6A)"
+      "status": "Aktif Kullanımda (Phase 6A)",
+      "sha256": "813af0c63fcb5d12aa2f4fb621b53f097e29e92649258ce3bc7667a67b06b1c8"
     },
     {
       "fileName": "level-2.webp",
@@ -550,7 +585,8 @@
         "src/components/business/LevelUpCelebrationModal.tsx",
         "src/components/game/GameScreen.tsx"
       ],
-      "status": "Aktif Kullanımda (Phase 6A)"
+      "status": "Aktif Kullanımda (Phase 6A)",
+      "sha256": "35ab29af51b1f50cc63c2c28afd4f6d4e060f0af878616894cede0afe109d338"
     },
     {
       "fileName": "level-3.webp",
@@ -567,7 +603,8 @@
         "src/components/business/LevelUpCelebrationModal.tsx",
         "src/components/game/GameScreen.tsx"
       ],
-      "status": "Aktif Kullanımda (Phase 6A)"
+      "status": "Aktif Kullanımda (Phase 6A)",
+      "sha256": "036680c57f1553d223fa19c0fe0ea20411366d01aab5287bc253ace85560b889"
     },
     {
       "fileName": "level-4.webp",
@@ -584,7 +621,8 @@
         "src/components/business/LevelUpCelebrationModal.tsx",
         "src/components/game/GameScreen.tsx"
       ],
-      "status": "Aktif Kullanımda (Phase 6A)"
+      "status": "Aktif Kullanımda (Phase 6A)",
+      "sha256": "17d69b3d4d22ab449901bd38e20e8af5b8882db78faaf6eb140343675416160d"
     },
     {
       "fileName": "level-5.webp",
@@ -601,7 +639,8 @@
         "src/components/business/LevelUpCelebrationModal.tsx",
         "src/components/game/GameScreen.tsx"
       ],
-      "status": "Aktif Kullanımda (Phase 6A)"
+      "status": "Aktif Kullanımda (Phase 6A)",
+      "sha256": "bc31a74ffce1018c1756b4369d9a389434384e65da4d3c816ea571ca802f9545"
     },
     {
       "fileName": "minik-kitapci.webp",
@@ -614,7 +653,8 @@
       "usedInComponents": [
         "src/components/game/SetupWizard.tsx"
       ],
-      "status": "Aktif Kullanımda"
+      "status": "Aktif Kullanımda",
+      "sha256": "59034968380b96566373a0988364cd027cc96c5756fef359ded1c1ac9b7f7269"
     },
     {
       "fileName": "miyav-pastanesi.webp",
@@ -627,7 +667,8 @@
       "usedInComponents": [
         "src/components/game/SetupWizard.tsx"
       ],
-      "status": "Aktif Kullanımda"
+      "status": "Aktif Kullanımda",
+      "sha256": "1d6b80be564919d02da7b3c54de942f42187cd393502c3a2bec745c96ce2fbd4"
     },
     {
       "fileName": "pati-butik.webp",
@@ -640,7 +681,8 @@
       "usedInComponents": [
         "src/components/game/SetupWizard.tsx"
       ],
-      "status": "Aktif Kullanımda"
+      "status": "Aktif Kullanımda",
+      "sha256": "d1d53541bfeb838f28009fffac11139760c20a360e3b882d2b0adc9dee049296"
     },
     {
       "fileName": "pati-kafe.webp",
@@ -653,7 +695,8 @@
       "usedInComponents": [
         "src/components/game/SetupWizard.tsx"
       ],
-      "status": "Aktif Kullanımda"
+      "status": "Aktif Kullanımda",
+      "sha256": "02b631cbb0867a3d64b12a941ec2b1320b76fc4f04908f2079d3c15f49619937"
     },
     {
       "fileName": "balikci-tezgahi.webp",
@@ -667,7 +710,8 @@
         "src/components/ui/GameAssetImage.tsx",
         "src/components/business/LevelUpCelebrationModal.tsx"
       ],
-      "status": "Kayıtlı Yedek (Seviye 1-5 görseli eksik olursa işletme içi fallback)"
+      "status": "Kayıtlı Yedek (Seviye 1-5 görseli eksik olursa işletme içi fallback)",
+      "sha256": "e9fa16e8fc95ba6e139315a67cceb99ca53f221e9569dfee0b4592631dc780a8"
     },
     {
       "fileName": "cicekli-pati.webp",
@@ -681,7 +725,8 @@
         "src/components/ui/GameAssetImage.tsx",
         "src/components/business/LevelUpCelebrationModal.tsx"
       ],
-      "status": "Kayıtlı Yedek (Seviye 1-5 görseli eksik olursa işletme içi fallback)"
+      "status": "Kayıtlı Yedek (Seviye 1-5 görseli eksik olursa işletme içi fallback)",
+      "sha256": "190ce5d9c28a6ac63140c8f8de24c38c22e45089f6ef0b7f50ad164ee188a0ca"
     },
     {
       "fileName": "minik-kitapci.webp",
@@ -695,7 +740,8 @@
         "src/components/ui/GameAssetImage.tsx",
         "src/components/business/LevelUpCelebrationModal.tsx"
       ],
-      "status": "Kayıtlı Yedek (Seviye 1-5 görseli eksik olursa işletme içi fallback)"
+      "status": "Kayıtlı Yedek (Seviye 1-5 görseli eksik olursa işletme içi fallback)",
+      "sha256": "66aceb984421d2d9f65052939c782fa6204b2fbb20a19d9b0144583b4235a0de"
     },
     {
       "fileName": "miyav-pastanesi.webp",
@@ -709,7 +755,8 @@
         "src/components/ui/GameAssetImage.tsx",
         "src/components/business/LevelUpCelebrationModal.tsx"
       ],
-      "status": "Kayıtlı Yedek (Seviye 1-5 görseli eksik olursa işletme içi fallback)"
+      "status": "Kayıtlı Yedek (Seviye 1-5 görseli eksik olursa işletme içi fallback)",
+      "sha256": "8ac619b75df6efca04d53fd4be9aeb118388f06c407cb61cda8e32c78c3916df"
     },
     {
       "fileName": "pati-butik.webp",
@@ -723,7 +770,8 @@
         "src/components/ui/GameAssetImage.tsx",
         "src/components/business/LevelUpCelebrationModal.tsx"
       ],
-      "status": "Kayıtlı Yedek (Seviye 1-5 görseli eksik olursa işletme içi fallback)"
+      "status": "Kayıtlı Yedek (Seviye 1-5 görseli eksik olursa işletme içi fallback)",
+      "sha256": "a6e4c119245b5e72e577d648f9efd31f2ab6bab297cc0a590ba7b795ec7bdb79"
     },
     {
       "fileName": "pati-kafe.webp",
@@ -737,7 +785,8 @@
         "src/components/ui/GameAssetImage.tsx",
         "src/components/business/LevelUpCelebrationModal.tsx"
       ],
-      "status": "Kayıtlı Yedek (Seviye 1-5 görseli eksik olursa işletme içi fallback)"
+      "status": "Kayıtlı Yedek (Seviye 1-5 görseli eksik olursa işletme içi fallback)",
+      "sha256": "6735955cb187d9a2143114341bc530e881af385a8a02ce9da5f76fc652fa3080"
     },
     {
       "fileName": "chance-back.webp",
@@ -752,7 +801,8 @@
         "src/components/board/TileDetailModal.tsx",
         "src/components/cards/TileOutcomeCard.tsx"
       ],
-      "status": "Aktif Kullanımda"
+      "status": "Aktif Kullanımda",
+      "sha256": "6e1d73d249f7272be2f4185e77bca175307f87e4a86140d665b31b5d60ee9ed8"
     },
     {
       "fileName": "reward-back.webp",
@@ -767,7 +817,8 @@
         "src/components/board/TileDetailModal.tsx",
         "src/components/cards/TileOutcomeCard.tsx"
       ],
-      "status": "Aktif Kullanımda"
+      "status": "Aktif Kullanımda",
+      "sha256": "c3d26c2f244b3cf40535ecd478a1264eafdd0b45eb6c30506465f40da5ddc2e0"
     },
     {
       "fileName": "s01.webp",
@@ -780,7 +831,8 @@
       "usedInComponents": [
         "src/components/cards/CardDrawModal.tsx"
       ],
-      "status": "Aktif Kullanımda (Phase 6C)"
+      "status": "Aktif Kullanımda (Phase 6C)",
+      "sha256": "f1d7add5f80f543bacda46d0e2e588e2197939e4df79bb3807c4ec611f4e3798"
     },
     {
       "fileName": "s02.webp",
@@ -793,7 +845,8 @@
       "usedInComponents": [
         "src/components/cards/CardDrawModal.tsx"
       ],
-      "status": "Aktif Kullanımda (Phase 6C)"
+      "status": "Aktif Kullanımda (Phase 6C)",
+      "sha256": "400f84ea81a247e65714b0a35b83ee2a80eae67b411a735be7283a71eb2dc948"
     },
     {
       "fileName": "s03.webp",
@@ -806,7 +859,8 @@
       "usedInComponents": [
         "src/components/cards/CardDrawModal.tsx"
       ],
-      "status": "Aktif Kullanımda (Phase 6C)"
+      "status": "Aktif Kullanımda (Phase 6C)",
+      "sha256": "01ddac03c07aba41a8f30348d4777f8c7c5f9c2de6566dce9da96c1afde51eb9"
     },
     {
       "fileName": "s04.webp",
@@ -819,7 +873,8 @@
       "usedInComponents": [
         "src/components/cards/CardDrawModal.tsx"
       ],
-      "status": "Aktif Kullanımda (Phase 6C)"
+      "status": "Aktif Kullanımda (Phase 6C)",
+      "sha256": "1bcd2b6040018450e63f7ca9636d2a84ffd3314b283939fdb692d129a6fdce13"
     },
     {
       "fileName": "s05.webp",
@@ -832,7 +887,8 @@
       "usedInComponents": [
         "src/components/cards/CardDrawModal.tsx"
       ],
-      "status": "Aktif Kullanımda (Phase 6C)"
+      "status": "Aktif Kullanımda (Phase 6C)",
+      "sha256": "938b06316342910dca8f1834aaac1fef10d8bf9429ce5fffcc7cf70521096766"
     },
     {
       "fileName": "s06.webp",
@@ -845,7 +901,8 @@
       "usedInComponents": [
         "src/components/cards/CardDrawModal.tsx"
       ],
-      "status": "Aktif Kullanımda (Phase 6C)"
+      "status": "Aktif Kullanımda (Phase 6C)",
+      "sha256": "a936f72fec086997e8942d05455cb466d188ad85c17dfb0515e960baa59b8390"
     },
     {
       "fileName": "s07.webp",
@@ -858,7 +915,8 @@
       "usedInComponents": [
         "src/components/cards/CardDrawModal.tsx"
       ],
-      "status": "Aktif Kullanımda (Phase 6C)"
+      "status": "Aktif Kullanımda (Phase 6C)",
+      "sha256": "445f89591d3ecd191986aff23b5d71e386555c75fcdc0cfaa86d216eca7bf187"
     },
     {
       "fileName": "s08.webp",
@@ -871,7 +929,8 @@
       "usedInComponents": [
         "src/components/cards/CardDrawModal.tsx"
       ],
-      "status": "Aktif Kullanımda (Phase 6C)"
+      "status": "Aktif Kullanımda (Phase 6C)",
+      "sha256": "da7f2dd9f6dc8674f09d2fb8628b9cdf1ceffb1766ccf0deb7c60b1ec55a355b"
     },
     {
       "fileName": "s09.webp",
@@ -884,7 +943,8 @@
       "usedInComponents": [
         "src/components/cards/CardDrawModal.tsx"
       ],
-      "status": "Aktif Kullanımda (Phase 6C)"
+      "status": "Aktif Kullanımda (Phase 6C)",
+      "sha256": "848047551635c4ec211f555343caae0a30ba67e8aab1d1249010aad0d31aad6b"
     },
     {
       "fileName": "s10.webp",
@@ -897,7 +957,8 @@
       "usedInComponents": [
         "src/components/cards/CardDrawModal.tsx"
       ],
-      "status": "Aktif Kullanımda (Phase 6C)"
+      "status": "Aktif Kullanımda (Phase 6C)",
+      "sha256": "9ce779a13eebde7e29bc6647fa0f330c8fa40f2c9322b0fe9862ed3d46774d80"
     },
     {
       "fileName": "s11.webp",
@@ -910,7 +971,8 @@
       "usedInComponents": [
         "src/components/cards/CardDrawModal.tsx"
       ],
-      "status": "Aktif Kullanımda (Phase 6C)"
+      "status": "Aktif Kullanımda (Phase 6C)",
+      "sha256": "dafc14bd2299274ca9644fd82786369430ec54cc3b70f747db3dc56e18890958"
     },
     {
       "fileName": "s12.webp",
@@ -923,7 +985,8 @@
       "usedInComponents": [
         "src/components/cards/CardDrawModal.tsx"
       ],
-      "status": "Aktif Kullanımda (Phase 6C)"
+      "status": "Aktif Kullanımda (Phase 6C)",
+      "sha256": "5babbb5487665e75df3c9250ef98bc722b026339a527d77cccd2ff0f4fab8f82"
     },
     {
       "fileName": "s13.webp",
@@ -936,7 +999,8 @@
       "usedInComponents": [
         "src/components/cards/CardDrawModal.tsx"
       ],
-      "status": "Aktif Kullanımda (Phase 6C)"
+      "status": "Aktif Kullanımda (Phase 6C)",
+      "sha256": "a8148b6dc070f9fe556e2170f2bd0e06dfb2dae4800085040d5472969eb5e4db"
     },
     {
       "fileName": "s14.webp",
@@ -949,7 +1013,8 @@
       "usedInComponents": [
         "src/components/cards/CardDrawModal.tsx"
       ],
-      "status": "Aktif Kullanımda (Phase 6C)"
+      "status": "Aktif Kullanımda (Phase 6C)",
+      "sha256": "adb55149a20bde8b321e99fdcffd43082555c4c8018c0200798950a7e0f79ec4"
     },
     {
       "fileName": "s15.webp",
@@ -962,7 +1027,8 @@
       "usedInComponents": [
         "src/components/cards/CardDrawModal.tsx"
       ],
-      "status": "Aktif Kullanımda (Phase 6C)"
+      "status": "Aktif Kullanımda (Phase 6C)",
+      "sha256": "08c9b9a3d681f5926e5b9ebf475e8afd42d3a1f1e101c22836495f7582e90642"
     },
     {
       "fileName": "s16.webp",
@@ -975,7 +1041,8 @@
       "usedInComponents": [
         "src/components/cards/CardDrawModal.tsx"
       ],
-      "status": "Aktif Kullanımda (Phase 6C)"
+      "status": "Aktif Kullanımda (Phase 6C)",
+      "sha256": "c5bf16fbfc8a561664d49503dadb79c8ca3c71b5bce1fb2fe1b9eaeb0ad3dbcc"
     },
     {
       "fileName": "s17.webp",
@@ -988,7 +1055,8 @@
       "usedInComponents": [
         "src/components/cards/CardDrawModal.tsx"
       ],
-      "status": "Aktif Kullanımda (Phase 6C)"
+      "status": "Aktif Kullanımda (Phase 6C)",
+      "sha256": "57fb3e5703b229b4c2fae4b1e24bfb3306ece49a4394f62ebd4d0f1a4ec2d041"
     },
     {
       "fileName": "s18.webp",
@@ -1001,7 +1069,8 @@
       "usedInComponents": [
         "src/components/cards/CardDrawModal.tsx"
       ],
-      "status": "Aktif Kullanımda (Phase 6C)"
+      "status": "Aktif Kullanımda (Phase 6C)",
+      "sha256": "062377b63e1a14c65c4793acea9682b1f9e769f3271e0eaac2d7751941135f2f"
     },
     {
       "fileName": "s19.webp",
@@ -1014,7 +1083,8 @@
       "usedInComponents": [
         "src/components/cards/CardDrawModal.tsx"
       ],
-      "status": "Aktif Kullanımda (Phase 6C)"
+      "status": "Aktif Kullanımda (Phase 6C)",
+      "sha256": "0498d041c8b27fb34c0d4272f4196f4cc24951315d1487609523e451c32a80d9"
     },
     {
       "fileName": "s20.webp",
@@ -1027,7 +1097,8 @@
       "usedInComponents": [
         "src/components/cards/CardDrawModal.tsx"
       ],
-      "status": "Aktif Kullanımda (Phase 6C)"
+      "status": "Aktif Kullanımda (Phase 6C)",
+      "sha256": "61e4bad7fe4951302bd55f7f6aa66f4f0af4ffb55a0cbbe3794a8e8c2c4909d5"
     },
     {
       "fileName": "s21.webp",
@@ -1040,7 +1111,8 @@
       "usedInComponents": [
         "src/components/cards/CardDrawModal.tsx"
       ],
-      "status": "Aktif Kullanımda (Phase 6C)"
+      "status": "Aktif Kullanımda (Phase 6C)",
+      "sha256": "a05a45444095d8162037b3b56474114c21bbf053ac9f221730ac018107b3c970"
     },
     {
       "fileName": "s22.webp",
@@ -1053,7 +1125,8 @@
       "usedInComponents": [
         "src/components/cards/CardDrawModal.tsx"
       ],
-      "status": "Aktif Kullanımda (Phase 6C)"
+      "status": "Aktif Kullanımda (Phase 6C)",
+      "sha256": "4b9708d380d1e42967d9d120cb3bfc2cb9d6931aad51184177e29847157f0f0b"
     },
     {
       "fileName": "s23.webp",
@@ -1066,7 +1139,8 @@
       "usedInComponents": [
         "src/components/cards/CardDrawModal.tsx"
       ],
-      "status": "Aktif Kullanımda (Phase 6C)"
+      "status": "Aktif Kullanımda (Phase 6C)",
+      "sha256": "7591d6bbcba11f35f57fae0b3cbe7010b31a9454b2d40f43e9fa71cdf7880304"
     },
     {
       "fileName": "s24.webp",
@@ -1079,7 +1153,8 @@
       "usedInComponents": [
         "src/components/cards/CardDrawModal.tsx"
       ],
-      "status": "Aktif Kullanımda (Phase 6C)"
+      "status": "Aktif Kullanımda (Phase 6C)",
+      "sha256": "9f5985fc4c1e0551e023bb436ebf960e3e9ce9bac6d8fb68c1cee02b72633744"
     },
     {
       "fileName": "s25.webp",
@@ -1092,7 +1167,8 @@
       "usedInComponents": [
         "src/components/cards/CardDrawModal.tsx"
       ],
-      "status": "Aktif Kullanımda (Phase 6C)"
+      "status": "Aktif Kullanımda (Phase 6C)",
+      "sha256": "28ac22aa76475465a9a148fbd0b607d1e191e668d8c57881a04a739956400276"
     },
     {
       "fileName": "s26.webp",
@@ -1105,7 +1181,8 @@
       "usedInComponents": [
         "src/components/cards/CardDrawModal.tsx"
       ],
-      "status": "Aktif Kullanımda (Phase 6C)"
+      "status": "Aktif Kullanımda (Phase 6C)",
+      "sha256": "5545800cc0ea97ee0667c0a0ddb84c23988cfec90d2f78d2bc389885e00af4a0"
     },
     {
       "fileName": "s27.webp",
@@ -1118,7 +1195,8 @@
       "usedInComponents": [
         "src/components/cards/CardDrawModal.tsx"
       ],
-      "status": "Aktif Kullanımda (Phase 6C)"
+      "status": "Aktif Kullanımda (Phase 6C)",
+      "sha256": "2b23a5c9dac1f05e2dfa29ee0dc1fd8d68add8bafafb59be5cd47b95a4afa743"
     },
     {
       "fileName": "s28.webp",
@@ -1131,7 +1209,8 @@
       "usedInComponents": [
         "src/components/cards/CardDrawModal.tsx"
       ],
-      "status": "Aktif Kullanımda (Phase 6C)"
+      "status": "Aktif Kullanımda (Phase 6C)",
+      "sha256": "7edf2520a3699283047bcc6054fcfb71b3f9141335b836f5dbae88318e51b129"
     },
     {
       "fileName": "s29.webp",
@@ -1144,7 +1223,8 @@
       "usedInComponents": [
         "src/components/cards/CardDrawModal.tsx"
       ],
-      "status": "Aktif Kullanımda (Phase 6C)"
+      "status": "Aktif Kullanımda (Phase 6C)",
+      "sha256": "6eb976bd24317748d9043e33886dcf19c0a3f47c1180995a9475b6039cd5b2cd"
     },
     {
       "fileName": "s30.webp",
@@ -1157,7 +1237,8 @@
       "usedInComponents": [
         "src/components/cards/CardDrawModal.tsx"
       ],
-      "status": "Aktif Kullanımda (Phase 6C)"
+      "status": "Aktif Kullanımda (Phase 6C)",
+      "sha256": "68506fbe72f931ba323acaad9d5cd6b114c2f6bd35eaeedbb5a4bdaadd401cb4"
     },
     {
       "fileName": "s31.webp",
@@ -1170,7 +1251,8 @@
       "usedInComponents": [
         "src/components/cards/CardDrawModal.tsx"
       ],
-      "status": "Aktif Kullanımda (Phase 6C)"
+      "status": "Aktif Kullanımda (Phase 6C)",
+      "sha256": "dbacf82458a6018f85bbb337c70891fc9b906458617abe8bb3edf67c10019c21"
     },
     {
       "fileName": "s32.webp",
@@ -1183,7 +1265,8 @@
       "usedInComponents": [
         "src/components/cards/CardDrawModal.tsx"
       ],
-      "status": "Aktif Kullanımda (Phase 6C)"
+      "status": "Aktif Kullanımda (Phase 6C)",
+      "sha256": "6ad7aaa906732f0cae6d85bcb3e6b65e2a1857c013fb7d73d5a0f509b5490632"
     },
     {
       "fileName": "s33.webp",
@@ -1196,7 +1279,8 @@
       "usedInComponents": [
         "src/components/cards/CardDrawModal.tsx"
       ],
-      "status": "Aktif Kullanımda (Phase 6C)"
+      "status": "Aktif Kullanımda (Phase 6C)",
+      "sha256": "194e66365bdcddedaecbdeff1c339fe5b4e4e67b09d8f5cfbb315f86d11b2e9c"
     },
     {
       "fileName": "s34.webp",
@@ -1209,7 +1293,8 @@
       "usedInComponents": [
         "src/components/cards/CardDrawModal.tsx"
       ],
-      "status": "Aktif Kullanımda (Phase 6C)"
+      "status": "Aktif Kullanımda (Phase 6C)",
+      "sha256": "50216c01ecdb3defd18fef7faa91f01db5d405be16234bd2fde3c42c7a35a796"
     },
     {
       "fileName": "s35.webp",
@@ -1222,7 +1307,8 @@
       "usedInComponents": [
         "src/components/cards/CardDrawModal.tsx"
       ],
-      "status": "Aktif Kullanımda (Phase 6C)"
+      "status": "Aktif Kullanımda (Phase 6C)",
+      "sha256": "7ee326a0f4a418f5f0948e2cda8a16d6f647cfc05fa7c459f9feaf56df21817c"
     },
     {
       "fileName": "s36.webp",
@@ -1235,7 +1321,8 @@
       "usedInComponents": [
         "src/components/cards/CardDrawModal.tsx"
       ],
-      "status": "Aktif Kullanımda (Phase 6C)"
+      "status": "Aktif Kullanımda (Phase 6C)",
+      "sha256": "d03d1cc7070b85335e2a046077c31120444b1f4f289e7635b3d134ed7f5877c7"
     },
     {
       "fileName": "s37.webp",
@@ -1248,7 +1335,8 @@
       "usedInComponents": [
         "src/components/cards/CardDrawModal.tsx"
       ],
-      "status": "Aktif Kullanımda (Phase 6C)"
+      "status": "Aktif Kullanımda (Phase 6C)",
+      "sha256": "b4f2c11f48b370b553382e2a46c904d92a79731c236e614872048410d4a2b464"
     },
     {
       "fileName": "s38.webp",
@@ -1261,7 +1349,8 @@
       "usedInComponents": [
         "src/components/cards/CardDrawModal.tsx"
       ],
-      "status": "Aktif Kullanımda (Phase 6C)"
+      "status": "Aktif Kullanımda (Phase 6C)",
+      "sha256": "2ad47887373352e20589f9509a84b21182cd2feb57b38d34152867d9fa91bfbb"
     },
     {
       "fileName": "s39.webp",
@@ -1274,7 +1363,8 @@
       "usedInComponents": [
         "src/components/cards/CardDrawModal.tsx"
       ],
-      "status": "Aktif Kullanımda (Phase 6C)"
+      "status": "Aktif Kullanımda (Phase 6C)",
+      "sha256": "258a5f07967d5f3dbee9ee83c30f6c63fe9bbe5cedb176518d3071d76618d227"
     },
     {
       "fileName": "s40.webp",
@@ -1287,7 +1377,8 @@
       "usedInComponents": [
         "src/components/cards/CardDrawModal.tsx"
       ],
-      "status": "Aktif Kullanımda (Phase 6C)"
+      "status": "Aktif Kullanımda (Phase 6C)",
+      "sha256": "0d008e0f93c34c137b603d24834eeb94891fb9ca065ca54ea2ed72caadb77618"
     },
     {
       "fileName": "gece.webp",
@@ -1300,7 +1391,8 @@
       "usedInComponents": [
         "src/components/game/SetupWizard.tsx"
       ],
-      "status": "Aktif Kullanımda"
+      "status": "Aktif Kullanımda",
+      "sha256": "6d024e5b5d31c5cfb2eb1e8d63b96571700309dcd8f6a43dd0b55fa8ae68bafd"
     },
     {
       "fileName": "karamel.webp",
@@ -1313,7 +1405,8 @@
       "usedInComponents": [
         "src/components/game/SetupWizard.tsx"
       ],
-      "status": "Aktif Kullanımda"
+      "status": "Aktif Kullanımda",
+      "sha256": "15b310183b4b5fc29e0c60215c5f84cb9d299bae84ed8a6348b51eaf44ab0b15"
     },
     {
       "fileName": "misket.webp",
@@ -1326,7 +1419,8 @@
       "usedInComponents": [
         "src/components/game/SetupWizard.tsx"
       ],
-      "status": "Aktif Kullanımda"
+      "status": "Aktif Kullanımda",
+      "sha256": "43e8a60af843ac157436b118cc9a26d7b241391586af97d157207cfdc241930a"
     },
     {
       "fileName": "pamuk.webp",
@@ -1339,7 +1433,8 @@
       "usedInComponents": [
         "src/components/game/SetupWizard.tsx"
       ],
-      "status": "Aktif Kullanımda"
+      "status": "Aktif Kullanımda",
+      "sha256": "b8a2c823f95da302144ccc83e9dc0414063407bc4b053396dd6b5919752c4045"
     },
     {
       "fileName": "gece.webp",
@@ -1356,7 +1451,8 @@
         "src/components/game/TurnHandoverOverlay.tsx",
         "src/components/game/GameOverScreen.tsx"
       ],
-      "status": "Aktif Kullanımda"
+      "status": "Aktif Kullanımda",
+      "sha256": "5c574a80a9ba5e1fe2d1af25068d0edde6f9b3bb2ce023e17e1554f5edd0592c"
     },
     {
       "fileName": "karamel.webp",
@@ -1373,7 +1469,8 @@
         "src/components/game/TurnHandoverOverlay.tsx",
         "src/components/game/GameOverScreen.tsx"
       ],
-      "status": "Aktif Kullanımda"
+      "status": "Aktif Kullanımda",
+      "sha256": "2d1aa03c2ece0bdf81244033e4141ccadddeca88a7be64273263df8f227cab96"
     },
     {
       "fileName": "misket.webp",
@@ -1390,7 +1487,8 @@
         "src/components/game/TurnHandoverOverlay.tsx",
         "src/components/game/GameOverScreen.tsx"
       ],
-      "status": "Aktif Kullanımda"
+      "status": "Aktif Kullanımda",
+      "sha256": "7635db3b1e9310ca8027758726ea6c45ec6b93b0d392e719d6da7f60749dfd4d"
     },
     {
       "fileName": "pamuk.webp",
@@ -1407,7 +1505,8 @@
         "src/components/game/TurnHandoverOverlay.tsx",
         "src/components/game/GameOverScreen.tsx"
       ],
-      "status": "Aktif Kullanımda"
+      "status": "Aktif Kullanımda",
+      "sha256": "9e85ae5a4167913d96ce4d1ed093a9f069198b296a4991aa54afdbcc8ee64e59"
     },
     {
       "fileName": "tarcin.webp",
@@ -1424,7 +1523,8 @@
         "src/components/game/TurnHandoverOverlay.tsx",
         "src/components/game/GameOverScreen.tsx"
       ],
-      "status": "Aktif Kullanımda"
+      "status": "Aktif Kullanımda",
+      "sha256": "7eb0c36e15915e484dce43ea52faf8a85cbda9394f75ced8e3a6ea1477313350"
     },
     {
       "fileName": "zeytin.webp",
@@ -1441,7 +1541,8 @@
         "src/components/game/TurnHandoverOverlay.tsx",
         "src/components/game/GameOverScreen.tsx"
       ],
-      "status": "Aktif Kullanımda"
+      "status": "Aktif Kullanımda",
+      "sha256": "e4fa80db434a3f8f642c3dbf9f70e94a0a18bc327b529f2a07961225735f437c"
     },
     {
       "fileName": "tarcin.webp",
@@ -1454,7 +1555,8 @@
       "usedInComponents": [
         "src/components/game/SetupWizard.tsx"
       ],
-      "status": "Aktif Kullanımda"
+      "status": "Aktif Kullanımda",
+      "sha256": "04e5ee00c2e0a822a90c047f739809590d2fafe7552d95ae0fcd5ec405a3e047"
     },
     {
       "fileName": "zeytin.webp",
@@ -1467,7 +1569,8 @@
       "usedInComponents": [
         "src/components/game/SetupWizard.tsx"
       ],
-      "status": "Aktif Kullanımda"
+      "status": "Aktif Kullanımda",
+      "sha256": "48794d4ebb50d2e077e00f78195373dd268e5e7931a9d073bfa7f795c2268a93"
     },
     {
       "fileName": "flower-festival.webp",
@@ -1481,7 +1584,8 @@
         "src/components/cards/SpecialEventModal.tsx",
         "src/components/cards/TileOutcomeCard.tsx"
       ],
-      "status": "Aktif Kullanımda (Phase 6C)"
+      "status": "Aktif Kullanımda (Phase 6C)",
+      "sha256": "291bece57ca2439678ea4975add76caa07d62e164abaf643e1e49d4274a7afff"
     },
     {
       "fileName": "night-market.webp",
@@ -1495,7 +1599,8 @@
         "src/components/cards/SpecialEventModal.tsx",
         "src/components/cards/TileOutcomeCard.tsx"
       ],
-      "status": "Aktif Kullanımda (Phase 6C)"
+      "status": "Aktif Kullanımda (Phase 6C)",
+      "sha256": "3d4bd4854a14f4f8f9caaa71b479a0c085671b77af651946059b266550498272"
     },
     {
       "fileName": "coins.webp",
@@ -1508,7 +1613,8 @@
       "usedInComponents": [
         "src/components/players/ActivePlayerPanel.tsx"
       ],
-      "status": "Aktif Kullanımda"
+      "status": "Aktif Kullanımda",
+      "sha256": "ed0cea3ccd38fbf1e1a470c97c4222d7437f672148e33e5e8738ae8db9cbb95e"
     },
     {
       "fileName": "dice-pair.webp",
@@ -1521,7 +1627,8 @@
       "usedInComponents": [
         "src/components/game/StartingRollScreen.tsx"
       ],
-      "status": "Aktif Kullanımda"
+      "status": "Aktif Kullanımda",
+      "sha256": "9d06b8de2b03aa3126b20c7056506e68cd781efa4f88c3be87f30ccacf254287"
     },
     {
       "fileName": "trophy.webp",
@@ -1534,7 +1641,8 @@
       "usedInComponents": [
         "src/components/game/GameOverScreen.tsx"
       ],
-      "status": "Aktif Kullanımda"
+      "status": "Aktif Kullanımda",
+      "sha256": "7aceb0bef935aaca845d543ca669ef501280c241de5f628c1f1bd19b92de5ba2"
     },
     {
       "fileName": "altin-kurdele.webp",
@@ -1555,7 +1663,8 @@
         "src/components/cards/RewardInventoryModal.tsx",
         "src/components/shop/FullInventoryReplaceModal.tsx"
       ],
-      "status": "Aktif Kullanımda (Phase 6B)"
+      "status": "Aktif Kullanımda (Phase 6B)",
+      "sha256": "f3c072cbaa8c99fd28e6507dcbc4845728d61c24b327d3347300c70977824d75"
     },
     {
       "fileName": "carsi-pasaportu.webp",
@@ -1576,7 +1685,8 @@
         "src/components/cards/RewardInventoryModal.tsx",
         "src/components/shop/FullInventoryReplaceModal.tsx"
       ],
-      "status": "Aktif Kullanımda (Phase 6B)"
+      "status": "Aktif Kullanımda (Phase 6B)",
+      "sha256": "79ec9a1b1210e8bfde3d00ea115dd8afc8d6a4f9e9147d52018d30ada89b607b"
     },
     {
       "fileName": "cifte-zar.webp",
@@ -1597,7 +1707,8 @@
         "src/components/cards/RewardInventoryModal.tsx",
         "src/components/shop/FullInventoryReplaceModal.tsx"
       ],
-      "status": "Aktif Kullanımda (Phase 6B)"
+      "status": "Aktif Kullanımda (Phase 6B)",
+      "sha256": "306ba440793135de6b86dd791e0a462a8e9e33cae2f1a9fa51c5be1afd0dbb22"
     },
     {
       "fileName": "hediye-paketi.webp",
@@ -1618,7 +1729,8 @@
         "src/components/cards/RewardInventoryModal.tsx",
         "src/components/shop/FullInventoryReplaceModal.tsx"
       ],
-      "status": "Aktif Kullanımda (Phase 6B)"
+      "status": "Aktif Kullanımda (Phase 6B)",
+      "sha256": "ab80defe3a5845710fc7ad49854efc7271d9aac1bcb2838826114ce346dac617"
     },
     {
       "fileName": "hizli-teslimat.webp",
@@ -1639,7 +1751,8 @@
         "src/components/cards/RewardInventoryModal.tsx",
         "src/components/shop/FullInventoryReplaceModal.tsx"
       ],
-      "status": "Aktif Kullanımda (Phase 6B)"
+      "status": "Aktif Kullanımda (Phase 6B)",
+      "sha256": "c92b97941f6637c3d6713ac607c0ab68ad5e08d7f59f01c725e2a2a63cd0517c"
     },
     {
       "fileName": "indirim-kuponu.webp",
@@ -1660,7 +1773,8 @@
         "src/components/cards/RewardInventoryModal.tsx",
         "src/components/shop/FullInventoryReplaceModal.tsx"
       ],
-      "status": "Aktif Kullanımda"
+      "status": "Aktif Kullanımda",
+      "sha256": "9b1fcd8a0a1877849559c1595ed8e845d2241842aabc97f95a2e0bb485c3df46"
     },
     {
       "fileName": "kestirme-bilet.webp",
@@ -1681,7 +1795,8 @@
         "src/components/cards/RewardInventoryModal.tsx",
         "src/components/shop/FullInventoryReplaceModal.tsx"
       ],
-      "status": "Aktif Kullanımda (Phase 6B)"
+      "status": "Aktif Kullanımda (Phase 6B)",
+      "sha256": "73ff32083dc4c8423f981c4830db81670d086868323e9362bc5dc40557a9b498"
     },
     {
       "fileName": "kurabiye-kutusu.webp",
@@ -1702,7 +1817,8 @@
         "src/components/cards/RewardInventoryModal.tsx",
         "src/components/shop/FullInventoryReplaceModal.tsx"
       ],
-      "status": "Aktif Kullanımda (Phase 6B)"
+      "status": "Aktif Kullanımda (Phase 6B)",
+      "sha256": "7868d6172c7ab7e1379524065490b67eb33e2474c4ab4afee0d99a4b738a47e8"
     },
     {
       "fileName": "musteri-cani.webp",
@@ -1723,7 +1839,8 @@
         "src/components/cards/RewardInventoryModal.tsx",
         "src/components/shop/FullInventoryReplaceModal.tsx"
       ],
-      "status": "Aktif Kullanımda (Phase 6B)"
+      "status": "Aktif Kullanımda (Phase 6B)",
+      "sha256": "33e1ea0ffeee434e55fa381869b276918beaebef451c5c267b1670afd6334c90"
     },
     {
       "fileName": "ortak-ikram.webp",
@@ -1744,7 +1861,8 @@
         "src/components/cards/RewardInventoryModal.tsx",
         "src/components/shop/FullInventoryReplaceModal.tsx"
       ],
-      "status": "Aktif Kullanımda (Phase 6B)"
+      "status": "Aktif Kullanımda (Phase 6B)",
+      "sha256": "4f12e95ead85a7c29cc7600c7927d1d33d9edf897d0a1e1a5e4a4bc8c1af97eb"
     },
     {
       "fileName": "pati-haritasi.webp",
@@ -1765,7 +1883,8 @@
         "src/components/cards/RewardInventoryModal.tsx",
         "src/components/shop/FullInventoryReplaceModal.tsx"
       ],
-      "status": "Aktif Kullanımda (Phase 6B)"
+      "status": "Aktif Kullanımda (Phase 6B)",
+      "sha256": "15ad4c089a392fbe7be639cd2737240a2a8b7111a12af284f00192face85cc3a"
     },
     {
       "fileName": "pazar-kuponu.webp",
@@ -1786,7 +1905,8 @@
         "src/components/cards/RewardInventoryModal.tsx",
         "src/components/shop/FullInventoryReplaceModal.tsx"
       ],
-      "status": "Aktif Kullanımda (Phase 6B)"
+      "status": "Aktif Kullanımda (Phase 6B)",
+      "sha256": "74e879772f03ff2f2e7ae4358fdb201ed8427869231a1d46519b68eb69bb3762"
     },
     {
       "fileName": "reklam-brosuru.webp",
@@ -1807,7 +1927,8 @@
         "src/components/cards/RewardInventoryModal.tsx",
         "src/components/shop/FullInventoryReplaceModal.tsx"
       ],
-      "status": "Aktif Kullanımda (Phase 6B)"
+      "status": "Aktif Kullanımda (Phase 6B)",
+      "sha256": "3f580597aca7b47b4d78f5283fec72a819328831628f5749a1ba5cc53590bc2a"
     },
     {
       "fileName": "sans-tilsimi.webp",
@@ -1828,7 +1949,8 @@
         "src/components/cards/RewardInventoryModal.tsx",
         "src/components/shop/FullInventoryReplaceModal.tsx"
       ],
-      "status": "Aktif Kullanımda"
+      "status": "Aktif Kullanımda",
+      "sha256": "69ca74bff82a980ee4fe73366ab01e3db5b9daabb35184f50b5eddcbee4bb101"
     },
     {
       "fileName": "semsiye.webp",
@@ -1849,7 +1971,8 @@
         "src/components/cards/RewardInventoryModal.tsx",
         "src/components/shop/FullInventoryReplaceModal.tsx"
       ],
-      "status": "Aktif Kullanımda (Phase 6B)"
+      "status": "Aktif Kullanımda (Phase 6B)",
+      "sha256": "22b51908b7fab548bd637af30db24c67cb912bb024873b35802536422aaae1d8"
     },
     {
       "fileName": "sigorta-policesi.webp",
@@ -1870,7 +1993,8 @@
         "src/components/cards/RewardInventoryModal.tsx",
         "src/components/shop/FullInventoryReplaceModal.tsx"
       ],
-      "status": "Aktif Kullanımda (Phase 6B)"
+      "status": "Aktif Kullanımda (Phase 6B)",
+      "sha256": "187c15945945f8e1b3b8489f388b4b4b9651fe0a99379b68f51c4a2070b6f68e"
     },
     {
       "fileName": "takas-fisi.webp",
@@ -1891,7 +2015,8 @@
         "src/components/cards/RewardInventoryModal.tsx",
         "src/components/shop/FullInventoryReplaceModal.tsx"
       ],
-      "status": "Aktif Kullanımda (Phase 6B)"
+      "status": "Aktif Kullanımda (Phase 6B)",
+      "sha256": "b56456ace71d5fd625cbbd51ed981a805badcf2f106470455d8dd27131c4a620"
     },
     {
       "fileName": "tamir-cantasi.webp",
@@ -1912,7 +2037,8 @@
         "src/components/cards/RewardInventoryModal.tsx",
         "src/components/shop/FullInventoryReplaceModal.tsx"
       ],
-      "status": "Aktif Kullanımda (Phase 6B)"
+      "status": "Aktif Kullanımda (Phase 6B)",
+      "sha256": "4cb3b589a30690fea6ef854ec542899781c1ef5964ba0287743cd4448609bd88"
     },
     {
       "fileName": "tekrar-sansi.webp",
@@ -1933,7 +2059,8 @@
         "src/components/cards/RewardInventoryModal.tsx",
         "src/components/shop/FullInventoryReplaceModal.tsx"
       ],
-      "status": "Aktif Kullanımda (Phase 6B)"
+      "status": "Aktif Kullanımda (Phase 6B)",
+      "sha256": "592f7e4e9b8c24bd8020bd4e2c75712b81a5723b3ddf7ca385b35c26e07ca6c7"
     },
     {
       "fileName": "vitrin-cilasi.webp",
@@ -1954,7 +2081,8 @@
         "src/components/cards/RewardInventoryModal.tsx",
         "src/components/shop/FullInventoryReplaceModal.tsx"
       ],
-      "status": "Aktif Kullanımda (Phase 6B)"
+      "status": "Aktif Kullanımda (Phase 6B)",
+      "sha256": "cd39d05aca23a58b4fd0488027e968ec1399a8dab7d1c632dc81bd209301cbbf"
     },
     {
       "fileName": "r01.webp",
@@ -1967,7 +2095,8 @@
       "usedInComponents": [
         "src/components/cards/CardDrawModal.tsx"
       ],
-      "status": "Aktif Kullanımda (Phase 6C)"
+      "status": "Aktif Kullanımda (Phase 6C)",
+      "sha256": "9f8081a65ac8448d9e63c6fe35b12b2efbdf59a8c04bf9318e4445d0923daa26"
     },
     {
       "fileName": "r02.webp",
@@ -1980,7 +2109,8 @@
       "usedInComponents": [
         "src/components/cards/CardDrawModal.tsx"
       ],
-      "status": "Aktif Kullanımda (Phase 6C)"
+      "status": "Aktif Kullanımda (Phase 6C)",
+      "sha256": "c8719d8b8101c65338bff5a0ed169d1b685bad3db7b2cafe19b222bc03d4e0ca"
     },
     {
       "fileName": "r03.webp",
@@ -1993,7 +2123,8 @@
       "usedInComponents": [
         "src/components/cards/CardDrawModal.tsx"
       ],
-      "status": "Aktif Kullanımda (Phase 6C)"
+      "status": "Aktif Kullanımda (Phase 6C)",
+      "sha256": "831c529901d989bc2c3b551ac16f315c91d13fcf09118b2910ee4f7d4b00da82"
     },
     {
       "fileName": "r04.webp",
@@ -2006,7 +2137,8 @@
       "usedInComponents": [
         "src/components/cards/CardDrawModal.tsx"
       ],
-      "status": "Aktif Kullanımda (Phase 6C)"
+      "status": "Aktif Kullanımda (Phase 6C)",
+      "sha256": "6adbef6cdf4d257f180b7bd8a274edb2c5e51bbfc7906aebd5e53868d11c4879"
     },
     {
       "fileName": "r05.webp",
@@ -2019,7 +2151,8 @@
       "usedInComponents": [
         "src/components/cards/CardDrawModal.tsx"
       ],
-      "status": "Aktif Kullanımda (Phase 6C)"
+      "status": "Aktif Kullanımda (Phase 6C)",
+      "sha256": "c5e6e23c40a2c9da3e54b57142f6b9e59cd5bf533de769594c32abf0b1ef2b60"
     },
     {
       "fileName": "r06.webp",
@@ -2032,7 +2165,8 @@
       "usedInComponents": [
         "src/components/cards/CardDrawModal.tsx"
       ],
-      "status": "Aktif Kullanımda (Phase 6C)"
+      "status": "Aktif Kullanımda (Phase 6C)",
+      "sha256": "4767d5d147743044dd3839d07fd4c4dd00083741c57feefa70f0e04c4252b3bc"
     },
     {
       "fileName": "r07.webp",
@@ -2045,7 +2179,8 @@
       "usedInComponents": [
         "src/components/cards/CardDrawModal.tsx"
       ],
-      "status": "Aktif Kullanımda (Phase 6C)"
+      "status": "Aktif Kullanımda (Phase 6C)",
+      "sha256": "2b82426bd9ab3b11e705ce4be546d4219f8f0332b032025f04653be8988e6ff6"
     },
     {
       "fileName": "r08.webp",
@@ -2058,7 +2193,8 @@
       "usedInComponents": [
         "src/components/cards/CardDrawModal.tsx"
       ],
-      "status": "Aktif Kullanımda (Phase 6C)"
+      "status": "Aktif Kullanımda (Phase 6C)",
+      "sha256": "3b7ed767fb8a67d45da5242e5e784b64fbec10b273b308451c8db4a40e6c4e33"
     },
     {
       "fileName": "r09.webp",
@@ -2071,7 +2207,8 @@
       "usedInComponents": [
         "src/components/cards/CardDrawModal.tsx"
       ],
-      "status": "Aktif Kullanımda (Phase 6C)"
+      "status": "Aktif Kullanımda (Phase 6C)",
+      "sha256": "e39eda7580e46190e47135e2a3e7236e7266e0f4a403bd432c864527e9665565"
     },
     {
       "fileName": "r10.webp",
@@ -2084,7 +2221,8 @@
       "usedInComponents": [
         "src/components/cards/CardDrawModal.tsx"
       ],
-      "status": "Aktif Kullanımda (Phase 6C)"
+      "status": "Aktif Kullanımda (Phase 6C)",
+      "sha256": "aa75304671aa04dc500e456819b05201c6e67d7ddc0b404d4998842cf581a0e8"
     },
     {
       "fileName": "r11.webp",
@@ -2097,7 +2235,8 @@
       "usedInComponents": [
         "src/components/cards/CardDrawModal.tsx"
       ],
-      "status": "Aktif Kullanımda (Phase 6C)"
+      "status": "Aktif Kullanımda (Phase 6C)",
+      "sha256": "f4a58c7a5986f585e5f0c1c1c123e62c3de343e2a21429f2ee0d99624727977d"
     },
     {
       "fileName": "r12.webp",
@@ -2110,7 +2249,8 @@
       "usedInComponents": [
         "src/components/cards/CardDrawModal.tsx"
       ],
-      "status": "Aktif Kullanımda (Phase 6C)"
+      "status": "Aktif Kullanımda (Phase 6C)",
+      "sha256": "1b66b51038ab94f84ebc4d8cea46fe0339793b09dca954857d48079a45bc3a6c"
     },
     {
       "fileName": "mones.webp",
@@ -2123,7 +2263,8 @@
       "usedInComponents": [
         "src/components/board/PlayerToken.tsx"
       ],
-      "status": "Aktif Kullanımda"
+      "status": "Aktif Kullanımda",
+      "sha256": "d9fe9442b364494af679aea80967edd68fa1cd85a6c0d4a78641efa13bd3c4bf"
     },
     {
       "fileName": "pril.webp",
@@ -2136,7 +2277,8 @@
       "usedInComponents": [
         "src/components/board/PlayerToken.tsx"
       ],
-      "status": "Aktif Kullanımda"
+      "status": "Aktif Kullanımda",
+      "sha256": "5882bd858e12696b54a8d93d2f7e89414e3466e7a6919e8141e47c8110270142"
     },
     {
       "fileName": "u01.webp",
@@ -2151,7 +2293,8 @@
         "src/components/business/BusinessDetailsModal.tsx",
         "src/components/business/LevelUpCelebrationModal.tsx"
       ],
-      "status": "Aktif Kullanımda (Phase 6B)"
+      "status": "Aktif Kullanımda (Phase 6B)",
+      "sha256": "944e84060683770b36fd9341ad87a9a9cae8a30119e76634ff1ea03bc17aa385"
     },
     {
       "fileName": "u02.webp",
@@ -2166,7 +2309,8 @@
         "src/components/business/BusinessDetailsModal.tsx",
         "src/components/business/LevelUpCelebrationModal.tsx"
       ],
-      "status": "Aktif Kullanımda (Phase 6B)"
+      "status": "Aktif Kullanımda (Phase 6B)",
+      "sha256": "5b4e0f72bd608cc200a74bd57bd62cda4b6dac06f70a7ff77ebdd700fc98256b"
     },
     {
       "fileName": "u03.webp",
@@ -2181,7 +2325,8 @@
         "src/components/business/BusinessDetailsModal.tsx",
         "src/components/business/LevelUpCelebrationModal.tsx"
       ],
-      "status": "Aktif Kullanımda (Phase 6B)"
+      "status": "Aktif Kullanımda (Phase 6B)",
+      "sha256": "d4933655a531f507230be6797589863db841e2b7b27c3149db3dc751bc4e3f66"
     },
     {
       "fileName": "u04.webp",
@@ -2196,7 +2341,8 @@
         "src/components/business/BusinessDetailsModal.tsx",
         "src/components/business/LevelUpCelebrationModal.tsx"
       ],
-      "status": "Aktif Kullanımda (Phase 6B)"
+      "status": "Aktif Kullanımda (Phase 6B)",
+      "sha256": "4ce18a3fb3ab6d48f4540647b45b5e73d42f7e014482c4d7042127f0867a21cb"
     },
     {
       "fileName": "u05.webp",
@@ -2211,7 +2357,8 @@
         "src/components/business/BusinessDetailsModal.tsx",
         "src/components/business/LevelUpCelebrationModal.tsx"
       ],
-      "status": "Aktif Kullanımda (Phase 6B)"
+      "status": "Aktif Kullanımda (Phase 6B)",
+      "sha256": "a2cc80677ef0bc4fbd9695c1c440fbc1b9cc8aecda2d5bb6e9dd0320f872bdc4"
     },
     {
       "fileName": "u06.webp",
@@ -2226,7 +2373,8 @@
         "src/components/business/BusinessDetailsModal.tsx",
         "src/components/business/LevelUpCelebrationModal.tsx"
       ],
-      "status": "Aktif Kullanımda (Phase 6B)"
+      "status": "Aktif Kullanımda (Phase 6B)",
+      "sha256": "ff3517d68a8b9730dbb1efa6d6c095f39906dbf70059e491de355b807ea3b685"
     },
     {
       "fileName": "u07.webp",
@@ -2241,7 +2389,8 @@
         "src/components/business/BusinessDetailsModal.tsx",
         "src/components/business/LevelUpCelebrationModal.tsx"
       ],
-      "status": "Aktif Kullanımda (Phase 6B)"
+      "status": "Aktif Kullanımda (Phase 6B)",
+      "sha256": "db6532a25954feaf9949d688c6f3497b5ea05f88c8f579b4b36be79fafd7dbef"
     },
     {
       "fileName": "u08.webp",
@@ -2256,7 +2405,8 @@
         "src/components/business/BusinessDetailsModal.tsx",
         "src/components/business/LevelUpCelebrationModal.tsx"
       ],
-      "status": "Aktif Kullanımda (Phase 6B)"
+      "status": "Aktif Kullanımda (Phase 6B)",
+      "sha256": "3a706e4b7b41b9a3dc5b4721f742623fe49276d99a1c1e85da361538fd38fb44"
     },
     {
       "fileName": "u09.webp",
@@ -2271,7 +2421,8 @@
         "src/components/business/BusinessDetailsModal.tsx",
         "src/components/business/LevelUpCelebrationModal.tsx"
       ],
-      "status": "Aktif Kullanımda (Phase 6B)"
+      "status": "Aktif Kullanımda (Phase 6B)",
+      "sha256": "47daf1f7d94956dae5e7e550d1a800e3b55e73bf6e180d1ff78a311d02b91c57"
     },
     {
       "fileName": "u10.webp",
@@ -2286,7 +2437,8 @@
         "src/components/business/BusinessDetailsModal.tsx",
         "src/components/business/LevelUpCelebrationModal.tsx"
       ],
-      "status": "Aktif Kullanımda (Phase 6B)"
+      "status": "Aktif Kullanımda (Phase 6B)",
+      "sha256": "463532c2389895bd892c8c5eb756842f4d62a7d166daaae24f6065036427cae6"
     },
     {
       "fileName": "u11.webp",
@@ -2301,7 +2453,8 @@
         "src/components/business/BusinessDetailsModal.tsx",
         "src/components/business/LevelUpCelebrationModal.tsx"
       ],
-      "status": "Aktif Kullanımda (Phase 6B)"
+      "status": "Aktif Kullanımda (Phase 6B)",
+      "sha256": "90e563f90ae91756a81f841f946230aa503b4a15899838966bd49d4b5c88ec04"
     },
     {
       "fileName": "u12.webp",
@@ -2316,7 +2469,8 @@
         "src/components/business/BusinessDetailsModal.tsx",
         "src/components/business/LevelUpCelebrationModal.tsx"
       ],
-      "status": "Aktif Kullanımda (Phase 6B)"
+      "status": "Aktif Kullanımda (Phase 6B)",
+      "sha256": "08244e38bac75c96d8499aa593dd1500254967cae84b3fc7fe9a45e0f5de104f"
     },
     {
       "fileName": "u13.webp",
@@ -2331,7 +2485,8 @@
         "src/components/business/BusinessDetailsModal.tsx",
         "src/components/business/LevelUpCelebrationModal.tsx"
       ],
-      "status": "Aktif Kullanımda (Phase 6B)"
+      "status": "Aktif Kullanımda (Phase 6B)",
+      "sha256": "a3f404cf2d59111ac843b42d90de2e2abe91c22d90105a474694636944c05442"
     },
     {
       "fileName": "u14.webp",
@@ -2346,7 +2501,8 @@
         "src/components/business/BusinessDetailsModal.tsx",
         "src/components/business/LevelUpCelebrationModal.tsx"
       ],
-      "status": "Aktif Kullanımda (Phase 6B)"
+      "status": "Aktif Kullanımda (Phase 6B)",
+      "sha256": "5a4acf021429339ad8ab361afa57f6e4a4074fc4324395dd03c04e1f0be07c0b"
     },
     {
       "fileName": "u15.webp",
@@ -2361,7 +2517,8 @@
         "src/components/business/BusinessDetailsModal.tsx",
         "src/components/business/LevelUpCelebrationModal.tsx"
       ],
-      "status": "Aktif Kullanımda (Phase 6B)"
+      "status": "Aktif Kullanımda (Phase 6B)",
+      "sha256": "49407599ba115c157594a9eb773d330115cb7556b8b46a790e9723975183d6a3"
     },
     {
       "fileName": "u16.webp",
@@ -2376,7 +2533,8 @@
         "src/components/business/BusinessDetailsModal.tsx",
         "src/components/business/LevelUpCelebrationModal.tsx"
       ],
-      "status": "Aktif Kullanımda (Phase 6B)"
+      "status": "Aktif Kullanımda (Phase 6B)",
+      "sha256": "e9c7560bc1f684e4489e60e3eaa73d371cef86665c8530e82fff5c5f2ee22dac"
     },
     {
       "fileName": "u17.webp",
@@ -2391,7 +2549,8 @@
         "src/components/business/BusinessDetailsModal.tsx",
         "src/components/business/LevelUpCelebrationModal.tsx"
       ],
-      "status": "Aktif Kullanımda (Phase 6B)"
+      "status": "Aktif Kullanımda (Phase 6B)",
+      "sha256": "a8282ab1a35750deaef749fe8fcd4c9bc16995a53687b1c3d85b4a8ebb8e2ea0"
     },
     {
       "fileName": "u18.webp",
@@ -2406,7 +2565,8 @@
         "src/components/business/BusinessDetailsModal.tsx",
         "src/components/business/LevelUpCelebrationModal.tsx"
       ],
-      "status": "Aktif Kullanımda (Phase 6B)"
+      "status": "Aktif Kullanımda (Phase 6B)",
+      "sha256": "280acfaa3f9303471b3feba9b4a3a300f9fce5e1125a2dd223b6aad60538bbfe"
     },
     {
       "fileName": "u19.webp",
@@ -2421,7 +2581,8 @@
         "src/components/business/BusinessDetailsModal.tsx",
         "src/components/business/LevelUpCelebrationModal.tsx"
       ],
-      "status": "Aktif Kullanımda (Phase 6B)"
+      "status": "Aktif Kullanımda (Phase 6B)",
+      "sha256": "5441e691c432bb75cf997e61118506eb182b25bedda2f7124d9bd60344ae5fe8"
     },
     {
       "fileName": "u20.webp",
@@ -2436,7 +2597,8 @@
         "src/components/business/BusinessDetailsModal.tsx",
         "src/components/business/LevelUpCelebrationModal.tsx"
       ],
-      "status": "Aktif Kullanımda (Phase 6B)"
+      "status": "Aktif Kullanımda (Phase 6B)",
+      "sha256": "ce794751be76c088659119c9d24eef4c05eec808c744213cdfa17064588ca09b"
     },
     {
       "fileName": "u21.webp",
@@ -2451,7 +2613,8 @@
         "src/components/business/BusinessDetailsModal.tsx",
         "src/components/business/LevelUpCelebrationModal.tsx"
       ],
-      "status": "Aktif Kullanımda (Phase 6B)"
+      "status": "Aktif Kullanımda (Phase 6B)",
+      "sha256": "6fadcf7bc916f2fe3f0fc62ad89cbacba89c576767779a4c92b5658d4dfaf90e"
     },
     {
       "fileName": "u22.webp",
@@ -2466,7 +2629,8 @@
         "src/components/business/BusinessDetailsModal.tsx",
         "src/components/business/LevelUpCelebrationModal.tsx"
       ],
-      "status": "Aktif Kullanımda (Phase 6B)"
+      "status": "Aktif Kullanımda (Phase 6B)",
+      "sha256": "9be87549ee964c894e28bfb2ab2b7013a7d647c91ea5bff028788e02532a6555"
     },
     {
       "fileName": "u23.webp",
@@ -2481,7 +2645,8 @@
         "src/components/business/BusinessDetailsModal.tsx",
         "src/components/business/LevelUpCelebrationModal.tsx"
       ],
-      "status": "Aktif Kullanımda (Phase 6B)"
+      "status": "Aktif Kullanımda (Phase 6B)",
+      "sha256": "b4a2c5dae2f65d166b0cab2c9e707a350e36290b464b3cd756fe5048230b3656"
     },
     {
       "fileName": "u24.webp",
@@ -2496,203 +2661,172 @@
         "src/components/business/BusinessDetailsModal.tsx",
         "src/components/business/LevelUpCelebrationModal.tsx"
       ],
-      "status": "Aktif Kullanımda (Phase 6B)"
+      "status": "Aktif Kullanımda (Phase 6B)",
+      "sha256": "fdb1f29b178a80155ea954abfa0c1842ca3af9e542a27bd92a90e33d6d97fe8e"
+    },
+    {
+      "fileName": "sicak-ikram.webp",
+      "relativePath": "public/assets/abilities/sicak-ikram.webp",
+      "category": "business-ability",
+      "width": 512,
+      "height": 512,
+      "fileSizeBytes": 71740,
+      "manifestKey": "BUSINESS_ABILITY_ASSETS['sicak-ikram']",
+      "usedInComponents": [
+        "src/components/business/BusinessAbilityModal.tsx",
+        "src/components/business/BusinessAbilityButton.tsx"
+      ],
+      "status": "Aktif Kullanımda (Phase 6D)",
+      "sha256": "d246b89c13353f1ec10539f72a3148a523000eece88b62f863b385c34457ea59"
+    },
+    {
+      "fileName": "gunun-tatlisi.webp",
+      "relativePath": "public/assets/abilities/gunun-tatlisi.webp",
+      "category": "business-ability",
+      "width": 512,
+      "height": 512,
+      "fileSizeBytes": 79964,
+      "manifestKey": "BUSINESS_ABILITY_ASSETS['gunun-tatlisi']",
+      "usedInComponents": [
+        "src/components/business/BusinessAbilityModal.tsx",
+        "src/components/business/BusinessAbilityButton.tsx"
+      ],
+      "status": "Aktif Kullanımda (Phase 6D)",
+      "sha256": "3911d21794e7563b6e929278ba31508cd8aea109bd999fdec95cc6021bfae5af"
+    },
+    {
+      "fileName": "bahar-buketi.webp",
+      "relativePath": "public/assets/abilities/bahar-buketi.webp",
+      "category": "business-ability",
+      "width": 512,
+      "height": 512,
+      "fileSizeBytes": 83698,
+      "manifestKey": "BUSINESS_ABILITY_ASSETS['bahar-buketi']",
+      "usedInComponents": [
+        "src/components/business/BusinessAbilityModal.tsx",
+        "src/components/business/BusinessAbilityButton.tsx"
+      ],
+      "status": "Aktif Kullanımda (Phase 6D)",
+      "sha256": "b4853ef91fe01a6d575d856a4eae533561eeb6ff58f4cc0d79d26555742c23e7"
+    },
+    {
+      "fileName": "okuma-kulubu.webp",
+      "relativePath": "public/assets/abilities/okuma-kulubu.webp",
+      "category": "business-ability",
+      "width": 512,
+      "height": 512,
+      "fileSizeBytes": 71832,
+      "manifestKey": "BUSINESS_ABILITY_ASSETS['okuma-kulubu']",
+      "usedInComponents": [
+        "src/components/business/BusinessAbilityModal.tsx",
+        "src/components/business/BusinessAbilityButton.tsx",
+        "src/components/shop/UpgradeShopModal.tsx"
+      ],
+      "status": "Aktif Kullanımda (Phase 6D)",
+      "sha256": "7916d2e36dde5ab1188683c3aeb796cb71a951885d91a6be05c8cb4d1f2a45cd"
+    },
+    {
+      "fileName": "sabah-bereketi.webp",
+      "relativePath": "public/assets/abilities/sabah-bereketi.webp",
+      "category": "business-ability",
+      "width": 512,
+      "height": 512,
+      "fileSizeBytes": 87712,
+      "manifestKey": "BUSINESS_ABILITY_ASSETS['sabah-bereketi']",
+      "usedInComponents": [
+        "src/components/business/BusinessAbilityModal.tsx",
+        "src/components/business/BusinessAbilityButton.tsx"
+      ],
+      "status": "Aktif Kullanımda (Phase 6D)",
+      "sha256": "6fce07a0aa023d0059ee5d4f6ea0c052738a2d66a4f097feec4ec9ccc46362c9"
+    },
+    {
+      "fileName": "ozel-tasarim.webp",
+      "relativePath": "public/assets/abilities/ozel-tasarim.webp",
+      "category": "business-ability",
+      "width": 512,
+      "height": 512,
+      "fileSizeBytes": 79566,
+      "manifestKey": "BUSINESS_ABILITY_ASSETS['ozel-tasarim']",
+      "usedInComponents": [
+        "src/components/business/BusinessAbilityModal.tsx",
+        "src/components/business/BusinessAbilityButton.tsx",
+        "src/components/shop/ShopModal.tsx"
+      ],
+      "status": "Aktif Kullanımda (Phase 6D)",
+      "sha256": "361ad14013f2140b31abf4feee080e9575f1c01456b93a61bc9a2c1879302bcc"
+    },
+    {
+      "fileName": "miyav-pastanesi.webp",
+      "relativePath": "public/assets/businesses/interiors/miyav-pastanesi.webp",
+      "category": "business-interior",
+      "width": 1536,
+      "height": 1024,
+      "fileSizeBytes": 364284,
+      "manifestKey": "BUSINESS_INTERIOR_ASSETS['miyav-pastanesi']",
+      "usedInComponents": [
+        "src/components/business/BusinessDetailsModal.tsx"
+      ],
+      "status": "Aktif Kullanımda (Phase 6D)",
+      "sha256": "f642538a654400947007890745c3444af4ca967f0a374aded8adc5fda7c9b460"
+    },
+    {
+      "fileName": "cicekli-pati.webp",
+      "relativePath": "public/assets/businesses/interiors/cicekli-pati.webp",
+      "category": "business-interior",
+      "width": 1536,
+      "height": 1024,
+      "fileSizeBytes": 468694,
+      "manifestKey": "BUSINESS_INTERIOR_ASSETS['cicekli-pati']",
+      "usedInComponents": [
+        "src/components/business/BusinessDetailsModal.tsx"
+      ],
+      "status": "Aktif Kullanımda (Phase 6D)",
+      "sha256": "0a58ce4a711eb470f25ae05a42011d25a139e3e8ef24e26fc85d20731673dada"
+    },
+    {
+      "fileName": "minik-kitapci.webp",
+      "relativePath": "public/assets/businesses/interiors/minik-kitapci.webp",
+      "category": "business-interior",
+      "width": 1536,
+      "height": 1024,
+      "fileSizeBytes": 367876,
+      "manifestKey": "BUSINESS_INTERIOR_ASSETS['minik-kitapci']",
+      "usedInComponents": [
+        "src/components/business/BusinessDetailsModal.tsx"
+      ],
+      "status": "Aktif Kullanımda (Phase 6D)",
+      "sha256": "4945d51d7a82afd37b80d9c39dcfc6ee1822868eeb812e48f3d6cf3320be60ce"
+    },
+    {
+      "fileName": "balikci-tezgahi.webp",
+      "relativePath": "public/assets/businesses/interiors/balikci-tezgahi.webp",
+      "category": "business-interior",
+      "width": 1536,
+      "height": 1024,
+      "fileSizeBytes": 363640,
+      "manifestKey": "BUSINESS_INTERIOR_ASSETS['balikci-tezgahi']",
+      "usedInComponents": [
+        "src/components/business/BusinessDetailsModal.tsx"
+      ],
+      "status": "Aktif Kullanımda (Phase 6D)",
+      "sha256": "eb2f3790061720cee76f2f2af58fb6c092adf93e3335b65ace0d7be46f4b6a35"
+    },
+    {
+      "fileName": "pati-butik.webp",
+      "relativePath": "public/assets/businesses/interiors/pati-butik.webp",
+      "category": "business-interior",
+      "width": 1536,
+      "height": 1024,
+      "fileSizeBytes": 388484,
+      "manifestKey": "BUSINESS_INTERIOR_ASSETS['pati-butik']",
+      "usedInComponents": [
+        "src/components/business/BusinessDetailsModal.tsx"
+      ],
+      "status": "Aktif Kullanımda (Phase 6D)",
+      "sha256": "b80a33f958223562519a5c01bfdb8bbc2bbaddfe8e8f073d21183e8b9494a1f4"
     }
   ],
   "missingCoreAssets": [],
-  "missingOptionalAssets": [
-    {
-      "id": "sicak-ikram",
-      "turkishName": "Sıcak İkram (İşletme Yeteneği Amblemi)",
-      "category": "abilities",
-      "scope": "optional",
-      "targetSubPhase": "6D",
-      "visualContent": "Madalyon/rozet tarzı imza yetenek illüstrasyonu: \"Sıcak İkram\" (pati-kafe) — Özel kahve ikramıyla kasana anında +7 PP ekler. Maç boyunca yalnızca bir kez kullanılabilir. Üzerinde sayı veya yazı bulunmaz.",
-      "expectedFileName": "sicak-ikram.webp",
-      "expectedDirectory": "public/assets/abilities",
-      "recommendedAspectRatio": "1:1",
-      "recommendedResolution": "256x256",
-      "usedInComponents": [
-        "src/components/business/BusinessAbilityModal.tsx",
-        "src/components/business/BusinessAbilityButton.tsx"
-      ],
-      "priority": "P4-İsteğe Bağlı",
-      "currentFallbackBehavior": "BusinessAbilityModal.tsx işletme seviye görseli + Lucide Sparkles/Tag ikonu kullanıyor"
-    },
-    {
-      "id": "gunun-tatlisi",
-      "turkishName": "Günün Tatlısı (İşletme Yeteneği Amblemi)",
-      "category": "abilities",
-      "scope": "optional",
-      "targetSubPhase": "6D",
-      "visualContent": "Madalyon/rozet tarzı imza yetenek illüstrasyonu: \"Günün Tatlısı\" (miyav-pastanesi) — Özel tatlı sunumuyla +2 PP ve +1 İtibar kazandırır. Maç boyunca yalnızca bir kez kullanılabilir. Üzerinde sayı veya yazı bulunmaz.",
-      "expectedFileName": "gunun-tatlisi.webp",
-      "expectedDirectory": "public/assets/abilities",
-      "recommendedAspectRatio": "1:1",
-      "recommendedResolution": "256x256",
-      "usedInComponents": [
-        "src/components/business/BusinessAbilityModal.tsx",
-        "src/components/business/BusinessAbilityButton.tsx"
-      ],
-      "priority": "P4-İsteğe Bağlı",
-      "currentFallbackBehavior": "BusinessAbilityModal.tsx işletme seviye görseli + Lucide Sparkles/Tag ikonu kullanıyor"
-    },
-    {
-      "id": "bahar-buketi",
-      "turkishName": "Bahar Buketi (İşletme Yeteneği Amblemi)",
-      "category": "abilities",
-      "scope": "optional",
-      "targetSubPhase": "6D",
-      "visualContent": "Madalyon/rozet tarzı imza yetenek illüstrasyonu: \"Bahar Buketi\" (cicekli-pati) — Taze bahar aranjmanıyla +2 PP ve +1 İtibar kazandırır. Maç boyunca yalnızca bir kez kullanılabilir. Üzerinde sayı veya yazı bulunmaz.",
-      "expectedFileName": "bahar-buketi.webp",
-      "expectedDirectory": "public/assets/abilities",
-      "recommendedAspectRatio": "1:1",
-      "recommendedResolution": "256x256",
-      "usedInComponents": [
-        "src/components/business/BusinessAbilityModal.tsx",
-        "src/components/business/BusinessAbilityButton.tsx"
-      ],
-      "priority": "P4-İsteğe Bağlı",
-      "currentFallbackBehavior": "BusinessAbilityModal.tsx işletme seviye görseli + Lucide Sparkles/Tag ikonu kullanıyor"
-    },
-    {
-      "id": "okuma-kulubu",
-      "turkishName": "Okuma Kulübü (İşletme Yeteneği Amblemi)",
-      "category": "abilities",
-      "scope": "optional",
-      "targetSubPhase": "6D",
-      "visualContent": "Madalyon/rozet tarzı imza yetenek illüstrasyonu: \"Okuma Kulübü\" (minik-kitapci) — Geliştirme mağazasında bir geliştirme alımında en fazla 7 PP indirim sağlar (toplam indirim fiyatın yarısını aşamaz). Üzerinde sayı veya yazı bulunmaz.",
-      "expectedFileName": "okuma-kulubu.webp",
-      "expectedDirectory": "public/assets/abilities",
-      "recommendedAspectRatio": "1:1",
-      "recommendedResolution": "256x256",
-      "usedInComponents": [
-        "src/components/business/BusinessAbilityModal.tsx",
-        "src/components/business/BusinessAbilityButton.tsx"
-      ],
-      "priority": "P4-İsteğe Bağlı",
-      "currentFallbackBehavior": "BusinessAbilityModal.tsx işletme seviye görseli + Lucide Sparkles/Tag ikonu kullanıyor"
-    },
-    {
-      "id": "sabah-bereketi",
-      "turkishName": "Sabah Bereketi (İşletme Yeteneği Amblemi)",
-      "category": "abilities",
-      "scope": "optional",
-      "targetSubPhase": "6D",
-      "visualContent": "Madalyon/rozet tarzı imza yetenek illüstrasyonu: \"Sabah Bereketi\" (balikci-tezgahi) — Günün ilk taze tezgâhıyla kasana anında +7 PP ekler. Maç boyunca yalnızca bir kez kullanılabilir. Üzerinde sayı veya yazı bulunmaz.",
-      "expectedFileName": "sabah-bereketi.webp",
-      "expectedDirectory": "public/assets/abilities",
-      "recommendedAspectRatio": "1:1",
-      "recommendedResolution": "256x256",
-      "usedInComponents": [
-        "src/components/business/BusinessAbilityModal.tsx",
-        "src/components/business/BusinessAbilityButton.tsx"
-      ],
-      "priority": "P4-İsteğe Bağlı",
-      "currentFallbackBehavior": "BusinessAbilityModal.tsx işletme seviye görseli + Lucide Sparkles/Tag ikonu kullanıyor"
-    },
-    {
-      "id": "ozel-tasarim",
-      "turkishName": "Özel Tasarım (İşletme Yeteneği Amblemi)",
-      "category": "abilities",
-      "scope": "optional",
-      "targetSubPhase": "6D",
-      "visualContent": "Madalyon/rozet tarzı imza yetenek illüstrasyonu: \"Özel Tasarım\" (pati-butik) — Eşya mağazasında bir eşya alımında en fazla 7 PP indirim sağlar (toplam indirim fiyatın yarısını aşamaz). Üzerinde sayı veya yazı bulunmaz.",
-      "expectedFileName": "ozel-tasarim.webp",
-      "expectedDirectory": "public/assets/abilities",
-      "recommendedAspectRatio": "1:1",
-      "recommendedResolution": "256x256",
-      "usedInComponents": [
-        "src/components/business/BusinessAbilityModal.tsx",
-        "src/components/business/BusinessAbilityButton.tsx"
-      ],
-      "priority": "P4-İsteğe Bağlı",
-      "currentFallbackBehavior": "BusinessAbilityModal.tsx işletme seviye görseli + Lucide Sparkles/Tag ikonu kullanıyor"
-    },
-    {
-      "id": "miyav-pastanesi-interior",
-      "turkishName": "Miyav Pastanesi — Özel İç Mekân",
-      "category": "businesses-interior",
-      "scope": "optional",
-      "targetSubPhase": "6D",
-      "visualContent": "Miyav Pastanesi işletmesinin sıcak iç mekân ve müşteri alanı illüstrasyonu (Pati kurabiyeleri ve meyveli tartlarıyla ünlü butik pastane.)",
-      "expectedFileName": "miyav-pastanesi.webp",
-      "expectedDirectory": "public/assets/businesses/interiors",
-      "recommendedAspectRatio": "2:1",
-      "recommendedResolution": "900x472",
-      "usedInComponents": [
-        "src/components/business/BusinessDetailsModal.tsx"
-      ],
-      "priority": "P4-İsteğe Bağlı",
-      "currentFallbackBehavior": "resolveBusinessInteriorSpec() → /assets/businesses/interiors/generic-shop.webp"
-    },
-    {
-      "id": "cicekli-pati-interior",
-      "turkishName": "Çiçekli Pati — Özel İç Mekân",
-      "category": "businesses-interior",
-      "scope": "optional",
-      "targetSubPhase": "6D",
-      "visualContent": "Çiçekli Pati işletmesinin sıcak iç mekân ve müşteri alanı illüstrasyonu (Mevsim buketleri ve kokulu saksılarla bezeli rengârenk dükkân.)",
-      "expectedFileName": "cicekli-pati.webp",
-      "expectedDirectory": "public/assets/businesses/interiors",
-      "recommendedAspectRatio": "2:1",
-      "recommendedResolution": "900x472",
-      "usedInComponents": [
-        "src/components/business/BusinessDetailsModal.tsx"
-      ],
-      "priority": "P4-İsteğe Bağlı",
-      "currentFallbackBehavior": "resolveBusinessInteriorSpec() → /assets/businesses/interiors/generic-shop.webp"
-    },
-    {
-      "id": "minik-kitapci-interior",
-      "turkishName": "Minik Kitapçı — Özel İç Mekân",
-      "category": "businesses-interior",
-      "scope": "optional",
-      "targetSubPhase": "6D",
-      "visualContent": "Minik Kitapçı işletmesinin sıcak iç mekân ve müşteri alanı illüstrasyonu (Ahşap rafları masal kitapları ve defterlerle dolu huzurlu sığınak.)",
-      "expectedFileName": "minik-kitapci.webp",
-      "expectedDirectory": "public/assets/businesses/interiors",
-      "recommendedAspectRatio": "2:1",
-      "recommendedResolution": "900x472",
-      "usedInComponents": [
-        "src/components/business/BusinessDetailsModal.tsx"
-      ],
-      "priority": "P4-İsteğe Bağlı",
-      "currentFallbackBehavior": "resolveBusinessInteriorSpec() → /assets/businesses/interiors/generic-shop.webp"
-    },
-    {
-      "id": "balikci-tezgahi-interior",
-      "turkishName": "Balıkçı Tezgâhı — Özel İç Mekân",
-      "category": "businesses-interior",
-      "scope": "optional",
-      "targetSubPhase": "6D",
-      "visualContent": "Balıkçı Tezgâhı işletmesinin sıcak iç mekân ve müşteri alanı illüstrasyonu (Her sabah taze yakalanmış balıkların sunulduğu neşeli tezgâh.)",
-      "expectedFileName": "balikci-tezgahi.webp",
-      "expectedDirectory": "public/assets/businesses/interiors",
-      "recommendedAspectRatio": "2:1",
-      "recommendedResolution": "900x472",
-      "usedInComponents": [
-        "src/components/business/BusinessDetailsModal.tsx"
-      ],
-      "priority": "P4-İsteğe Bağlı",
-      "currentFallbackBehavior": "resolveBusinessInteriorSpec() → /assets/businesses/interiors/generic-shop.webp"
-    },
-    {
-      "id": "pati-butik-interior",
-      "turkishName": "Pati Butik — Özel İç Mekân",
-      "category": "businesses-interior",
-      "scope": "optional",
-      "targetSubPhase": "6D",
-      "visualContent": "Pati Butik işletmesinin sıcak iç mekân ve müşteri alanı illüstrasyonu (El dikimi kurdeleler, fularlar ve zarif tasmalar sunan moda evi.)",
-      "expectedFileName": "pati-butik.webp",
-      "expectedDirectory": "public/assets/businesses/interiors",
-      "recommendedAspectRatio": "2:1",
-      "recommendedResolution": "900x472",
-      "usedInComponents": [
-        "src/components/business/BusinessDetailsModal.tsx"
-      ],
-      "priority": "P4-İsteğe Bağlı",
-      "currentFallbackBehavior": "resolveBusinessInteriorSpec() → /assets/businesses/interiors/generic-shop.webp"
-    }
-  ]
+  "missingOptionalAssets": []
 }

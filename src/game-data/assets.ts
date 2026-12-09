@@ -1,4 +1,5 @@
 import type {
+  BusinessAbilityId,
   BusinessId,
   ChanceCardId,
   CharacterId,
@@ -8,11 +9,13 @@ import type {
   SpecialEventId,
   UpgradeId,
 } from '@/types';
+import { BUSINESS_ABILITY_CATALOG } from './business-abilities';
 import { CHANCE_CARD_IDS } from './chance-cards';
 import { REWARD_CARD_IDS } from './reward-cards';
 import { UPGRADE_IDS } from './upgrades';
 
 export type AssetCategory =
+  | 'abilities'
   | 'characters'
   | 'businesses'
   | 'items'
@@ -138,10 +141,22 @@ export const BUSINESS_LEVEL_ASSETS: Record<
 export const PATI_KAFE_LEVEL_ASSETS: Record<BusinessLevelNumber, AssetSpec> =
   BUSINESS_LEVEL_ASSETS['pati-kafe'];
 
-export const BUSINESS_INTERIOR_ASSETS = {
+export const BUSINESS_INTERIOR_ASSETS: Record<BusinessId | 'generic', AssetSpec> = {
   'pati-kafe': spec('/assets/businesses/interiors/pati-kafe', 445, 236),
+  'miyav-pastanesi': spec('/assets/businesses/interiors/miyav-pastanesi', 1536, 1024),
+  'cicekli-pati': spec('/assets/businesses/interiors/cicekli-pati', 1536, 1024),
+  'minik-kitapci': spec('/assets/businesses/interiors/minik-kitapci', 1536, 1024),
+  'balikci-tezgahi': spec('/assets/businesses/interiors/balikci-tezgahi', 1536, 1024),
+  'pati-butik': spec('/assets/businesses/interiors/pati-butik', 1536, 1024),
   generic: spec('/assets/businesses/interiors/generic-shop', 473, 236),
-} as const;
+};
+
+export const BUSINESS_ABILITY_ASSETS = Object.fromEntries(
+  BUSINESS_ABILITY_CATALOG.map(({ id, assetKey }) => [
+    id,
+    spec(`/assets/abilities/${assetKey}`, 512, 512),
+  ]),
+) as Record<BusinessAbilityId, AssetSpec>;
 
 export const ITEM_ASSETS: Record<ItemId, AssetSpec> = {
   'sans-tilsimi': spec('/assets/items/sans-tilsimi', 142, 166),
@@ -232,21 +247,29 @@ export function resolveBusinessShowcaseSpec(
   };
 }
 
-export function resolveBusinessInteriorSpec(businessId: BusinessId): {
+export function resolveBusinessInteriorSpec(
+  businessId: BusinessId,
+  availableAssets?: ReadonlySet<string>,
+  failedSrcs: readonly string[] = [],
+): {
   spec: AssetSpec;
+  src: string | undefined;
   isGenericInterior: boolean;
 } {
-  if (businessId === 'pati-kafe') {
-    return {
-      spec: BUSINESS_INTERIOR_ASSETS['pati-kafe'],
-      isGenericInterior: false,
-    };
+  const interior = BUSINESS_INTERIOR_ASSETS[businessId];
+  const findAvailable = (asset: AssetSpec) => asset.candidates.find(
+    (candidate) => availableAssets?.has(candidate) && !failedSrcs.includes(candidate),
+  );
+  const primary = availableAssets ? findAvailable(interior) : interior.path;
+  if (primary) {
+    return { spec: interior, src: primary, isGenericInterior: false };
   }
 
-  return {
-    spec: BUSINESS_INTERIOR_ASSETS.generic,
-    isGenericInterior: true,
-  };
+  const generic = BUSINESS_INTERIOR_ASSETS.generic;
+  const fallback = findAvailable(generic);
+  return fallback
+    ? { spec: generic, src: fallback, isGenericInterior: true }
+    : { spec: interior, src: undefined, isGenericInterior: false };
 }
 
 export const ALL_EXPECTED_PHASE_1_5_ASSETS: readonly AssetSpec[] = [
@@ -304,4 +327,18 @@ export const ALL_EXPECTED_PHASE_6C_ASSETS: readonly AssetSpec[] = [
   ...ALL_CHANCE_CARD_ASSETS,
   ...ALL_REWARD_CARD_ASSETS,
   ...ALL_EVENT_ASSETS,
+];
+
+export const ALL_BUSINESS_INTERIOR_ASSETS: readonly AssetSpec[] =
+  Object.values(BUSINESS_INTERIOR_ASSETS);
+
+export const ALL_BUSINESS_ABILITY_ASSETS: readonly AssetSpec[] =
+  Object.values(BUSINESS_ABILITY_ASSETS);
+
+export const ALL_EXPECTED_PHASE_6D_ASSETS: readonly AssetSpec[] = [
+  ...ALL_EXPECTED_PHASE_6C_ASSETS,
+  ...ALL_BUSINESS_INTERIOR_ASSETS.filter((asset) =>
+    asset !== BUSINESS_INTERIOR_ASSETS['pati-kafe'] && asset !== BUSINESS_INTERIOR_ASSETS.generic,
+  ),
+  ...ALL_BUSINESS_ABILITY_ASSETS,
 ];

@@ -1,16 +1,14 @@
 'use client';
 
 import { AlertCircle, CheckCircle2, Sparkles, Store, Tag, Wrench } from 'lucide-react';
-import { resolveBusinessShowcaseSpec } from '@/game-data/assets';
 import { BUSINESSES_BY_ID } from '@/game-data/businesses';
 import {
   evaluateResourceAbilityUsability,
-  getBusinessLevelInfo,
   getPlayerBusinessAbility,
 } from '@/game-engine';
 import { formatCurrency } from '@/lib/format';
 import type { GameState, PlayerState } from '@/types';
-import { useAvailableAssets } from '../ui/AssetProvider';
+import { cn } from '@/lib/cn';
 import { GameAssetImage } from '../ui/GameAssetImage';
 import { GameButton } from '../ui/GameButton';
 import { GameModal } from '../ui/GameModal';
@@ -32,14 +30,7 @@ export function BusinessAbilityModal({
   onOpenUpgradeShop?: () => void;
   onClose: () => void;
 }) {
-  const availableAssets = useAvailableAssets();
   const businessDef = BUSINESSES_BY_ID[player.business.id];
-  const levelInfo = getBusinessLevelInfo(player.business.purchasedUpgrades.length);
-  const showcase = resolveBusinessShowcaseSpec(
-    player.business.id,
-    levelInfo.level,
-    availableAssets,
-  );
   const ability = getPlayerBusinessAbility(player);
   const { abilityUsed } = player.business.signatureAbility;
   const isResourceAbility = ability.effectType === 'GAIN_RESOURCES';
@@ -137,17 +128,15 @@ export function BusinessAbilityModal({
     >
       <div data-testid="business-ability-modal" className="space-y-3.5 text-xs">
         <div className="flex items-center gap-3 rounded-2xl border border-[#DEC9A8] bg-[#FFFBF2] p-3">
-          <div className="aspect-[364/302] w-16 shrink-0 overflow-hidden rounded-xl border border-[#D4BEA0] bg-[#F7F0E3] p-1">
+          <div className={cn(
+            'size-28 shrink-0 overflow-hidden rounded-xl border border-[#D4BEA0] bg-[#F7F0E3] p-1 sm:size-36',
+            abilityUsed && 'opacity-70',
+          )}>
             <GameAssetImage
-              target={{
-                kind: 'business-level',
-                id: player.business.id,
-                level: levelInfo.level,
-              }}
-              alt={`${businessDef.name} — Seviye ${levelInfo.level}`}
-              testId="business-ability-artwork"
-              blendMultiply={showcase.isLevelSpecific}
-              className={showcase.isLevelSpecific ? 'object-contain' : 'rounded-lg object-cover'}
+              target={{ kind: 'business-ability', id: ability.id }}
+              alt=""
+              testId="business-ability-confirm-emblem"
+              className="rounded-lg"
             />
           </div>
           <div className="min-w-0 space-y-1">

@@ -1,14 +1,17 @@
 # PATİ ÇARŞISI — PHASE 6 GÖRSEL ÜRETİM MANİFESTİ
 
-**Tarih:** 2026-12-01  
+**Tarih:** 2026-12-09
+
 **Eşlik Eden Makine Okunabilir JSON:** [phase-6-asset-manifest.json](./phase-6-asset-manifest.json)  
-**Mevcut WebP Sayısı:** 162 dosya (162 aktif kullanımda, 0 kayıtlı yedek)  
+
+**Mevcut WebP Sayısı:** 173 kayıtlı canlı dosya
+
 **Eksik Çekirdek Görsel Sayısı:** **0** (Phase 6A 25 İşletme Seviyesi + Phase 6B 18 Eşya & 24 Geliştirme + Phase 6C 40 Şans Kartı, 12 Ödül Kartı & 2 Özel Etkinlik tamamlandı)  
-**İsteğe Bağlı İkincil Cila Görselleri:** **11** (6 Yetenek Amblemi + 5 Özel İç Mekân)
+**İsteğe Bağlı İkincil Cila Görselleri:** **0 eksik** (6 yetenek amblemi ve 5 özel iç mekân Phase 6D’de entegre edildi)
 
 ---
 
-## 1. Mevcut Asset Envanteri (162 Özgün WebP)
+## 1. Mevcut Asset Envanteri (173 Özgün WebP)
 
 | # | Dosya Adı | Tam Göreli Yol | Kategori | Boyut (px) | Dosya (B) | Manifest Anahtarı | Kullanıldığı Bileşenler | Durum |
 |---:|---|---|---|---|---:|---|---|---|
@@ -174,6 +177,17 @@
 | 160 | `u22.webp` | `public/assets/upgrades/u22.webp` | `upgrade` | 512×512 | 82488 | `UPGRADE_ASSETS['U22']` | `UpgradeShopModal.tsx`, `BusinessDetailsModal.tsx`, `LevelUpCelebrationModal.tsx` | Aktif Kullanımda (Phase 6B) |
 | 161 | `u23.webp` | `public/assets/upgrades/u23.webp` | `upgrade` | 512×512 | 79260 | `UPGRADE_ASSETS['U23']` | `UpgradeShopModal.tsx`, `BusinessDetailsModal.tsx`, `LevelUpCelebrationModal.tsx` | Aktif Kullanımda (Phase 6B) |
 | 162 | `u24.webp` | `public/assets/upgrades/u24.webp` | `upgrade` | 512×512 | 69180 | `UPGRADE_ASSETS['U24']` | `UpgradeShopModal.tsx`, `BusinessDetailsModal.tsx`, `LevelUpCelebrationModal.tsx` | Aktif Kullanımda (Phase 6B) |
+| 163 | `sicak-ikram.webp` | `public/assets/abilities/sicak-ikram.webp` | `business-ability` | 512×512 | 71740 | `BUSINESS_ABILITY_ASSETS['sicak-ikram']` | `BusinessAbilityModal.tsx`, `BusinessAbilityButton.tsx` | Aktif Kullanımda (Phase 6D) |
+| 164 | `gunun-tatlisi.webp` | `public/assets/abilities/gunun-tatlisi.webp` | `business-ability` | 512×512 | 79964 | `BUSINESS_ABILITY_ASSETS['gunun-tatlisi']` | `BusinessAbilityModal.tsx`, `BusinessAbilityButton.tsx` | Aktif Kullanımda (Phase 6D) |
+| 165 | `bahar-buketi.webp` | `public/assets/abilities/bahar-buketi.webp` | `business-ability` | 512×512 | 83698 | `BUSINESS_ABILITY_ASSETS['bahar-buketi']` | `BusinessAbilityModal.tsx`, `BusinessAbilityButton.tsx` | Aktif Kullanımda (Phase 6D) |
+| 166 | `okuma-kulubu.webp` | `public/assets/abilities/okuma-kulubu.webp` | `business-ability` | 512×512 | 71832 | `BUSINESS_ABILITY_ASSETS['okuma-kulubu']` | `BusinessAbilityModal.tsx`, `BusinessAbilityButton.tsx`, `UpgradeShopModal.tsx` | Aktif Kullanımda (Phase 6D) |
+| 167 | `sabah-bereketi.webp` | `public/assets/abilities/sabah-bereketi.webp` | `business-ability` | 512×512 | 87712 | `BUSINESS_ABILITY_ASSETS['sabah-bereketi']` | `BusinessAbilityModal.tsx`, `BusinessAbilityButton.tsx` | Aktif Kullanımda (Phase 6D) |
+| 168 | `ozel-tasarim.webp` | `public/assets/abilities/ozel-tasarim.webp` | `business-ability` | 512×512 | 79566 | `BUSINESS_ABILITY_ASSETS['ozel-tasarim']` | `BusinessAbilityModal.tsx`, `BusinessAbilityButton.tsx`, `ShopModal.tsx` | Aktif Kullanımda (Phase 6D) |
+| 169 | `miyav-pastanesi.webp` | `public/assets/businesses/interiors/miyav-pastanesi.webp` | `business-interior` | 1536×1024 | 364284 | `BUSINESS_INTERIOR_ASSETS['miyav-pastanesi']` | `BusinessDetailsModal.tsx` | Aktif Kullanımda (Phase 6D) |
+| 170 | `cicekli-pati.webp` | `public/assets/businesses/interiors/cicekli-pati.webp` | `business-interior` | 1536×1024 | 468694 | `BUSINESS_INTERIOR_ASSETS['cicekli-pati']` | `BusinessDetailsModal.tsx` | Aktif Kullanımda (Phase 6D) |
+| 171 | `minik-kitapci.webp` | `public/assets/businesses/interiors/minik-kitapci.webp` | `business-interior` | 1536×1024 | 367876 | `BUSINESS_INTERIOR_ASSETS['minik-kitapci']` | `BusinessDetailsModal.tsx` | Aktif Kullanımda (Phase 6D) |
+| 172 | `balikci-tezgahi.webp` | `public/assets/businesses/interiors/balikci-tezgahi.webp` | `business-interior` | 1536×1024 | 363640 | `BUSINESS_INTERIOR_ASSETS['balikci-tezgahi']` | `BusinessDetailsModal.tsx` | Aktif Kullanımda (Phase 6D) |
+| 173 | `pati-butik.webp` | `public/assets/businesses/interiors/pati-butik.webp` | `business-interior` | 1536×1024 | 388484 | `BUSINESS_INTERIOR_ASSETS['pati-butik']` | `BusinessDetailsModal.tsx` | Aktif Kullanımda (Phase 6D) |
 
 ---
 
@@ -205,20 +219,8 @@
 
 ---
 
-## 3. İsteğe Bağlı İkincil Cila Görselleri (11 Adet — Phase 6D)
+## 3. Phase 6D iç mekânları ve imza yetenekleri
 
-> Not: Bu gruptaki görseller çekirdek eksik envantere dahil değildir; ek görsel zenginlik için tanımlanmıştır.
+Beş özel iç mekân 1536×1024 (3:2), altı amblem 512×512 (1:1). Pati Kafe ve genel çarşı iç mekânı da yedi kayıtlı iç mekâna dahildir. Özel görsel yoksa veya yüklenemezse genel iç mekân, o da kullanılamazsa işletme illüstrasyonu gösterilir. Amblemlerin fallback’i kaynak yetenekleri için Sparkles, mağaza indirimleri için Tag simgesidir.
 
-| ID | Türkçe İsim | Kategori | Temsil Ettiği İçerik | Beklenen Dosya | Beklenen Klasör | En-Boy | Çözünürlük | Kullanılacak Bileşen | Öncelik | Mevcut Fallback Davranışı |
-|---|---|---|---|---|---|---|---|---|---|---|
-| `sicak-ikram` | Sıcak İkram (İşletme Yeteneği Amblemi) | `abilities` | Madalyon/rozet tarzı imza yetenek illüstrasyonu: "Sıcak İkram" (pati-kafe) — Özel kahve ikramıyla kasana anında +7 PP ekler. Maç boyunca yalnızca bir kez kullanılabilir. Üzerinde sayı veya yazı bulunmaz. | `sicak-ikram.webp` | `public/assets/abilities` | 1:1 | 256x256 | `BusinessAbilityModal.tsx`, `BusinessAbilityButton.tsx` | P4-İsteğe Bağlı | BusinessAbilityModal.tsx işletme seviye görseli + Lucide Sparkles/Tag ikonu kullanıyor |
-| `gunun-tatlisi` | Günün Tatlısı (İşletme Yeteneği Amblemi) | `abilities` | Madalyon/rozet tarzı imza yetenek illüstrasyonu: "Günün Tatlısı" (miyav-pastanesi) — Özel tatlı sunumuyla +2 PP ve +1 İtibar kazandırır. Maç boyunca yalnızca bir kez kullanılabilir. Üzerinde sayı veya yazı bulunmaz. | `gunun-tatlisi.webp` | `public/assets/abilities` | 1:1 | 256x256 | `BusinessAbilityModal.tsx`, `BusinessAbilityButton.tsx` | P4-İsteğe Bağlı | BusinessAbilityModal.tsx işletme seviye görseli + Lucide Sparkles/Tag ikonu kullanıyor |
-| `bahar-buketi` | Bahar Buketi (İşletme Yeteneği Amblemi) | `abilities` | Madalyon/rozet tarzı imza yetenek illüstrasyonu: "Bahar Buketi" (cicekli-pati) — Taze bahar aranjmanıyla +2 PP ve +1 İtibar kazandırır. Maç boyunca yalnızca bir kez kullanılabilir. Üzerinde sayı veya yazı bulunmaz. | `bahar-buketi.webp` | `public/assets/abilities` | 1:1 | 256x256 | `BusinessAbilityModal.tsx`, `BusinessAbilityButton.tsx` | P4-İsteğe Bağlı | BusinessAbilityModal.tsx işletme seviye görseli + Lucide Sparkles/Tag ikonu kullanıyor |
-| `okuma-kulubu` | Okuma Kulübü (İşletme Yeteneği Amblemi) | `abilities` | Madalyon/rozet tarzı imza yetenek illüstrasyonu: "Okuma Kulübü" (minik-kitapci) — Geliştirme mağazasında bir geliştirme alımında en fazla 7 PP indirim sağlar (toplam indirim fiyatın yarısını aşamaz). Üzerinde sayı veya yazı bulunmaz. | `okuma-kulubu.webp` | `public/assets/abilities` | 1:1 | 256x256 | `BusinessAbilityModal.tsx`, `BusinessAbilityButton.tsx` | P4-İsteğe Bağlı | BusinessAbilityModal.tsx işletme seviye görseli + Lucide Sparkles/Tag ikonu kullanıyor |
-| `sabah-bereketi` | Sabah Bereketi (İşletme Yeteneği Amblemi) | `abilities` | Madalyon/rozet tarzı imza yetenek illüstrasyonu: "Sabah Bereketi" (balikci-tezgahi) — Günün ilk taze tezgâhıyla kasana anında +7 PP ekler. Maç boyunca yalnızca bir kez kullanılabilir. Üzerinde sayı veya yazı bulunmaz. | `sabah-bereketi.webp` | `public/assets/abilities` | 1:1 | 256x256 | `BusinessAbilityModal.tsx`, `BusinessAbilityButton.tsx` | P4-İsteğe Bağlı | BusinessAbilityModal.tsx işletme seviye görseli + Lucide Sparkles/Tag ikonu kullanıyor |
-| `ozel-tasarim` | Özel Tasarım (İşletme Yeteneği Amblemi) | `abilities` | Madalyon/rozet tarzı imza yetenek illüstrasyonu: "Özel Tasarım" (pati-butik) — Eşya mağazasında bir eşya alımında en fazla 7 PP indirim sağlar (toplam indirim fiyatın yarısını aşamaz). Üzerinde sayı veya yazı bulunmaz. | `ozel-tasarim.webp` | `public/assets/abilities` | 1:1 | 256x256 | `BusinessAbilityModal.tsx`, `BusinessAbilityButton.tsx` | P4-İsteğe Bağlı | BusinessAbilityModal.tsx işletme seviye görseli + Lucide Sparkles/Tag ikonu kullanıyor |
-| `miyav-pastanesi-interior` | Miyav Pastanesi — Özel İç Mekân | `businesses-interior` | Miyav Pastanesi işletmesinin sıcak iç mekân ve müşteri alanı illüstrasyonu (Pati kurabiyeleri ve meyveli tartlarıyla ünlü butik pastane.) | `miyav-pastanesi.webp` | `public/assets/businesses/interiors` | 2:1 | 900x472 | `BusinessDetailsModal.tsx` | P4-İsteğe Bağlı | resolveBusinessInteriorSpec() → /assets/businesses/interiors/generic-shop.webp |
-| `cicekli-pati-interior` | Çiçekli Pati — Özel İç Mekân | `businesses-interior` | Çiçekli Pati işletmesinin sıcak iç mekân ve müşteri alanı illüstrasyonu (Mevsim buketleri ve kokulu saksılarla bezeli rengârenk dükkân.) | `cicekli-pati.webp` | `public/assets/businesses/interiors` | 2:1 | 900x472 | `BusinessDetailsModal.tsx` | P4-İsteğe Bağlı | resolveBusinessInteriorSpec() → /assets/businesses/interiors/generic-shop.webp |
-| `minik-kitapci-interior` | Minik Kitapçı — Özel İç Mekân | `businesses-interior` | Minik Kitapçı işletmesinin sıcak iç mekân ve müşteri alanı illüstrasyonu (Ahşap rafları masal kitapları ve defterlerle dolu huzurlu sığınak.) | `minik-kitapci.webp` | `public/assets/businesses/interiors` | 2:1 | 900x472 | `BusinessDetailsModal.tsx` | P4-İsteğe Bağlı | resolveBusinessInteriorSpec() → /assets/businesses/interiors/generic-shop.webp |
-| `balikci-tezgahi-interior` | Balıkçı Tezgâhı — Özel İç Mekân | `businesses-interior` | Balıkçı Tezgâhı işletmesinin sıcak iç mekân ve müşteri alanı illüstrasyonu (Her sabah taze yakalanmış balıkların sunulduğu neşeli tezgâh.) | `balikci-tezgahi.webp` | `public/assets/businesses/interiors` | 2:1 | 900x472 | `BusinessDetailsModal.tsx` | P4-İsteğe Bağlı | resolveBusinessInteriorSpec() → /assets/businesses/interiors/generic-shop.webp |
-| `pati-butik-interior` | Pati Butik — Özel İç Mekân | `businesses-interior` | Pati Butik işletmesinin sıcak iç mekân ve müşteri alanı illüstrasyonu (El dikimi kurdeleler, fularlar ve zarif tasmalar sunan moda evi.) | `pati-butik.webp` | `public/assets/businesses/interiors` | 2:1 | 900x472 | `BusinessDetailsModal.tsx` | P4-İsteğe Bağlı | resolveBusinessInteriorSpec() → /assets/businesses/interiors/generic-shop.webp |
+Tam SHA-256 değerleri JSON envanterindedir. `docs/asset-backups/` arşivi canlı envanter dışında tutulur. Kökteki `asset-manifest.json` ilk görsel paketin tarihsel kaydıdır.

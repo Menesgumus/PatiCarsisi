@@ -14,6 +14,7 @@ export function GameModal({
   maxWidthClass = 'max-w-lg',
   closeLabel = 'Kapat',
   hideCloseButton = false,
+  containScroll = false,
 }: {
   open: boolean;
   onClose?: () => void;
@@ -24,6 +25,7 @@ export function GameModal({
   maxWidthClass?: string;
   closeLabel?: string;
   hideCloseButton?: boolean;
+  containScroll?: boolean;
 }) {
   useEffect(() => {
     if (!open || !onClose || hideCloseButton) return;
@@ -40,7 +42,10 @@ export function GameModal({
 
   return (
     <div
-      className="fixed inset-0 z-50 flex items-end justify-center bg-[#3E3025]/55 p-0 sm:items-center sm:p-4 backdrop-blur-[2px]"
+      className={cn(
+        'fixed inset-0 z-50 flex items-end justify-center bg-[#3E3025]/55 p-0 backdrop-blur-[2px] sm:items-center sm:p-4',
+        containScroll && 'overflow-hidden overscroll-contain',
+      )}
       role="dialog"
       aria-modal="true"
       aria-label={title}
@@ -77,7 +82,10 @@ export function GameModal({
           )}
         </div>
 
-        <div className="min-h-0 flex-1 overflow-y-auto px-4 py-3 sm:px-5 sm:py-3.5">
+        <div className={cn(
+          'min-h-0 flex-1 overflow-y-auto px-4 py-3 sm:px-5 sm:py-3.5',
+          containScroll && 'overscroll-contain',
+        )}>
           {children}
         </div>
 

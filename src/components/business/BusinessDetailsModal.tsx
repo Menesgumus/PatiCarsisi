@@ -1,10 +1,7 @@
 'use client';
 
 import { Award, CheckCircle2, Coins, Shield, Sparkles, Store, Wrench } from 'lucide-react';
-import {
-  resolveBusinessInteriorSpec,
-  resolveBusinessShowcaseSpec,
-} from '@/game-data/assets';
+import { resolveBusinessShowcaseSpec } from '@/game-data/assets';
 import { BUSINESSES_BY_ID } from '@/game-data/businesses';
 import { UPGRADE_CATEGORY_LABELS, UPGRADES_BY_ID } from '@/game-data/upgrades';
 import {
@@ -51,7 +48,6 @@ export function BusinessDetailsModal({
     levelInfo.level,
     availableAssets,
   );
-  const interior = resolveBusinessInteriorSpec(player.business.id);
   const collectionPercent = Math.round(
     (levelInfo.currentUpgrades / levelInfo.totalCatalogUpgrades) * 100,
   );
@@ -121,19 +117,15 @@ export function BusinessDetailsModal({
             </div>
           </div>
 
-          <div className="flex flex-col items-center justify-between rounded-2xl border border-[#D4BEA0] bg-[#FFFBF2] p-3 text-center">
-            <div className="aspect-[16/9] w-full overflow-hidden rounded-xl border border-[#DFCDAE] bg-[#F7F0E3] p-1">
+          <div className="order-first flex flex-col items-center justify-center rounded-2xl border border-[#D4BEA0] bg-[#FFFBF2] p-3 text-center sm:order-none">
+            <div className="w-full overflow-hidden rounded-xl border border-[#DFCDAE] bg-[#F7F0E3] p-1">
               <GameAssetImage
                 target={{ kind: 'business-interior', id: player.business.id }}
                 alt={`${businessDef.name} iç mekânı`}
-                className="rounded-lg object-cover"
+                testId="business-interior-artwork"
+                className="rounded-lg"
               />
             </div>
-            <p className="mt-2 text-xs text-[#6E5B4B]">
-              {interior.isGenericInterior
-                ? `${businessDef.name} için sıcak çarşı içi atölye atmosferi.`
-                : 'Pati Kafe iç mekân düzeni ve servis alanı.'}
-            </p>
           </div>
         </div>
 
@@ -174,6 +166,7 @@ export function BusinessDetailsModal({
 
             <BusinessAbilityButton
               player={player}
+              presentation="details"
               gameState={gameState}
               isActivePlayer={isActivePlayer}
               onOpenAbilityModal={

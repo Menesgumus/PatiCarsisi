@@ -124,13 +124,18 @@ export function ShopModal({
             : 'Alışveriş kare etkisi çözüldükten sonra açılır'
         }
         maxWidthClass="max-w-3xl"
+        containScroll
         footer={
-          <div className="flex flex-wrap items-center justify-between gap-2">
+          <div
+            data-testid="item-shop-footer-actions"
+            className="flex flex-wrap items-center justify-between gap-2 max-[399px]:gap-1"
+          >
             {onSwitchToUpgradeShop ? (
               <GameButton
                 variant="cream"
                 size="sm"
                 data-testid="switch-to-upgrade-shop-btn"
+                className="max-[399px]:min-h-11 max-[399px]:gap-1 max-[399px]:px-2 max-[399px]:text-xs"
                 onClick={() => {
                   setUseCoupon(false);
                   setUseAbilityDiscount(false);
@@ -146,6 +151,7 @@ export function ShopModal({
             )}
             <GameButton
               variant="wood"
+              className="max-[399px]:px-2 max-[399px]:text-xs"
               onClick={() => {
                 setUseCoupon(false);
                 setUseAbilityDiscount(false);
@@ -205,7 +211,14 @@ export function ShopModal({
           {/* Opt-in Business Discount Ability (Özel Tasarım) */}
           {canUseAbilityDiscount && canShopNow && remainingQuota > 0 && (
             <label className="flex items-center justify-between gap-3 rounded-2xl border border-[#DFC278] bg-[#FDF5E4] px-3.5 py-2.5 text-xs cursor-pointer">
-              <div>
+              <div className="size-11 shrink-0 rounded-lg border border-[#DFC278] bg-[#FFFBF2] p-0.5">
+                <GameAssetImage
+                  target={{ kind: 'business-ability', id: ability.id }}
+                  alt=""
+                  testId="shop-ability-emblem"
+                />
+              </div>
+              <div className="min-w-0 flex-1">
                 <p className="font-bold text-[#7C5920]">
                   {ability.name} Kullan (-7 PP, maçta 1 kez · toplam indirim fiyatın yarısını aşamaz)
                 </p>
@@ -218,7 +231,7 @@ export function ShopModal({
                 data-testid="shop-ability-toggle"
                 checked={abilityActive}
                 onChange={(e) => setUseAbilityDiscount(e.target.checked)}
-                className="h-5 w-5 accent-[#B88D49]"
+                className="h-5 w-5 shrink-0 accent-[#B88D49]"
               />
             </label>
           )}

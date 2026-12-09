@@ -148,6 +148,7 @@ export function UpgradeShopModal({
           : 'Geliştirme alışverişi kare etkisi çözüldükten sonra açılır'
       }
       maxWidthClass="max-w-4xl"
+      containScroll
       footer={
         <div className="flex flex-wrap items-center justify-between gap-2">
           <GameButton
@@ -207,7 +208,14 @@ export function UpgradeShopModal({
         {/* Opt-in Signature Business Ability (Okuma Kulübü) */}
         {canShopNow && remainingQuota > 0 && canUseAbilityDiscount && (
           <label className="flex items-center justify-between gap-2.5 rounded-2xl border border-[#DFC278] bg-[#FDF5E4] px-3 py-1.5 text-xs cursor-pointer">
-            <div>
+            <div className="size-11 shrink-0 rounded-lg border border-[#DFC278] bg-[#FFFBF2] p-0.5">
+              <GameAssetImage
+                target={{ kind: 'business-ability', id: ability.id }}
+                alt=""
+                testId="upgrade-ability-emblem"
+              />
+            </div>
+            <div className="min-w-0 flex-1">
               <p className="font-bold text-[#7C5920]">
                 {ability.name} Kullan (-7 PP, maçta 1 kez · Vitrin Cilası veya Kuponla eşlenebilir)
               </p>
@@ -220,7 +228,7 @@ export function UpgradeShopModal({
               data-testid="upgrade-ability-toggle"
               checked={abilityActive}
               onChange={(e) => setUseAbilityDiscount(e.target.checked)}
-              className="h-4 w-4 accent-[#B88D49]"
+              className="h-4 w-4 shrink-0 accent-[#B88D49]"
             />
           </label>
         )}
@@ -394,7 +402,7 @@ export function UpgradeShopModal({
                   )}
                 >
                   <div className="flex flex-col items-center gap-1 text-center">
-                    <div className="h-12 w-12 overflow-hidden rounded-xl border border-[#D4BEA0] bg-[#F7F0E3] p-0.5">
+                    <div className="size-16 overflow-hidden rounded-xl border border-[#D4BEA0] bg-[#F7F0E3] p-0.5 lg:size-[72px]">
                       <GameAssetImage
                         target={{
                           kind: 'upgrade',
@@ -402,6 +410,7 @@ export function UpgradeShopModal({
                           category: def.category,
                         }}
                         alt={def.name}
+                        testId={`upgrade-offer-artwork-${def.id}`}
                         priority
                         className="rounded-lg object-contain"
                       />
