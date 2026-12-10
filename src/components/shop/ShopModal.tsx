@@ -9,6 +9,7 @@ import {
   computeBusinessPassives,
   getPlayerBusinessAbility,
 } from '@/game-engine';
+import { playGameSfx } from '@/lib/audio/game-audio-controller';
 import { cn } from '@/lib/cn';
 import { formatCurrency } from '@/lib/format';
 import type { GameState, ItemId } from '@/types';
@@ -230,7 +231,10 @@ export function ShopModal({
                 type="checkbox"
                 data-testid="shop-ability-toggle"
                 checked={abilityActive}
-                onChange={(e) => setUseAbilityDiscount(e.target.checked)}
+                onChange={(e) => {
+                  playGameSfx('ui-select', { priority: 'low', cooldownMs: 120 });
+                  setUseAbilityDiscount(e.target.checked);
+                }}
                 className="h-5 w-5 shrink-0 accent-[#B88D49]"
               />
             </label>
@@ -261,7 +265,10 @@ export function ShopModal({
                 type="checkbox"
                 data-testid="shop-coupon-toggle"
                 checked={couponActive}
-                onChange={(e) => setUseCoupon(e.target.checked)}
+                onChange={(e) => {
+                  playGameSfx('ui-select', { priority: 'low', cooldownMs: 120 });
+                  setUseCoupon(e.target.checked);
+                }}
                 className="h-5 w-5 accent-[#51725D]"
               />
             </label>
@@ -462,7 +469,10 @@ export function ShopModal({
         newItemId={pendingReplace?.itemId ?? null}
         finalPrice={pendingReplace?.finalPrice ?? 0}
         inventory={activePlayer.inventory}
-        onCancel={() => setPendingReplace(null)}
+        onCancel={() => {
+          playGameSfx('ui-back', { priority: 'low', cooldownMs: 140 });
+          setPendingReplace(null);
+        }}
         onSelectReplace={(replaceInstanceId) => {
           if (!pendingReplace) return;
           onBuyItem({

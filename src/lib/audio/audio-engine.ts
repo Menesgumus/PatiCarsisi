@@ -72,9 +72,11 @@ export class AudioEngine {
     const graph = this.graph ?? this.initialize();
     if (!graph) return Promise.resolve();
 
-    if (!this.pendingUnlock) {
+    if (graph.context.state === 'running') {
+      this.unlocked = true;
+    } else if (!this.pendingUnlock) {
       try {
-        const resumed = graph.context.state === 'running' ? Promise.resolve() : graph.context.resume();
+        const resumed = graph.context.resume();
         this.pendingUnlock = resumed.then(() => {
           if (!this.disposed) this.unlocked = graph.context.state === 'running';
         }, () => {
@@ -91,15 +93,32 @@ export class AudioEngine {
   async playSfx(id: SfxAssetId, options: SfxOptions = {}): Promise<boolean> {
     const asset = this.source(id, 'sfx');
     const graph = this.graph;
-    if (!asset || !graph || !this.canPlaySfx()) return false;
-    const started = this.platform.now();
-    if (started - (this.lastCue.get(id) ?? -Infinity) < (options.cooldownMs ?? 120)) return false;
-    this.lastCue.set(id, started);
+    if (!asset || !graph || this.disposed || !this.foreground || !this.sfxAudible) return false;
 
+    const started = this.platform.now();
+    const maxDelayMs = options.maxDelayMs ?? 350;
     const generation = this.sfxGeneration;
+
+    if (!this.canPlaySfx()) {
+      const pending = this.pendingUnlock;
+      if (!pending) return false;
+      await pending.catch(() => {});
+      if (
+        generation !== this.sfxGeneration ||
+        !this.canPlaySfx() ||
+        this.platform.now() - started > maxDelayMs
+      ) {
+        return false;
+      }
+    }
+
+    const cueNow = this.platform.now();
+    if (cueNow - (this.lastCue.get(id) ?? -Infinity) < (options.cooldownMs ?? 120)) return false;
+    this.lastCue.set(id, cueNow);
+
     const buffer = await this.loadBuffer(asset.url, graph.context);
     if (!buffer || generation !== this.sfxGeneration || !this.canPlaySfx() ||
-      this.platform.now() - started > (options.maxDelayMs ?? 350)) return false;
+      this.platform.now() - started > maxDelayMs) return false;
 
     const priority = options.priority ?? 'normal';
     if (priority === 'low' && [...this.voices].some((voice) => voice.priority === 'low')) return false;
@@ -249,9 +268,11 @@ export class AudioEngine {
 
   private readonly onContextState = () => {
     if (this.graph?.context.state !== 'running') {
+      this.unlocked = false;
       this.stopAllSfx();
       this.pauseMusic();
-    } else {
+    } else if (!this.disposed) {
+      this.unlocked = true;
       this.startMusic();
     }
   };

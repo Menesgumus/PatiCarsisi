@@ -2,6 +2,10 @@
 
 import { useEffect, useState } from 'react';
 import { getUsablePostRollItems } from '@/game-engine';
+import {
+  isPawnStepSuppressedByRehydration,
+  playGameSfx,
+} from '@/lib/audio/game-audio-controller';
 import { useGameStore } from '@/stores/use-game-store';
 import type { PlayerId } from '@/types';
 import { useEffectiveReducedMotion } from './use-reduced-motion';
@@ -69,6 +73,7 @@ export function usePawnMovement(): Record<PlayerId, number> {
     const startedAt = Date.now();
     const deadline = startedAt + totalMs;
     let finished = false;
+    let lastAudibleStep = 0;
 
     const complete = () => {
       if (finished) return;
@@ -89,6 +94,21 @@ export function usePawnMovement(): Record<PlayerId, number> {
           const elapsed = Date.now() - startedAt;
           const nextIdx = Math.min(steps.length, Math.floor(elapsed / stepMs) + 1);
           setStepProgress({ actionId: capturedActionId, stepIndex: nextIdx });
+          // Play token-step only for visibly displayed intermediate steps (final tile uses COMPLETE_MOVEMENT).
+          if (
+            nextIdx > lastAudibleStep &&
+            nextIdx < steps.length &&
+            Date.now() < deadline &&
+            document.visibilityState === 'visible' &&
+            !isPawnStepSuppressedByRehydration(capturedGameId, capturedTurnNumber)
+          ) {
+            lastAudibleStep = nextIdx;
+            playGameSfx('token-step', {
+              priority: 'low',
+              cooldownMs: 80,
+              dedupeKey: `${capturedGameId}:${capturedActionId}:step:${nextIdx}`,
+            });
+          }
           if (Date.now() >= deadline) {
             complete();
           }

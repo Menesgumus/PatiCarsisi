@@ -20,6 +20,7 @@ import {
   getPlayerBusinessAbility,
   previewUpgradeEffectiveGain,
 } from '@/game-engine';
+import { playGameSfx } from '@/lib/audio/game-audio-controller';
 import { cn } from '@/lib/cn';
 import { formatCurrency } from '@/lib/format';
 import type { GameState, UpgradeId } from '@/types';
@@ -227,7 +228,10 @@ export function UpgradeShopModal({
               type="checkbox"
               data-testid="upgrade-ability-toggle"
               checked={abilityActive}
-              onChange={(e) => setUseAbilityDiscount(e.target.checked)}
+              onChange={(e) => {
+                playGameSfx('ui-select', { priority: 'low', cooldownMs: 120 });
+                setUseAbilityDiscount(e.target.checked);
+              }}
               className="h-4 w-4 shrink-0 accent-[#B88D49]"
             />
           </label>
@@ -286,7 +290,10 @@ export function UpgradeShopModal({
                       name="upgrade-optional-item"
                       data-testid="upgrade-coupon-radio"
                       checked={effectiveOptional === 'coupon'}
-                      onChange={() => setSelectedOptional('coupon')}
+                      onChange={() => {
+                        playGameSfx('ui-select', { priority: 'low', cooldownMs: 120 });
+                        setSelectedOptional('coupon');
+                      }}
                       className="h-4 w-4 accent-[#51725D]"
                     />
                   </label>
@@ -324,7 +331,10 @@ export function UpgradeShopModal({
                       name="upgrade-optional-item"
                       data-testid="upgrade-polish-radio"
                       checked={effectiveOptional === 'polish'}
-                      onChange={() => setSelectedOptional('polish')}
+                      onChange={() => {
+                        playGameSfx('ui-select', { priority: 'low', cooldownMs: 120 });
+                        setSelectedOptional('polish');
+                      }}
                       className="h-4 w-4 accent-[#B88D49]"
                     />
                   </label>

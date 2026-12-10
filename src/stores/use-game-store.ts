@@ -10,6 +10,13 @@ import {
 } from '@/game-engine';
 import { SAVE_STORAGE_KEY } from '@/lib/storage/keys';
 import {
+  applyGameAudioPlan,
+  isActionSuppressedByRehydration,
+  markLiveUserAction,
+  markRehydratedAudioState,
+} from '@/lib/audio/game-audio-controller';
+import { planGameAudioForAction } from '@/lib/audio/game-audio-events';
+import {
   clearSavedGame,
   loadSaveEnvelope,
   saveGameState,
@@ -71,6 +78,7 @@ export const useGameStore = create<GameStoreState>((set, get) => ({
     const loaded = loadSaveEnvelope();
 
     if (!loaded.ok) {
+      markRehydratedAudioState(null);
       set({
         hydrated: true,
         gameState: null,
@@ -98,6 +106,7 @@ export const useGameStore = create<GameStoreState>((set, get) => ({
         }
       }
 
+      markRehydratedAudioState(safeState);
       set({
         hydrated: true,
         gameState: safeState,
@@ -108,6 +117,7 @@ export const useGameStore = create<GameStoreState>((set, get) => ({
         multiTabConflict: false,
       });
     } else {
+      markRehydratedAudioState(null);
       set({
         hydrated: true,
         gameState: null,
@@ -156,6 +166,7 @@ export const useGameStore = create<GameStoreState>((set, get) => ({
   },
 
   startNewGame: (config) => {
+    markLiveUserAction();
     const initial = createInitialGameState(config);
     const nextRevision = get().revision + 1;
     const saved = saveGameState(initial, nextRevision, get().tabId);
@@ -174,6 +185,7 @@ export const useGameStore = create<GameStoreState>((set, get) => ({
   resumeSavedGame: () => {
     const current = get().gameState;
     if (isResumableState(current)) {
+      markRehydratedAudioState(current);
       set({ screen: 'playing', lastActionError: null });
       return;
     }
@@ -181,6 +193,7 @@ export const useGameStore = create<GameStoreState>((set, get) => ({
     const loaded = loadSaveEnvelope();
     if (loaded.ok && loaded.data && isResumableState(loaded.data.state)) {
       const safeState = rehydrateGameState(loaded.data.state);
+      markRehydratedAudioState(safeState);
       set({
         screen: 'playing',
         gameState: safeState,
@@ -201,9 +214,21 @@ export const useGameStore = create<GameStoreState>((set, get) => ({
       };
     }
 
+    const suppressed = isActionSuppressedByRehydration(current, action.type);
+    if (!suppressed) {
+      markLiveUserAction();
+    }
+
     const result = dispatchGameAction(current, action, rng);
     if (!result.ok) {
       set({ lastActionError: result.reason });
+      if (!suppressed) {
+        try {
+          applyGameAudioPlan(planGameAudioForAction(current, action, result));
+        } catch {
+          // Audio errors must never disrupt gameplay or error handling.
+        }
+      }
       return result;
     }
 
@@ -217,6 +242,21 @@ export const useGameStore = create<GameStoreState>((set, get) => ({
       saveError: persisted.ok ? null : persisted.message,
       lastActionError: null,
     });
+
+    if (suppressed) {
+      if (
+        action.type === 'COMPLETE_MOVEMENT' ||
+        action.type === 'COMPLETE_STARTING_ROLL_ANIMATION'
+      ) {
+        markLiveUserAction();
+      }
+    } else {
+      try {
+        applyGameAudioPlan(planGameAudioForAction(current, action, result));
+      } catch {
+        // Audio errors must never disrupt gameplay or persistence.
+      }
+    }
 
     return result;
   },
@@ -235,6 +275,7 @@ export const useGameStore = create<GameStoreState>((set, get) => ({
   syncFromExternalTab: () => {
     const loaded = loadSaveEnvelope();
     if (!loaded.ok) {
+      markRehydratedAudioState(null);
       set({
         multiTabConflict: false,
         storageNotice: loaded.message,
@@ -254,6 +295,7 @@ export const useGameStore = create<GameStoreState>((set, get) => ({
     }
 
     const safeState = rehydrateGameState(loaded.data.state);
+    markRehydratedAudioState(safeState);
     set({
       gameState: safeState,
       revision: loaded.data.revision,

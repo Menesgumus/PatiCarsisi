@@ -37,9 +37,10 @@ E2E paketi kurulu Playwright Chromium’u ve varsayılan olarak 3100 portunu kul
 | Klasör | İçerik |
 |---|---|
 | `src/app/`, `src/components/`, `src/stores/` | Next.js girişi, oyun arayüzü ve istemci durumu |
-| `src/game-engine/`, `src/game-data/` | Saf oyun geçişleri, kataloglar ve görsel envanteri |
-| `src/lib/storage/` | Kayıt, doğrulama ve migrasyon |
-| `public/assets/` | 173 canlı WebP |
-| `tests/`, `docs/` | Motor ve tarayıcı testleri, faz raporları, görsel manifestleri ve ekran görüntüleri |
+| `src/game-engine/`, `src/game-data/` | Saf oyun geçişleri, kataloglar, görsel ve ses envanteri |
+| `src/lib/audio/` | Hibrit Web Audio + HTMLAudioElement ses motoru, yaşam döngüsü, saf olay eşleyici ve müzik sahne yöneticisi |
+| `src/lib/storage/` | Kayıt (şema v5), doğrulama ve migrasyon |
+| `public/assets/` | 173 canlı WebP + 30 ses efekti + 6 arka plan müziği |
+| `tests/`, `docs/` | Motor ve tarayıcı testleri (154 birim / 60 E2E), faz raporları, görsel/ses manifestleri ve ekran görüntüleri |
 
-Phase 1–5 oyun mekaniklerini, Phase 6.0 hata düzeltmelerini, Phase 6A–6D görsel entegrasyon ve arayüz cilasını kapsar. [Phase 6D raporu](docs/PHASE_6D_REPORT.md) · [Proje devir teslimi](docs/PROJECT_HANDOVER.md) · [Görsel envanteri](docs/PHASE_6_ASSET_MANIFEST.md)
+Phase 1–5 oyun mekaniklerini, Phase 6.0 hata düzeltmelerini, Phase 6A–6D görsel entegrasyon ve arayüz cilasını, Phase 6E.1–6E.4 ses altyapısı, hazır ses koleksiyonu ve oyun içi ses entegrasyonunu kapsar. [Phase 6E.4 raporu](docs/PHASE_6E_4_REPORT.md) · [Ses olay haritası](docs/AUDIO_EVENT_MAPPING.md) · [Proje devir teslimi](docs/PROJECT_HANDOVER.md) · [Görsel envanteri](docs/PHASE_6_ASSET_MANIFEST.md) · [Ses lisansları](docs/AUDIO_LICENSES.md)

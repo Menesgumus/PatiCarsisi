@@ -10,7 +10,9 @@ Son doğrulamada **120/120 birim testi** ve **49/49 Chromium E2E** geçti. TypeS
 
 Phase 6E.1 tek hibrit ses motorunu, bağımsız müzik/efekt ayarlarını ve iki özgün teknik fixture’ı ekledi. Son doğrulamada **138/138 birim ve 54/54 Chromium E2E** geçti. TypeScript, ESLint ve üretim derlemesi de geçti. 30 efekt ve altı tema üretim planında. [Phase 6E.1 raporu](PHASE_6E_1_REPORT.md) · [Ses envanteri](AUDIO_ASSET_MANIFEST.md) · [Phase 6E planı](PHASE_6E_IMPLEMENTATION_PLAN.md)
 
-Phase 6E.2 ve 6E.3’te 30 hazır efekt ve altı hazır müzik eklendi. Varlıkların kaynakları, CC0/CC BY koşulları ve SHA-256 değerleri ses manifestinde. İki teknik fixture korunuyor. Son doğrulama **139/139 birim ve 55/55 Chromium E2E**. Phase 6E.4, kullanıcı dinleme onayı ve temiz, senkronize `main` sonrasında başlayabilir. [Hazır ses koleksiyonu raporu](PHASE_6E_2_3_REPORT.md) · [Dinleme kataloğu](audio-preview/index.html) · [Lisanslar](AUDIO_LICENSES.md)
+Phase 6E.2 ve 6E.3’te 30 hazır efekt ve altı hazır müzik eklendi. Varlıkların kaynakları, CC0/CC BY koşulları ve SHA-256 değerleri ses manifestinde. İki teknik fixture korunuyor. Son doğrulama **139/139 birim ve 55/55 Chromium E2E**. [Hazır ses koleksiyonu raporu](PHASE_6E_2_3_REPORT.md) · [Dinleme kataloğu](audio-preview/index.html) · [Lisanslar](AUDIO_LICENSES.md)
+
+Phase 6E.4, mevcut hibrit ses motorunu tek istemci köprüsü ve saf TypeScript olay eşleyicisiyle gerçek oyun olaylarına, UI etkileşimlerine, görünür piyon adımlarına ve `m01`/`m02`/`m06` müzik sahnelerine bağladı (`m03`/`m04`/`m05` katalogda pasif). İlk güvenilir tıklama unlock yarışı giderildi, pass-and-play ses gizliliği ile rehydration sessizliği eklendi ve Ayarlar içine daraltılabilir CC BY 4.0 atıf bölümü yerleştirildi. Son doğrulama **154/154 birim ve 60/60 Chromium E2E**, 173 WebP ve 36 ses SHA-256 eşleşmesi tam, oyun motoru ve kayıt şeması **v5** değişmedi. [Phase 6E.4 raporu](PHASE_6E_4_REPORT.md) · [Ses olay haritası](AUDIO_EVENT_MAPPING.md)
 
 [Merkezi manifest](phase-6-asset-manifest.json) 173 canlı yolu, ölçüleri ve SHA-256 değerlerini içerir. Envanter 34 temel görsel, 30 işletme seviyesi, 20 eşya, 24 geliştirme, 40 şans kartı, 12 ödül kartı, 2 etkinlik, 5 yeni iç mekân ve 6 amblemden oluşur. Temel grubun içinde Pati Kafe ve genel iç mekân bulunur. Kökteki eski manifest ilk görsel paketin tarihsel kaydıdır.
 
@@ -21,6 +23,7 @@ Phase 6E.2 ve 6E.3’te 30 hazır efekt ve altı hazır müzik eklendi. Varlıkl
 | Next.js 16.4.6, React 19.3.1, Tailwind CSS 4, Zustand 5 | [Layout](../src/app/layout.tsx), [sayfa](../src/app/page.tsx), [uygulama](../src/components/game/PatiCarsisiApp.tsx), [oyun ekranı](../src/components/game/GameScreen.tsx) |
 | Motor ve kataloglar | [Tur geçişleri](../src/game-engine/transitions.ts), [ekonomi](../src/game-data/economy.ts), [yetenekler](../src/game-data/business-abilities.ts) |
 | Görsel çözümleme | [Registry](../src/game-data/assets.ts), [tarayıcı](../src/lib/asset-scanner.ts), [AssetProvider](../src/components/ui/AssetProvider.tsx), [GameAssetImage](../src/components/ui/GameAssetImage.tsx) |
+| Ses motoru ve entegrasyon | [AudioEngine](../src/lib/audio/audio-engine.ts), [lifecycle](../src/lib/audio/audio-lifecycle.ts), [köprü](../src/lib/audio/game-audio-controller.ts), [olay eşleyici](../src/lib/audio/game-audio-events.ts), [müzik sahnesi](../src/lib/audio/music-scene.ts), [ses kataloğu](../src/game-data/audio-assets.ts) |
 | Kayıt ve devam etme | [Zustand store](../src/stores/use-game-store.ts), [kayıt](../src/lib/storage/persistence.ts), [migrasyon](../src/lib/storage/migration.ts), [doğrulama](../src/lib/storage/validator.ts), [rehydration](../src/game-engine/rehydrate.ts) |
 
 ## Korunan kurallar
@@ -57,4 +60,4 @@ npm run test:e2e
 
 ## Bilinen sınırlar ve sonraki faz
 
-Responsive ve ses doğrulaması Chromium üzerinde yapıldı. Fiziksel cihaz, Safari ve işitsel kalite kapsamı açık. Kayıt tek tarayıcı profiline bağlıdır ve sekmeler arası değişikliği store bildirir.
+Responsive ve ses doğrulaması Chromium üzerinde yapıldı. Fiziksel cihaz, Safari, `m02` kesintisiz döngü dikişi ve 36 varlığın işitsel kalite onayı manuel QA kapısı olarak açıktır (Phase 6E.5). Kayıt tek tarayıcı profiline bağlıdır ve sekmeler arası değişikliği store bildirir.

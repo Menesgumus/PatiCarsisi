@@ -3,7 +3,12 @@
 import { useEffect, useState } from 'react';
 import { AlertTriangle, RefreshCw } from 'lucide-react';
 import { useHasHydrated } from '@/hooks/use-hydrated';
-import { mountAudioLifecycle } from '@/lib/audio/audio-lifecycle';
+import {
+  mountGameAudio,
+  playGameSfx,
+  syncGameMusicScene,
+} from '@/lib/audio/game-audio-controller';
+import { resolveMusicScene } from '@/lib/audio/music-scene';
 import { useGameStore } from '@/stores/use-game-store';
 import { useSettingsStore } from '@/stores/use-settings-store';
 import { GameButton } from '../ui/GameButton';
@@ -39,17 +44,27 @@ export function PatiCarsisiApp() {
   const [settingsOpen, setSettingsOpen] = useState(false);
   const [overwriteConfirmOpen, setOverwriteConfirmOpen] = useState(false);
 
+  const gamePhase = gameState?.phase ?? null;
+
   useEffect(() => {
     hydrateSettings();
     const cleanup = hydrateFromStorage();
-    const cleanupAudio = mountAudioLifecycle();
+    const cleanupAudio = mountGameAudio();
+    const initialState = useGameStore.getState();
+    syncGameMusicScene(resolveMusicScene(initialState.screen, initialState.gameState));
     return () => {
       cleanupAudio();
       cleanup();
     };
   }, [hydrateFromStorage, hydrateSettings]);
 
+  useEffect(() => {
+    if (!mounted) return;
+    syncGameMusicScene(resolveMusicScene(screen, gamePhase ? { phase: gamePhase } : null));
+  }, [mounted, screen, gamePhase]);
+
   const handleRequestNewGame = () => {
+    playGameSfx('ui-click', { priority: 'low' });
     if (hasResumableSave) {
       setOverwriteConfirmOpen(true);
       return;
@@ -108,43 +123,83 @@ export function PatiCarsisiApp() {
         <MainMenu
           hasResumableSave={hasResumableSave}
           onNewGame={handleRequestNewGame}
-          onResumeGame={resumeSavedGame}
-          onOpenHowToPlay={() => setHowToPlayOpen(true)}
-          onOpenSettings={() => setSettingsOpen(true)}
+          onResumeGame={() => {
+            playGameSfx('ui-confirm', { priority: 'low', cooldownMs: 180 });
+            resumeSavedGame();
+          }}
+          onOpenHowToPlay={() => {
+            playGameSfx('ui-click', { priority: 'low' });
+            setHowToPlayOpen(true);
+          }}
+          onOpenSettings={() => {
+            playGameSfx('ui-click', { priority: 'low' });
+            setSettingsOpen(true);
+          }}
         />
       )}
 
       {screen === 'setup' && (
-        <SetupWizard onCancel={openMenu} onStartGame={startNewGame} />
+        <SetupWizard
+          onCancel={() => {
+            playGameSfx('ui-back', { priority: 'low', cooldownMs: 140 });
+            openMenu();
+          }}
+          onStartGame={(config) => {
+            playGameSfx('ui-confirm', { priority: 'low', cooldownMs: 180 });
+            startNewGame(config);
+          }}
+        />
       )}
 
       {screen === 'playing' && (
         <GameScreen
-          onOpenHowToPlay={() => setHowToPlayOpen(true)}
-          onOpenSettings={() => setSettingsOpen(true)}
-          onReturnMenu={openMenu}
-          onStartNewGameFromOver={openSetup}
+          onOpenHowToPlay={() => {
+            playGameSfx('ui-click', { priority: 'low' });
+            setHowToPlayOpen(true);
+          }}
+          onOpenSettings={() => {
+            playGameSfx('ui-click', { priority: 'low' });
+            setSettingsOpen(true);
+          }}
+          onReturnMenu={() => {
+            playGameSfx('ui-back', { priority: 'low', cooldownMs: 140 });
+            openMenu();
+          }}
+          onStartNewGameFromOver={() => {
+            playGameSfx('ui-click', { priority: 'low' });
+            openSetup();
+          }}
         />
       )}
 
       <HowToPlayModal
         open={howToPlayOpen}
-        onClose={() => setHowToPlayOpen(false)}
+        onClose={() => {
+          playGameSfx('ui-back', { priority: 'low', cooldownMs: 140 });
+          setHowToPlayOpen(false);
+        }}
       />
 
       <SettingsModal
         open={settingsOpen}
         hasSavedGame={gameState !== null}
         onClearSavedGame={() => {
+          playGameSfx('ui-confirm', { priority: 'low', cooldownMs: 180 });
           clearSavedData();
           openMenu();
         }}
-        onClose={() => setSettingsOpen(false)}
+        onClose={() => {
+          playGameSfx('ui-back', { priority: 'low', cooldownMs: 140 });
+          setSettingsOpen(false);
+        }}
       />
 
       <GameModal
         open={overwriteConfirmOpen}
-        onClose={() => setOverwriteConfirmOpen(false)}
+        onClose={() => {
+          playGameSfx('ui-back', { priority: 'low', cooldownMs: 140 });
+          setOverwriteConfirmOpen(false);
+        }}
         title="Aktif Oyun Bulundu"
         subtitle="Yeni oyun başlatma onayı"
         maxWidthClass="max-w-md"
@@ -152,7 +207,10 @@ export function PatiCarsisiApp() {
           <div className="flex justify-end gap-2">
             <GameButton
               variant="cream"
-              onClick={() => setOverwriteConfirmOpen(false)}
+              onClick={() => {
+                playGameSfx('ui-back', { priority: 'low', cooldownMs: 140 });
+                setOverwriteConfirmOpen(false);
+              }}
             >
               Vazgeç
             </GameButton>
@@ -160,6 +218,7 @@ export function PatiCarsisiApp() {
               variant="danger"
               data-testid="confirm-overwrite-new-game"
               onClick={() => {
+                playGameSfx('ui-confirm', { priority: 'low', cooldownMs: 180 });
                 setOverwriteConfirmOpen(false);
                 openSetup();
               }}

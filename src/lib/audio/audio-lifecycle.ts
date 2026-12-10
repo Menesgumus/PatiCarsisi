@@ -1,8 +1,15 @@
 import { useSettingsStore } from '@/stores/use-settings-store';
 import { AudioEngine } from './audio-engine';
 
+export interface AudioLifecycleHooks {
+  onGestureChange?: (active: boolean) => void;
+}
+
 /** One owner per app mount. An effect replay creates no browser audio resources. */
-export function mountAudioLifecycle(engine = new AudioEngine()): () => void {
+export function mountAudioLifecycle(
+  engine = new AudioEngine(),
+  hooks: AudioLifecycleHooks = {},
+): () => void {
   if (typeof window === 'undefined') return () => engine.dispose();
   const listeners = new AbortController();
   const options = { signal: listeners.signal };
@@ -11,6 +18,11 @@ export function mountAudioLifecycle(engine = new AudioEngine()): () => void {
   let active = true;
   let attempted = false;
   let gestureEnd: ReturnType<typeof setTimeout> | undefined;
+
+  const setGesture = (next: boolean) => {
+    gesture = next;
+    hooks.onGestureChange?.(next);
+  };
 
   const syncForeground = () => engine.setForeground(
     pageActive && document.visibilityState === 'visible' && document.hasFocus(),
@@ -25,11 +37,11 @@ export function mountAudioLifecycle(engine = new AudioEngine()): () => void {
   };
   const activate = (event: Event) => {
     if (!event.isTrusted) return;
-    gesture = true;
+    setGesture(true);
     attempted = false;
-    // A trusted click can enable the first channel in React's synchronous handler.
+    // A trusted click can enable the first channel or switch music scenes in React's commit.
     clearTimeout(gestureEnd);
-    gestureEnd = setTimeout(() => { gesture = false; }, 0);
+    gestureEnd = setTimeout(() => { setGesture(false); }, 0);
     unlock();
   };
   const subscribe = useSettingsStore.subscribe((next, previous) => {
@@ -68,6 +80,7 @@ export function mountAudioLifecycle(engine = new AudioEngine()): () => void {
     if (!active) return;
     active = false;
     clearTimeout(gestureEnd);
+    setGesture(false);
     listeners.abort();
     subscribe();
     engine.dispose();

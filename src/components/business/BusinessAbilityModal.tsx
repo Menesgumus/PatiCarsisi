@@ -6,6 +6,7 @@ import {
   evaluateResourceAbilityUsability,
   getPlayerBusinessAbility,
 } from '@/game-engine';
+import { playGameSfx } from '@/lib/audio/game-audio-controller';
 import { formatCurrency } from '@/lib/format';
 import type { GameState, PlayerState } from '@/types';
 import { cn } from '@/lib/cn';
@@ -58,10 +59,15 @@ export function BusinessAbilityModal({
       ? ability.effectParams.reputation
       : 0;
 
+  const handleDismiss = () => {
+    playGameSfx('ui-back', { priority: 'low', cooldownMs: 140 });
+    onClose();
+  };
+
   return (
     <GameModal
       open={open}
-      onClose={onClose}
+      onClose={handleDismiss}
       title={`${ability.name} — İşletme Yeteneği`}
       subtitle={`${businessDef.name} · Maç başına 1 kez`}
       maxWidthClass="max-w-md"
@@ -70,7 +76,7 @@ export function BusinessAbilityModal({
           <GameButton
             variant="cream"
             data-testid="cancel-business-ability-btn"
-            onClick={onClose}
+            onClick={handleDismiss}
           >
             {isResourceAbility && usability?.usable ? 'Vazgeç' : 'Kapat'}
           </GameButton>

@@ -50,5 +50,5 @@ M01/M02/M06 ilk müzik setidir. Müzik için stereo 112–128 kbps MP3 ilk aday,
 | 6E.1 | Tek hibrit motor, ayarlar, teknik fixture’lar ve tarayıcı doğrulaması. `feat: establish browser audio foundation` |
 | 6E.2 | Katalogdaki özgün efektler ve doğrulanmış manifest. `feat: add original Pati Carsisi sound effects` |
 | 6E.3 | Onaylı özgün müzikler, loop ve miks doğrulaması. `feat: add original music themes and event motifs` |
-| 6E.4 | Canlı oyun olaylarına güvenli eşleme. `feat: integrate game audio with committed actions` |
-| 6E.5 | Otomatik ve manuel QA, lisans, sürüm raporu ve Git doğrulaması. `docs: record Phase 6E audio verification and handover` |
+| 6E.4 | Canlı oyun olaylarına güvenli eşleme, ilk tıklama unlock düzeltmesi, gizlilik/rehydration koruması ve Ayarlar CC BY 4.0 atfı (tamamlandı — [rapor](PHASE_6E_4_REPORT.md), [harita](AUDIO_EVENT_MAPPING.md)). `feat: integrate game audio with committed actions` |
+| 6E.5 | Otomatik ve manuel QA (işitsel dinleme, `m02` döngü dikişi, Safari/mobil cihaz), sürüm raporu ve Git doğrulaması. `docs: record Phase 6E audio verification and handover` |

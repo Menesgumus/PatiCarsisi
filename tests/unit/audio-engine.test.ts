@@ -334,4 +334,81 @@ describe('audio foundation', () => {
     expect(await second.engine.playSfx('fixture-sfx')).toBe(false);
     second.engine.dispose();
   });
+
+  it('plays an SFX triggered synchronously in the first trusted gesture after pending unlock settles', async () => {
+    const { engine, context, io } = setup();
+    const resumeGate = deferred<void>();
+    context.resume.mockImplementationOnce(async () => {
+      await resumeGate.promise;
+      context.state = 'running';
+    });
+
+    const unlockPromise = engine.unlock();
+    // Simulates React onClick firing synchronously in the same gesture as capture-phase unlock.
+    const firstClickSfx = engine.playSfx('fixture-sfx');
+    expect(io.fetch).not.toHaveBeenCalled();
+
+    resumeGate.resolve();
+    await unlockPromise;
+    expect(await firstClickSfx).toBe(true);
+    expect(io.createContext).toHaveBeenCalledTimes(1);
+    expect(io.fetch).toHaveBeenCalledTimes(1);
+    engine.dispose();
+  });
+
+  it('synchronously marks unlocked when AudioContext starts in running state during activation', async () => {
+    const { engine, context } = setup();
+    context.state = 'running';
+    void engine.unlock();
+    expect(context.resume).not.toHaveBeenCalled();
+    expect(await engine.playSfx('fixture-sfx')).toBe(true);
+    engine.dispose();
+  });
+
+  it('drops an SFX waiting on pendingUnlock if muted, expired, or rejected before unlock finishes', async () => {
+    const { engine, context, io } = setup();
+
+    // Case 1: muted while waiting for pendingUnlock
+    const muteGate = deferred<void>();
+    context.resume.mockImplementationOnce(async () => {
+      await muteGate.promise;
+      context.state = 'running';
+    });
+    const u1 = engine.unlock();
+    const sfxMuted = engine.playSfx('fixture-sfx');
+    engine.setSfxEnabled(false);
+    engine.setSfxEnabled(true);
+    muteGate.resolve();
+    await u1;
+    expect(await sfxMuted).toBe(false);
+    expect(io.fetch).not.toHaveBeenCalled();
+
+    // Case 2: unlock fails (autoplay denied) -> silent false, no fetch
+    const second = setup();
+    second.context.resume.mockRejectedValueOnce(new Error('NotAllowedError'));
+    const u2 = second.engine.unlock();
+    const sfxDenied = second.engine.playSfx('fixture-sfx');
+    await u2;
+    expect(await sfxDenied).toBe(false);
+    expect(second.io.fetch).not.toHaveBeenCalled();
+
+    // Case 3: unlock takes longer than maxDelayMs -> stale cue dropped
+    const third = setup();
+    const slowGate = deferred<void>();
+    third.context.resume.mockImplementationOnce(async () => {
+      await slowGate.promise;
+      third.context.state = 'running';
+    });
+    const u3 = third.engine.unlock();
+    const sfxExpired = third.engine.playSfx('fixture-sfx', { maxDelayMs: 50 });
+    third.io.now.mockReturnValue(80);
+    slowGate.resolve();
+    await u3;
+    expect(await sfxExpired).toBe(false);
+    expect(third.io.fetch).not.toHaveBeenCalled();
+
+    engine.dispose();
+    second.engine.dispose();
+    third.engine.dispose();
+  });
 });

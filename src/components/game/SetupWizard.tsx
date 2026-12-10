@@ -7,6 +7,7 @@ import { BUSINESS_ABILITIES_BY_BUSINESS_ID } from '@/game-data/business-abilitie
 import { CHARACTERS } from '@/game-data/characters';
 import { DEFAULT_PLAYER_NAMES } from '@/game-data/economy';
 import { GAME_MODES } from '@/game-data/game-modes';
+import { playGameSfx } from '@/lib/audio/game-audio-controller';
 import { cn } from '@/lib/cn';
 import type {
   BusinessId,
@@ -49,6 +50,10 @@ export function SetupWizard({
   };
 
   const handleSelectCharacter = (id: CharacterId) => {
+    const current = activeEditor === 'mones' ? monesChar : prilChar;
+    if (current !== id) {
+      playGameSfx('ui-select', { priority: 'low', cooldownMs: 120 });
+    }
     if (activeEditor === 'mones') {
       setMonesChar(id);
       if (prilChar === null) setActiveEditor('pril');
@@ -58,6 +63,10 @@ export function SetupWizard({
   };
 
   const handleSelectBusiness = (id: BusinessId) => {
+    const current = activeEditor === 'mones' ? monesBiz : prilBiz;
+    if (current !== id) {
+      playGameSfx('ui-select', { priority: 'low', cooldownMs: 120 });
+    }
     if (activeEditor === 'mones') {
       setMonesBiz(id);
       if (prilBiz === null) setActiveEditor('pril');
@@ -123,6 +132,9 @@ export function SetupWizard({
                 disabled={id === 'businesses' && !isCharactersComplete}
                 onClick={() => {
                   if (id === 'businesses' && !isCharactersComplete) return;
+                  if (step !== id) {
+                    playGameSfx('ui-select', { priority: 'low', cooldownMs: 120 });
+                  }
                   setStep(id);
                 }}
                 className={cn(
@@ -158,7 +170,12 @@ export function SetupWizard({
                     key={pid}
                     type="button"
                     data-testid={`select-player-tab-${pid}`}
-                    onClick={() => setActiveEditor(pid)}
+                    onClick={() => {
+                      if (activeEditor !== pid) {
+                        playGameSfx('ui-select', { priority: 'low', cooldownMs: 120 });
+                      }
+                      setActiveEditor(pid);
+                    }}
                     className={cn(
                       'flex min-h-[42px] items-center gap-2 rounded-xl border-2 px-4 py-1.5 text-sm font-bold transition-all cursor-pointer',
                       isEditing
@@ -229,7 +246,12 @@ export function SetupWizard({
                         key={m.id}
                         type="button"
                         data-testid={`mode-card-${m.id}`}
-                        onClick={() => setMode(m.id)}
+                        onClick={() => {
+                          if (mode !== m.id) {
+                            playGameSfx('ui-select', { priority: 'low', cooldownMs: 120 });
+                          }
+                          setMode(m.id);
+                        }}
                         className={cn(
                           'flex flex-col items-start gap-1 rounded-2xl border-2 p-3.5 text-left transition-colors cursor-pointer',
                           selected
@@ -432,7 +454,10 @@ export function SetupWizard({
             {step === 'mode' && (
               <GameButton
                 variant="wood"
-                onClick={() => setStep('characters')}
+                onClick={() => {
+                  playGameSfx('ui-confirm', { priority: 'low', cooldownMs: 180 });
+                  setStep('characters');
+                }}
                 data-testid="setup-next-to-characters"
               >
                 Karakter Seçimine Geç
@@ -442,13 +467,20 @@ export function SetupWizard({
 
             {step === 'characters' && (
               <>
-                <GameButton variant="cream" onClick={() => setStep('mode')}>
+                <GameButton
+                  variant="cream"
+                  onClick={() => {
+                    playGameSfx('ui-back', { priority: 'low', cooldownMs: 140 });
+                    setStep('mode');
+                  }}
+                >
                   Geri
                 </GameButton>
                 <GameButton
                   variant="wood"
                   disabled={!isCharactersComplete}
                   onClick={() => {
+                    playGameSfx('ui-confirm', { priority: 'low', cooldownMs: 180 });
                     setActiveEditor('mones');
                     setStep('businesses');
                   }}
@@ -462,7 +494,13 @@ export function SetupWizard({
 
             {step === 'businesses' && (
               <>
-                <GameButton variant="cream" onClick={() => setStep('characters')}>
+                <GameButton
+                  variant="cream"
+                  onClick={() => {
+                    playGameSfx('ui-back', { priority: 'low', cooldownMs: 140 });
+                    setStep('characters');
+                  }}
+                >
                   Geri
                 </GameButton>
                 <GameButton

@@ -1,7 +1,8 @@
 'use client';
 
 import { useState } from 'react';
-import { Music, Sparkles, Trash2, Volume2, type LucideIcon } from 'lucide-react';
+import { ChevronDown, Music, Sparkles, Trash2, Volume2, type LucideIcon } from 'lucide-react';
+import { playGameSfx } from '@/lib/audio/game-audio-controller';
 import { useSettingsStore } from '@/stores/use-settings-store';
 import { GameButton } from '../ui/GameButton';
 import { GameModal } from '../ui/GameModal';
@@ -152,9 +153,62 @@ export function SettingsModal({
           />
         </label>
 
-        <GameButton variant="cream" size="sm" onClick={resetSettings}>
+        <GameButton
+          variant="cream"
+          size="sm"
+          onClick={() => {
+            resetSettings();
+            playGameSfx('ui-select', { priority: 'low', cooldownMs: 120 });
+          }}
+        >
           Ayarları Varsayılana Döndür
         </GameButton>
+
+        <details
+          data-testid="audio-credits-details"
+          className="group min-w-0 rounded-xl border border-[#E5D4B7] bg-[#F7F0E3] px-3.5 py-2 text-xs text-[#5B493A]"
+        >
+          <summary className="flex min-h-9 cursor-pointer list-none items-center justify-between gap-2 font-semibold text-[#3E3025] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#51725D] [&::-webkit-details-marker]:hidden">
+            <span>Ses Kaynakları ve Atıflar</span>
+            <ChevronDown
+              className="h-4 w-4 shrink-0 text-[#7A6552] transition-transform group-open:rotate-180"
+              aria-hidden="true"
+            />
+          </summary>
+          <div className="mt-2 space-y-2 border-t border-[#E5D4B7] pt-2 leading-relaxed break-words">
+            <p>
+              <strong className="text-[#3E3025]">Oculus Audio Pack 01 (CC BY 4.0):</strong>{' '}
+              “Oculus Audio Pack 01” by Oculus VR, LLC, licensed under{' '}
+              <a
+                href="https://creativecommons.org/licenses/by/4.0/"
+                target="_blank"
+                rel="noreferrer"
+                className="font-semibold text-[#245234] underline underline-offset-2"
+              >
+                CC BY 4.0
+              </a>
+              .{' '}
+              <a
+                href="https://developers.meta.com/vr/downloads/package/oculus-audio-pack-1/"
+                target="_blank"
+                rel="noreferrer"
+                className="font-semibold text-[#7C5920] underline underline-offset-2"
+              >
+                Kaynak
+              </a>
+              . Seçilen 7 efekt yeniden adlandırıldı, 44,1 kHz mono PCM WAV biçimine
+              dönüştürüldü, kırpıldı ve kısa fade ile seviye düzenlemesi uygulandı.
+            </p>
+            <p>
+              <strong className="text-[#3E3025]">Kenney (CC0 1.0):</strong> 23 ses efekti
+              (Interface Sounds, Casino Audio, Impact Sounds, Music Jingles — atıf zorunlu değil).
+            </p>
+            <p>
+              <strong className="text-[#3E3025]">OpenGameArt (CC0 1.0):</strong> 6 arka plan
+              müziği (her parçanın yükleme sayfasında CC0 1.0 doğrulandı).
+            </p>
+          </div>
+        </details>
 
         {hasSavedGame && (
           <div className="rounded-xl border border-[#E2B5BD] bg-[#FDF6F7] p-3">

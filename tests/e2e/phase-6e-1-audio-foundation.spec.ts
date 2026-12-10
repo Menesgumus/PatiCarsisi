@@ -43,12 +43,19 @@ async function observeAppAudio(page: Page) {
   });
 }
 
-test('production waits for trusted activation and requests no planned audio', async ({ page }) => {
+test('production waits for trusted activation and requests only active audio without bulk loading', async ({ page }) => {
   await observeAppAudio(page);
   const requests: string[] = [];
+  const failedAudioResponses: Array<{ url: string; status: number }> = [];
   const errors: string[] = [];
   page.on('request', (request) => {
     if (/\/(sounds|__audio-test__)\//.test(new URL(request.url()).pathname)) requests.push(request.url());
+  });
+  page.on('response', (response) => {
+    const pathname = new URL(response.url()).pathname;
+    if (/\/(sounds|__audio-test__)\//.test(pathname) && response.status() !== 200 && response.status() !== 206) {
+      failedAudioResponses.push({ url: response.url(), status: response.status() });
+    }
   });
   page.on('pageerror', (error) => errors.push(error.message));
   await page.goto('/');
@@ -57,13 +64,19 @@ test('production waits for trusted activation and requests no planned audio', as
   await settings.evaluate((button: HTMLButtonElement) => button.click());
   await expect(page.getByRole('dialog', { name: 'Ayarlar' })).toBeVisible();
   expect(await page.locator('html').getAttribute('data-audio-contexts')).toBeNull();
+  expect(requests).toEqual([]);
   await page.getByRole('button', { name: 'Tamam' }).focus();
   await page.keyboard.press('Enter');
   await expect(page.locator('html')).toHaveAttribute('data-audio-contexts', '1');
   await expect(page.locator('html')).toHaveAttribute('data-audio-state', 'running');
   await settings.click();
   await expect(page.locator('html')).toHaveAttribute('data-audio-contexts', '1');
-  expect(requests).toEqual([]);
+  const uniquePaths = Array.from(new Set(requests.map((url) => new URL(url).pathname)));
+  expect(uniquePaths.length).toBeGreaterThan(0);
+  expect(uniquePaths.length).toBeLessThanOrEqual(5);
+  expect(uniquePaths.some((p) => /\/(m03|m04|m05)\./.test(p))).toBe(false);
+  expect(uniquePaths.some((p) => p.includes('__audio-test__'))).toBe(false);
+  expect(failedAudioResponses).toEqual([]);
   expect(errors).toEqual([]);
 });
 

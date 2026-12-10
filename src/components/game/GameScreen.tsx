@@ -16,6 +16,10 @@ import {
 import { useDiceAnimation } from '@/hooks/use-dice-animation';
 import { usePawnMovement } from '@/hooks/use-pawn-movement';
 import { usePreloadNextBusinessLevel } from '@/hooks/use-preload-business-level';
+import {
+  markLiveUserAction,
+  playGameSfx,
+} from '@/lib/audio/game-audio-controller';
 import { cn } from '@/lib/cn';
 import { formatCurrency } from '@/lib/format';
 import { useGameStore } from '@/stores/use-game-store';
@@ -131,19 +135,42 @@ export function GameScreen({
     setOpenModalState({ key: activeTurnKey, modal: open ? 'shop' : null });
   const setUpgradesOpen = (open: boolean) =>
     setOpenModalState({ key: activeTurnKey, modal: open ? 'upgrades' : null });
-  const setBusinessDetailsOpen = (open: boolean) =>
-    setOpenModalState({
-      key: activeTurnKey,
-      modal: open ? 'business-details' : null,
-    });
   const setAbilityOpen = (open: boolean) =>
     setOpenModalState({ key: activeTurnKey, modal: open ? 'ability' : null });
   const setPlayerSheetOpen = (open: boolean) =>
     setOpenModalState({ key: activeTurnKey, modal: open ? 'player' : null });
-  const setHistoryOpen = (open: boolean) =>
-    setOpenModalState({ key: activeTurnKey, modal: open ? 'history' : null });
   const setEndlessConfirmOpen = (open: boolean) =>
     setOpenModalState({ key: activeTurnKey, modal: open ? 'endless' : null });
+
+  const openShopFromBoard = () => {
+    if (activeModal !== 'shop' && activeModal !== 'upgrades') {
+      playGameSfx('shop-open', { priority: 'normal', cooldownMs: 800 });
+    } else {
+      playGameSfx('ui-click', { priority: 'low' });
+    }
+    setShopOpen(true);
+  };
+
+  const openUpgradesFromBoard = () => {
+    if (activeModal !== 'shop' && activeModal !== 'upgrades') {
+      playGameSfx('shop-open', { priority: 'normal', cooldownMs: 800 });
+    } else {
+      playGameSfx('ui-click', { priority: 'low' });
+    }
+    setUpgradesOpen(true);
+  };
+
+  const openUiPanel = (
+    modal: 'business-details' | 'ability' | 'player' | 'history' | 'endless',
+  ) => {
+    playGameSfx('ui-click', { priority: 'low' });
+    setOpenModalState({ key: activeTurnKey, modal });
+  };
+
+  const closeUiPanel = () => {
+    playGameSfx('ui-back', { priority: 'low', cooldownMs: 140 });
+    setOpenModalState({ key: activeTurnKey, modal: null });
+  };
 
   const shopOpen = activeModal === 'shop';
   const upgradesOpen = activeModal === 'upgrades';
@@ -406,11 +433,11 @@ export function GameScreen({
       <div className="[@media(max-height:500px)_and_(orientation:landscape)]:hidden">
         <GameTopBar
           gameState={gameState}
-          onOpenHistory={() => setHistoryOpen(true)}
+          onOpenHistory={() => openUiPanel('history')}
           onOpenHowToPlay={onOpenHowToPlay}
           onOpenSettings={onOpenSettings}
           onReturnMenu={onReturnMenu}
-          onRequestEndlessFinish={() => setEndlessConfirmOpen(true)}
+          onRequestEndlessFinish={() => openUiPanel('endless')}
         />
       </div>
 
@@ -480,7 +507,7 @@ export function GameScreen({
               <button
                 type="button"
                 data-testid="mobile-ability-trigger-btn"
-                onClick={() => setAbilityOpen(true)}
+                onClick={() => openUiPanel('ability')}
                 aria-label={`${activeAbility.name} (${abilityStatusLabel})`}
                 className={cn(
                   'flex min-h-[38px] shrink-0 items-center gap-1 rounded-xl border px-2 py-1 text-[11px] font-bold shadow-xs cursor-pointer',
@@ -515,7 +542,7 @@ export function GameScreen({
               <button
                 type="button"
                 data-testid="mobile-player-sheet-btn"
-                onClick={() => setPlayerSheetOpen(true)}
+                onClick={() => openUiPanel('player')}
                 className="flex min-h-[38px] shrink-0 items-center gap-1 rounded-xl border border-[#DEC9A8] bg-[#FFFBF2] px-2 py-1 text-xs font-bold text-[#3E3025] shadow-sm cursor-pointer sm:px-2.5"
               >
                 <Info className="h-3.5 w-3.5 shrink-0 text-[#93683F]" />
@@ -550,7 +577,10 @@ export function GameScreen({
               pawnPositions={pawnPositions}
               diceFace={displayFace}
               isRollingVisual={isRollingVisual}
-              onSelectTile={setSelectedTile}
+              onSelectTile={(tile) => {
+                playGameSfx('ui-click', { priority: 'low' });
+                setSelectedTile(tile);
+              }}
             />
           </div>
 
@@ -571,7 +601,7 @@ export function GameScreen({
           <button
             type="button"
             data-testid="mobile-business-summary"
-            onClick={() => setBusinessDetailsOpen(true)}
+            onClick={() => openUiPanel('business-details')}
             className="hidden w-full max-w-[440px] items-center justify-between gap-2.5 rounded-2xl border border-[#DFCDAE] bg-[#FFFBF2]/95 px-3 py-2 text-left shadow-sm cursor-pointer sm:max-w-[580px] lg:hidden [@media(min-height:740px)_and_(orientation:portrait)]:flex"
           >
             <div className="flex min-w-0 items-center gap-2.5">
@@ -616,9 +646,9 @@ export function GameScreen({
           <BusinessPanel
             player={activePlayer}
             gameState={gameState}
-            onOpenUpgradeShop={() => setUpgradesOpen(true)}
-            onInspectBusiness={() => setBusinessDetailsOpen(true)}
-            onOpenAbilityModal={() => setAbilityOpen(true)}
+            onOpenUpgradeShop={openUpgradesFromBoard}
+            onInspectBusiness={() => openUiPanel('business-details')}
+            onOpenAbilityModal={() => openUiPanel('ability')}
             className="w-full"
           />
         </div>
@@ -627,11 +657,11 @@ export function GameScreen({
         <div className="hidden h-full min-w-0 flex-col justify-between gap-2 overflow-y-auto rounded-2xl border border-[#DEC9A8] bg-[#FFFBF2]/95 p-2 [@media(max-height:500px)_and_(orientation:landscape)]:flex">
           <GameTopBar
             gameState={gameState}
-            onOpenHistory={() => setHistoryOpen(true)}
+            onOpenHistory={() => openUiPanel('history')}
             onOpenHowToPlay={onOpenHowToPlay}
             onOpenSettings={onOpenSettings}
             onReturnMenu={onReturnMenu}
-            onRequestEndlessFinish={() => setEndlessConfirmOpen(true)}
+            onRequestEndlessFinish={() => openUiPanel('endless')}
             compact
           />
 
@@ -658,14 +688,14 @@ export function GameScreen({
                 variant={abilityReady ? 'gold' : 'cream'}
                 size="sm"
                 data-testid="landscape-ability-trigger-btn"
-                onClick={() => setAbilityOpen(true)}
+                onClick={() => openUiPanel('ability')}
               >
                 {abilityStatusLabel}
               </GameButton>
               <GameButton
                 variant="cream"
                 size="sm"
-                onClick={() => setPlayerSheetOpen(true)}
+                onClick={() => openUiPanel('player')}
               >
                 Detay
               </GameButton>
@@ -681,8 +711,8 @@ export function GameScreen({
                 turnNumber: gameState.turnFlags.turnNumber,
               })
             }
-            onOpenShop={() => setShopOpen(true)}
-            onOpenUpgrades={() => setUpgradesOpen(true)}
+            onOpenShop={openShopFromBoard}
+            onOpenUpgrades={openUpgradesFromBoard}
             onEndTurn={() =>
               dispatchAction({
                 type: 'END_TURN',
@@ -690,7 +720,10 @@ export function GameScreen({
                 turnNumber: gameState.turnFlags.turnNumber,
               })
             }
-            onSelectItem={setSelectedItem}
+            onSelectItem={(item) => {
+              playGameSfx('ui-click', { priority: 'low' });
+              setSelectedItem(item);
+            }}
             compact
           />
         </div>
@@ -707,8 +740,8 @@ export function GameScreen({
               turnNumber: gameState.turnFlags.turnNumber,
             })
           }
-          onOpenShop={() => setShopOpen(true)}
-          onOpenUpgrades={() => setUpgradesOpen(true)}
+          onOpenShop={openShopFromBoard}
+          onOpenUpgrades={openUpgradesFromBoard}
           onEndTurn={() =>
             dispatchAction({
               type: 'END_TURN',
@@ -716,7 +749,10 @@ export function GameScreen({
               turnNumber: gameState.turnFlags.turnNumber,
             })
           }
-          onSelectItem={setSelectedItem}
+          onSelectItem={(item) => {
+            playGameSfx('ui-click', { priority: 'low' });
+            setSelectedItem(item);
+          }}
         />
       </div>
 
@@ -808,7 +844,10 @@ export function GameScreen({
 
       <TileDetailModal
         tile={selectedTile}
-        onClose={() => setSelectedTile(null)}
+        onClose={() => {
+          playGameSfx('ui-back', { priority: 'low', cooldownMs: 140 });
+          setSelectedTile(null);
+        }}
       />
 
       <ItemDetailModal
@@ -824,18 +863,22 @@ export function GameScreen({
           });
           setSelectedItem(null);
         }}
-        onClose={() => setSelectedItem(null)}
+        onClose={() => {
+          playGameSfx('ui-back', { priority: 'low', cooldownMs: 140 });
+          setSelectedItem(null);
+        }}
       />
 
       <DiceModifierModal
         gameState={gameState}
-        onKeepRoll={() =>
+        onKeepRoll={() => {
+          markLiveUserAction();
           dispatchAction({
             type: 'BEGIN_MOVEMENT',
             actorId: gameState.activePlayerId,
             turnNumber: gameState.turnFlags.turnNumber,
-          })
-        }
+          });
+        }}
         onUseDiceItem={(instanceId, choice) =>
           dispatchAction({
             type: 'USE_ITEM',
@@ -891,8 +934,11 @@ export function GameScreen({
             useBusinessAbility,
           })
         }
-        onSwitchToUpgradeShop={() => setUpgradesOpen(true)}
-        onClose={() => setShopOpen(false)}
+        onSwitchToUpgradeShop={() => {
+          playGameSfx('ui-click', { priority: 'low' });
+          setUpgradesOpen(true);
+        }}
+        onClose={closeUiPanel}
       />
 
       <UpgradeShopModal
@@ -915,14 +961,17 @@ export function GameScreen({
             useBusinessAbility,
           })
         }
-        onSwitchToItemShop={() => setShopOpen(true)}
-        onClose={() => setUpgradesOpen(false)}
+        onSwitchToItemShop={() => {
+          playGameSfx('ui-click', { priority: 'low' });
+          setShopOpen(true);
+        }}
+        onClose={closeUiPanel}
       />
 
       <GameHistoryDrawer
         open={historyOpen}
         gameState={gameState}
-        onClose={() => setHistoryOpen(false)}
+        onClose={closeUiPanel}
       />
 
       <BusinessDetailsModal
@@ -930,9 +979,9 @@ export function GameScreen({
         player={activePlayer}
         gameState={gameState}
         isActivePlayer
-        onOpenUpgradeShop={() => setUpgradesOpen(true)}
-        onOpenAbilityModal={() => setAbilityOpen(true)}
-        onClose={() => setBusinessDetailsOpen(false)}
+        onOpenUpgradeShop={openUpgradesFromBoard}
+        onOpenAbilityModal={() => openUiPanel('ability')}
+        onClose={closeUiPanel}
       />
 
       <BusinessAbilityModal
@@ -947,19 +996,22 @@ export function GameScreen({
             turnNumber: gameState.turnFlags.turnNumber,
           })
         }
-        onOpenShop={() => setShopOpen(true)}
-        onOpenUpgradeShop={() => setUpgradesOpen(true)}
+        onOpenShop={openShopFromBoard}
+        onOpenUpgradeShop={openUpgradesFromBoard}
         onClose={() => setAbilityOpen(false)}
       />
 
       <LevelUpCelebrationModal
         celebration={levelUpCelebration}
-        onClose={() => setLevelUpState(null)}
+        onClose={() => {
+          playGameSfx('ui-confirm', { priority: 'low', cooldownMs: 180 });
+          setLevelUpState(null);
+        }}
       />
 
       <GameModal
         open={playerSheetOpen}
-        onClose={() => setPlayerSheetOpen(false)}
+        onClose={closeUiPanel}
         title={`${activePlayer.name} — Oyuncu ve İşletme`}
         subtitle="Yalnızca aktif oyuncuya ait bilgiler"
       >
@@ -970,15 +1022,15 @@ export function GameScreen({
             gameState={gameState}
             onOpenUpgradeShop={() => {
               setPlayerSheetOpen(false);
-              setUpgradesOpen(true);
+              openUpgradesFromBoard();
             }}
             onInspectBusiness={() => {
               setPlayerSheetOpen(false);
-              setBusinessDetailsOpen(true);
+              openUiPanel('business-details');
             }}
             onOpenAbilityModal={() => {
               setPlayerSheetOpen(false);
-              setAbilityOpen(true);
+              openUiPanel('ability');
             }}
           />
         </div>
@@ -986,7 +1038,7 @@ export function GameScreen({
 
       <GameModal
         open={endlessConfirmOpen}
-        onClose={() => setEndlessConfirmOpen(false)}
+        onClose={closeUiPanel}
         title="Sonsuz Çarşıyı Bitir"
         subtitle="Eşit tur sayısı kuralı"
         maxWidthClass="max-w-md"
@@ -994,7 +1046,7 @@ export function GameScreen({
           <div className="flex justify-end gap-2">
             <GameButton
               variant="cream"
-              onClick={() => setEndlessConfirmOpen(false)}
+              onClick={closeUiPanel}
             >
               Vazgeç
             </GameButton>
