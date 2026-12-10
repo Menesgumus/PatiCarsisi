@@ -12,6 +12,7 @@ const wav = (bytes = 4) => new Response(new ArrayBuffer(bytes));
 const pcm = (length = 7200, numberOfChannels = 1) => ({ length, numberOfChannels }) as AudioBuffer;
 const catalog = {
   ...AUDIO_ASSETS,
+  'coin-gain': { kind: 'sfx', status: 'planned' },
   'fixture-sfx': { kind: 'sfx', status: 'test-fixture', url: '/fx.wav' },
   'fixture-music': { kind: 'music', status: 'test-fixture', url: '/music.wav' },
   'ui-select': { kind: 'sfx', status: 'available', url: '/select.wav' },
@@ -79,12 +80,15 @@ function setup() {
 afterEach(() => vi.useRealTimers());
 
 describe('audio foundation', () => {
-  it('imports on Node, keeps 36 production IDs planned and tolerates missing browser APIs', async () => {
+  it('imports on Node, skips planned assets and tolerates missing browser APIs', async () => {
     expect(typeof window).toBe('undefined');
     expect(SFX_IDS).toHaveLength(30);
     expect(MUSIC_IDS).toHaveLength(6);
-    expect(Object.values(AUDIO_ASSETS).every((asset) => asset.status === 'planned' && !('url' in asset))).toBe(true);
-    const engine = new AudioEngine();
+    const engine = new AudioEngine({
+      ...AUDIO_ASSETS,
+      m01: { kind: 'music', status: 'planned' },
+      'ui-click': { kind: 'sfx', status: 'planned' },
+    });
     await expect(engine.unlock()).resolves.toBeUndefined();
     expect(engine.playMusic('m01')).toBe(false);
     await expect(engine.playSfx('ui-click')).resolves.toBe(false);

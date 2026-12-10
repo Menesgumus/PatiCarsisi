@@ -1,0 +1,199 @@
+<!doctype html>
+<html lang="tr">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pati Çarşısı · Ses Kataloğu</title>
+<style>
+  :root { color-scheme: light; font: 16px system-ui; color: #322c23; background: #f4ebda }
+  body { max-width: 65rem; margin: 0 auto; padding: 1rem }
+  h1 { font: bold clamp(2rem, 6vw, 3.5rem) Georgia, serif; margin: .6em 0 .3em }
+  header, article { background: #fffaf0; border: 1px solid #d7c5a5; border-radius: 1rem; padding: 1rem }
+  header { position: sticky; top: 0; z-index: 1; box-shadow: 0 4px 18px #3f312014 }
+  .row { display: flex; gap: .65rem; flex-wrap: wrap; align-items: center; margin-bottom: .65rem }
+  [hidden] { display: none }
+  main { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 19rem), 1fr)); gap: .8rem; margin-top: 1rem }
+  h2 { font: bold 1.25rem Georgia, serif; margin: 0 0 .35rem }
+  p { margin: .5rem 0 }
+  button, select, textarea { font: inherit; border: 1px solid #9a896c; border-radius: .55rem; padding: .45rem .6rem; background: #fffdf7; color: inherit }
+  button { cursor: pointer; min-height: 2.5rem }
+  button[data-play] { background: #355648; color: white }
+  button:disabled { cursor: default; opacity: .55 }
+  textarea { box-sizing: border-box; display: block; width: 100%; margin-top: .5rem; resize: vertical }
+  a { color: #355648 }
+  code, small { color: #614d31 }
+  article[data-active="true"] { outline: 2px solid #557568 }
+  @media (max-width: 40rem), (max-height: 32rem) { header { position: static } }
+</style>
+<h1>Pati Çarşısı Ses Kataloğu</h1>
+<header>
+  <div class="row">
+    <label for="category">Kategori</label>
+    <select id="category"></select>
+    <button id="previous">Önceki</button>
+    <button id="next">Sonraki</button>
+    <button id="sequence">Kategoriyi dinle</button>
+    <button id="stop">Durdur</button>
+  </div>
+  <div class="row">
+    <label for="volume">Ses seviyesi</label>
+    <input id="volume" type="range" min="0" max="100" value="55">
+    <output id="level" for="volume">55%</output>
+    <button id="export">Değerlendirmeleri JSON olarak indir</button>
+  </div>
+  <p id="status" role="status">Dinlemek için bir ses seçin.</p>
+  <div id="comparison" class="row" hidden>
+    <label for="track-a">A parçası</label><select id="track-a"></select>
+    <button id="play-a">A’yı dinle</button>
+    <label for="track-b">B parçası</label><select id="track-b"></select>
+    <button id="play-b">B’yi dinle</button>
+  </div>
+</header>
+<main id="cards"></main>
+<script src="catalog.js"></script>
+<script>
+  'use strict';
+  const byId = (id) => document.getElementById(id);
+  const player = new Audio();
+  const catalog = window.patiAudioCatalog;
+  const category = byId('category');
+  const cards = byId('cards');
+  const status = byId('status');
+  const storageKey = 'pati-audio-preview-v1';
+  let reviews = {};
+  try { reviews = JSON.parse(localStorage.getItem(storageKey) || '{}') || {}; } catch {}
+  let active;
+  let selection;
+  let serial = 0;
+  let sequencing = false;
+  const all = 'Tümü';
+  const categories = [all, ...new Set(catalog.map((asset) => asset.category))];
+  for (const name of categories) category.add(new Option(name, name));
+  const music = catalog.filter((asset) => asset.category === 'Müzik' && asset.path);
+  for (const selector of ['track-a', 'track-b']) {
+    for (const track of music) byId(selector).add(new Option(track.name, track.id));
+  }
+  if (music[1]) byId('track-b').value = music[1].id;
+  byId('play-a').onclick = () => void play(music.find((track) => track.id === byId('track-a').value));
+  byId('play-b').onclick = () => void play(music.find((track) => track.id === byId('track-b').value));
+  const shown = () => catalog.filter((asset) => category.value === all || asset.category === category.value);
+  const playable = () => shown().filter((asset) => asset.path);
+  function highlight() {
+    for (const article of cards.children) article.dataset.active = String(article.dataset.id === active?.id);
+  }
+  function stop() {
+    serial++;
+    sequencing = false;
+    active = undefined;
+    player.pause();
+    player.removeAttribute('src');
+    player.load();
+    highlight();
+    status.textContent = 'Oynatma durdu.';
+  }
+  async function play(asset, sequence = false) {
+    if (!asset?.path) return;
+    const request = ++serial;
+    sequencing = sequence;
+    player.pause();
+    active = selection = asset;
+    player.src = '../../' + asset.path;
+    player.volume = byId('volume').value / 100;
+    highlight();
+    status.textContent = 'Yükleniyor · ' + asset.name;
+    try {
+      await player.play();
+      if (request === serial && active) status.textContent = 'Çalıyor · ' + asset.name;
+    } catch {
+      if (request !== serial) return;
+      stop();
+      status.textContent = 'Ses oynatılamadı · ' + asset.name;
+    }
+  }
+  function relative(step, sequence = false) {
+    const assets = playable();
+    const index = assets.indexOf(selection);
+    const next = index === -1 ? (step < 0 ? assets.length - 1 : 0) : index + step;
+    if (assets[next]) void play(assets[next], sequence);
+    else if (sequence) stop();
+  }
+  function save(asset, field, value) {
+    reviews[asset.id] = { ...reviews[asset.id], [field]: value };
+    try { localStorage.setItem(storageKey, JSON.stringify(reviews)); } catch {}
+  }
+  function render() {
+    byId('comparison').hidden = category.value !== 'Müzik' || music.length < 2;
+    cards.replaceChildren();
+    for (const asset of shown()) {
+      const card = document.createElement('article');
+      card.dataset.id = asset.id;
+      const name = document.createElement('h2');
+      name.textContent = asset.name;
+      const id = document.createElement('code');
+      id.textContent = asset.id;
+      const details = document.createElement('p');
+      if (asset.path) {
+        const link = document.createElement('a');
+        link.href = asset.sourceUrl;
+        link.textContent = asset.creator;
+        link.rel = 'noreferrer';
+        details.append(link, ' · ' + asset.license + ' · ' + asset.durationSeconds + ' sn · ' + new Intl.NumberFormat('tr').format(asset.fileSizeBytes) + ' B');
+      } else {
+        details.textContent = 'Planlandı';
+      }
+      const playButton = document.createElement('button');
+      playButton.dataset.play = '';
+      playButton.textContent = 'Oynat';
+      playButton.disabled = !asset.path;
+      playButton.onclick = () => void play(asset);
+      const review = document.createElement('select');
+      review.setAttribute('aria-label', asset.name + ' değerlendirmesi');
+      for (const label of ['Değerlendirilmedi', 'Beğenildi', 'Değiştirilmeli']) review.add(new Option(label, label));
+      review.value = reviews[asset.id]?.rating || 'Değerlendirilmedi';
+      review.onchange = () => save(asset, 'rating', review.value);
+      const notes = document.createElement('textarea');
+      notes.setAttribute('aria-label', asset.name + ' notu');
+      notes.placeholder = 'Dinleme notu';
+      notes.value = reviews[asset.id]?.note || '';
+      notes.oninput = () => save(asset, 'note', notes.value);
+      const actions = document.createElement('div');
+      actions.className = 'row';
+      actions.append(playButton, review);
+      card.append(name, id, details, actions, notes);
+      if (asset.alternatives?.length) {
+        const alternatives = document.createElement('p');
+        alternatives.append('Diğer müzik adayları · ');
+        asset.alternatives.forEach((candidate, index) => {
+          const link = document.createElement('a');
+          link.href = candidate.url;
+          link.textContent = candidate.name;
+          link.rel = 'noreferrer';
+          if (index) alternatives.append(' / ');
+          alternatives.append(link);
+        });
+        card.append(alternatives);
+      }
+      cards.append(card);
+    }
+    highlight();
+  }
+  player.onended = () => sequencing ? relative(1, true) : stop();
+  category.onchange = () => { stop(); selection = undefined; render(); };
+  byId('previous').onclick = () => relative(-1);
+  byId('next').onclick = () => relative(1);
+  byId('sequence').onclick = () => void play(playable()[0], true);
+  byId('stop').onclick = stop;
+  byId('volume').oninput = (event) => {
+    player.volume = event.target.value / 100;
+    byId('level').value = event.target.value + '%';
+  };
+  byId('export').onclick = () => {
+    const url = URL.createObjectURL(new Blob([JSON.stringify(reviews, null, 2)], { type: 'application/json' }));
+    const link = document.createElement('a');
+    link.href = url;
+    link.download = 'pati-carsisi-dinleme-notlari.json';
+    link.click();
+    setTimeout(() => URL.revokeObjectURL(url), 1000);
+  };
+  render();
+</script>
+</html>
