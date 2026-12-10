@@ -1,10 +1,59 @@
 'use client';
 
 import { useState } from 'react';
-import { Music, Sparkles, Trash2, Volume2 } from 'lucide-react';
+import { Music, Sparkles, Trash2, Volume2, type LucideIcon } from 'lucide-react';
 import { useSettingsStore } from '@/stores/use-settings-store';
 import { GameButton } from '../ui/GameButton';
 import { GameModal } from '../ui/GameModal';
+
+function AudioSetting({
+  title, description, volumeLabel, Icon, enabled, volume, onEnabled, onVolume,
+}: {
+  title: string;
+  description: string;
+  volumeLabel: string;
+  Icon: LucideIcon;
+  enabled: boolean;
+  volume: number;
+  onEnabled: (enabled: boolean) => void;
+  onVolume: (volume: number) => void;
+}) {
+  return (
+    <div className="min-w-0 rounded-xl border border-[#E5D4B7] bg-[#F7F0E3] px-3.5 py-2">
+      <label className="flex min-h-11 cursor-pointer items-center justify-between gap-3">
+        <div className="flex min-w-0 items-center gap-2.5">
+          <Icon className="h-5 w-5 shrink-0 text-[#93683F]" aria-hidden="true" />
+          <div className="min-w-0">
+            <p className="text-sm font-semibold text-[#3E3025]">{title}</p>
+            <p className="text-xs text-[#6E5B4B]">{description}</p>
+          </div>
+        </div>
+        <input
+          type="checkbox"
+          aria-label={title}
+          checked={enabled}
+          onChange={(event) => onEnabled(event.currentTarget.checked)}
+          className="h-5 w-5 shrink-0 accent-[#51725D] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#51725D]"
+        />
+      </label>
+      <label className="flex min-h-11 items-center gap-3 has-disabled:opacity-55">
+        <span className="sr-only">{volumeLabel}</span>
+        <input
+          type="range"
+          min="0"
+          max="100"
+          value={volume}
+          disabled={!enabled}
+          onChange={(event) => onVolume(event.currentTarget.valueAsNumber)}
+          className="h-11 min-w-0 flex-1 cursor-pointer rounded-lg accent-[#51725D] focus-visible:outline-2 focus-visible:outline-offset-[-4px] focus-visible:outline-[#51725D] disabled:cursor-default"
+        />
+        <span aria-hidden="true" className="w-10 shrink-0 text-right text-xs font-semibold tabular-nums text-[#5C503D]">
+          {volume}%
+        </span>
+      </label>
+    </div>
+  );
+}
 
 export function SettingsModal({
   open,
@@ -20,10 +69,15 @@ export function SettingsModal({
   const musicEnabled = useSettingsStore((s) => s.musicEnabled);
   const sfxEnabled = useSettingsStore((s) => s.sfxEnabled);
   const animationsEnabled = useSettingsStore((s) => s.animationsEnabled);
+  const musicVolume = useSettingsStore((s) => s.musicVolume);
+  const sfxVolume = useSettingsStore((s) => s.sfxVolume);
   const settingsError = useSettingsStore((s) => s.settingsError);
   const setMusicEnabled = useSettingsStore((s) => s.setMusicEnabled);
   const setSfxEnabled = useSettingsStore((s) => s.setSfxEnabled);
   const setAnimationsEnabled = useSettingsStore((s) => s.setAnimationsEnabled);
+  const setMusicVolume = useSettingsStore((s) => s.setMusicVolume);
+  const setSfxVolume = useSettingsStore((s) => s.setSfxVolume);
+  const resetSettings = useSettingsStore((s) => s.resetSettings);
 
   const [confirmClear, setConfirmClear] = useState(false);
 
@@ -37,6 +91,7 @@ export function SettingsModal({
       title="Ayarlar"
       subtitle="Ses, animasyon ve kayıt tercihleri"
       maxWidthClass="max-w-md"
+      containScroll
       footer={
         <div className="flex justify-end">
           <GameButton
@@ -58,37 +113,26 @@ export function SettingsModal({
           </p>
         )}
 
-        <label className="flex min-h-[52px] items-center justify-between gap-3 rounded-xl border border-[#E5D4B7] bg-[#F7F0E3] px-3.5 py-2.5 cursor-pointer">
-          <div className="flex items-center gap-2.5">
-            <Music className="h-5 w-5 text-[#93683F]" />
-            <div>
-              <p className="text-sm font-semibold text-[#3E3025]">Müzik</p>
-              <p className="text-xs text-[#6E5B4B]">Çarşı içi hafif arka plan melodileri</p>
-            </div>
-          </div>
-          <input
-            type="checkbox"
-            checked={musicEnabled}
-            onChange={(e) => setMusicEnabled(e.target.checked)}
-            className="h-5 w-5 accent-[#51725D]"
-          />
-        </label>
-
-        <label className="flex min-h-[52px] items-center justify-between gap-3 rounded-xl border border-[#E5D4B7] bg-[#F7F0E3] px-3.5 py-2.5 cursor-pointer">
-          <div className="flex items-center gap-2.5">
-            <Volume2 className="h-5 w-5 text-[#93683F]" />
-            <div>
-              <p className="text-sm font-semibold text-[#3E3025]">Ses Efektleri</p>
-              <p className="text-xs text-[#6E5B4B]">Zar, taş hareketi ve işlem sesleri</p>
-            </div>
-          </div>
-          <input
-            type="checkbox"
-            checked={sfxEnabled}
-            onChange={(e) => setSfxEnabled(e.target.checked)}
-            className="h-5 w-5 accent-[#51725D]"
-          />
-        </label>
+        <AudioSetting
+          title="Müzik"
+          description="Arka plan melodileri"
+          volumeLabel="Müzik ses seviyesi"
+          Icon={Music}
+          enabled={musicEnabled}
+          volume={musicVolume}
+          onEnabled={setMusicEnabled}
+          onVolume={setMusicVolume}
+        />
+        <AudioSetting
+          title="Ses Efektleri"
+          description="Zar, taş hareketi ve işlem sesleri"
+          volumeLabel="Efekt ses seviyesi"
+          Icon={Volume2}
+          enabled={sfxEnabled}
+          volume={sfxVolume}
+          onEnabled={setSfxEnabled}
+          onVolume={setSfxVolume}
+        />
 
         <label className="flex min-h-[52px] items-center justify-between gap-3 rounded-xl border border-[#E5D4B7] bg-[#F7F0E3] px-3.5 py-2.5 cursor-pointer">
           <div className="flex items-center gap-2.5">
@@ -107,6 +151,10 @@ export function SettingsModal({
             className="h-5 w-5 accent-[#51725D]"
           />
         </label>
+
+        <GameButton variant="cream" size="sm" onClick={resetSettings}>
+          Ayarları Varsayılana Döndür
+        </GameButton>
 
         {hasSavedGame && (
           <div className="rounded-xl border border-[#E2B5BD] bg-[#FDF6F7] p-3">

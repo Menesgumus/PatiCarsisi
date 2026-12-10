@@ -8,6 +8,8 @@ Phase 1–5 oyun kurallarını, Phase 6.0 düzeltmeleri, Phase 6A–6C işletme 
 
 Son doğrulamada **120/120 birim testi** ve **49/49 Chromium E2E** geçti. TypeScript, ESLint ve üretim derlemesi çıkış kodu 0 ile tamamlandı. Ekran ölçümleri ve test kapsamı [Phase 6D raporunda](PHASE_6D_REPORT.md).
 
+Phase 6E.1 tek hibrit ses motorunu, bağımsız müzik/efekt ayarlarını ve iki özgün teknik fixture’ı ekledi. Son doğrulamada **138/138 birim ve 54/54 Chromium E2E** geçti. TypeScript, ESLint ve üretim derlemesi de geçti. 30 efekt ve altı tema üretim planında. [Phase 6E.1 raporu](PHASE_6E_1_REPORT.md) · [Ses envanteri](AUDIO_ASSET_MANIFEST.md) · [Phase 6E planı](PHASE_6E_IMPLEMENTATION_PLAN.md)
+
 [Merkezi manifest](phase-6-asset-manifest.json) 173 canlı yolu, ölçüleri ve SHA-256 değerlerini içerir. Envanter 34 temel görsel, 30 işletme seviyesi, 20 eşya, 24 geliştirme, 40 şans kartı, 12 ödül kartı, 2 etkinlik, 5 yeni iç mekân ve 6 amblemden oluşur. Temel grubun içinde Pati Kafe ve genel iç mekân bulunur. Kökteki eski manifest ilk görsel paketin tarihsel kaydıdır.
 
 ## Kaynak haritası
@@ -53,4 +55,4 @@ npm run test:e2e
 
 ## Bilinen sınırlar ve sonraki faz
 
-Phase 6D responsive doğrulaması Chromium emülasyonuyla yapıldı. Fiziksel cihaz ve Safari kapsamı açık. Kayıt tek tarayıcı profiline bağlıdır ve sekmeler arası değişikliği store bildirir. Phase 6E ses kapsamı, açık kullanıcı onayı ve temiz, senkronize bir `main` üzerinde başlayabilir. Bu fazda deployment yapılmadı.
+Responsive ve ses altyapısı doğrulaması Chromium üzerinde yapıldı. Fiziksel cihaz, Safari ve işitsel kalite kapsamı açık. Kayıt tek tarayıcı profiline bağlıdır ve sekmeler arası değişikliği store bildirir. Phase 6E.2 efekt üretimi, açık kullanıcı onayı ve temiz, senkronize bir `main` üzerinde başlayabilir.

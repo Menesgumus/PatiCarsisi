@@ -1,0 +1,223 @@
+{
+  "version": 1,
+  "summary": {
+    "plannedSfx": 30,
+    "plannedMusic": 6,
+    "testFixtures": 2,
+    "available": 0
+  },
+  "assets": [
+    {
+      "id": "ui-click",
+      "kind": "sfx",
+      "status": "planned"
+    },
+    {
+      "id": "ui-select",
+      "kind": "sfx",
+      "status": "planned"
+    },
+    {
+      "id": "ui-confirm",
+      "kind": "sfx",
+      "status": "planned"
+    },
+    {
+      "id": "ui-back",
+      "kind": "sfx",
+      "status": "planned"
+    },
+    {
+      "id": "ui-error",
+      "kind": "sfx",
+      "status": "planned"
+    },
+    {
+      "id": "dice-roll",
+      "kind": "sfx",
+      "status": "planned"
+    },
+    {
+      "id": "dice-land",
+      "kind": "sfx",
+      "status": "planned"
+    },
+    {
+      "id": "token-step",
+      "kind": "sfx",
+      "status": "planned"
+    },
+    {
+      "id": "token-arrive",
+      "kind": "sfx",
+      "status": "planned"
+    },
+    {
+      "id": "turn-handover",
+      "kind": "sfx",
+      "status": "planned"
+    },
+    {
+      "id": "start-tile-pass",
+      "kind": "sfx",
+      "status": "planned"
+    },
+    {
+      "id": "coin-gain",
+      "kind": "sfx",
+      "status": "planned"
+    },
+    {
+      "id": "coin-spend",
+      "kind": "sfx",
+      "status": "planned"
+    },
+    {
+      "id": "reputation-gain",
+      "kind": "sfx",
+      "status": "planned"
+    },
+    {
+      "id": "shop-open",
+      "kind": "sfx",
+      "status": "planned"
+    },
+    {
+      "id": "discount-applied",
+      "kind": "sfx",
+      "status": "planned"
+    },
+    {
+      "id": "round-support",
+      "kind": "sfx",
+      "status": "planned"
+    },
+    {
+      "id": "card-draw",
+      "kind": "sfx",
+      "status": "planned"
+    },
+    {
+      "id": "card-reveal",
+      "kind": "sfx",
+      "status": "planned"
+    },
+    {
+      "id": "card-positive",
+      "kind": "sfx",
+      "status": "planned"
+    },
+    {
+      "id": "card-negative",
+      "kind": "sfx",
+      "status": "planned"
+    },
+    {
+      "id": "flower-festival",
+      "kind": "sfx",
+      "status": "planned"
+    },
+    {
+      "id": "night-market",
+      "kind": "sfx",
+      "status": "planned"
+    },
+    {
+      "id": "item-use",
+      "kind": "sfx",
+      "status": "planned"
+    },
+    {
+      "id": "ability-activate",
+      "kind": "sfx",
+      "status": "planned"
+    },
+    {
+      "id": "upgrade-purchase",
+      "kind": "sfx",
+      "status": "planned"
+    },
+    {
+      "id": "level-up",
+      "kind": "sfx",
+      "status": "planned"
+    },
+    {
+      "id": "game-start",
+      "kind": "sfx",
+      "status": "planned"
+    },
+    {
+      "id": "game-victory",
+      "kind": "sfx",
+      "status": "planned"
+    },
+    {
+      "id": "game-draw",
+      "kind": "sfx",
+      "status": "planned"
+    },
+    {
+      "id": "m01",
+      "kind": "music",
+      "status": "planned"
+    },
+    {
+      "id": "m02",
+      "kind": "music",
+      "status": "planned"
+    },
+    {
+      "id": "m03",
+      "kind": "music",
+      "status": "planned"
+    },
+    {
+      "id": "m04",
+      "kind": "music",
+      "status": "planned"
+    },
+    {
+      "id": "m05",
+      "kind": "music",
+      "status": "planned"
+    },
+    {
+      "id": "m06",
+      "kind": "music",
+      "status": "planned"
+    },
+    {
+      "id": "fixture-sfx",
+      "kind": "sfx",
+      "status": "test-fixture",
+      "path": "tests/fixtures/audio/wooden-tap.wav",
+      "container": "wav",
+      "codec": "pcm_s16le",
+      "sampleRateHz": 44100,
+      "channels": 1,
+      "bitDepth": 16,
+      "durationSeconds": 0.16,
+      "fileSizeBytes": 14156,
+      "sha256": "4dd6a42189568e7a0be8cab53550624da46ab20d3ce4367c261ccdbfee0a4706",
+      "source": "original-offline-node-synthesis",
+      "licenseReference": "AUDIO_LICENSES.md"
+    },
+    {
+      "id": "fixture-music",
+      "kind": "music",
+      "status": "test-fixture",
+      "path": "tests/fixtures/audio/music-loop.wav",
+      "container": "wav",
+      "codec": "pcm_s16le",
+      "sampleRateHz": 44100,
+      "channels": 1,
+      "bitDepth": 16,
+      "durationSeconds": 6,
+      "fileSizeBytes": 529244,
+      "sha256": "89651ddd404a2f65dea57ebd8a7f66db1e5c752aeedd69c19f0ed7b55287fefe",
+      "source": "original-offline-node-synthesis",
+      "licenseReference": "AUDIO_LICENSES.md"
+    }
+  ]
+}

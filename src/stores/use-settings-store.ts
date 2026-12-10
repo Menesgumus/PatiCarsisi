@@ -1,11 +1,8 @@
 'use client';
 
 import { create } from 'zustand';
-import {
-  DEFAULT_GAME_SETTINGS,
-  loadSettings,
-  saveSettings,
-} from '@/lib/storage/persistence';
+import { DEFAULT_GAME_SETTINGS, loadSettings, saveSettings } from '@/lib/storage/persistence';
+import { normalizeVolume } from '@/lib/storage/settings-defaults';
 import type { GameSettings } from '@/types';
 
 interface SettingsStoreState extends GameSettings {
@@ -15,63 +12,33 @@ interface SettingsStoreState extends GameSettings {
   setMusicEnabled: (enabled: boolean) => void;
   setSfxEnabled: (enabled: boolean) => void;
   setAnimationsEnabled: (enabled: boolean) => void;
+  setMusicVolume: (volume: number) => void;
+  setSfxVolume: (volume: number) => void;
   resetSettings: () => void;
 }
 
-export const useSettingsStore = create<SettingsStoreState>((set, get) => ({
-  ...DEFAULT_GAME_SETTINGS,
-  hydrated: false,
-  settingsError: null,
+export const useSettingsStore = create<SettingsStoreState>((set, get) => {
+  function updateSettings(patch: Partial<GameSettings>) {
+    const { musicEnabled, sfxEnabled, animationsEnabled, musicVolume, sfxVolume } = get();
+    const next = { musicEnabled, sfxEnabled, animationsEnabled, musicVolume, sfxVolume, ...patch };
+    const result = saveSettings(next);
+    set({ ...next, settingsError: result.ok ? null : result.message });
+  }
 
-  hydrateSettings: () => {
-    const loaded = loadSettings();
-    set({ ...loaded, hydrated: true, settingsError: null });
-  },
-
-  setMusicEnabled: (musicEnabled) => {
-    const next: GameSettings = {
-      musicEnabled,
-      sfxEnabled: get().sfxEnabled,
-      animationsEnabled: get().animationsEnabled,
-    };
-    const res = saveSettings(next);
-    set({
-      musicEnabled,
-      settingsError: res.ok ? null : res.message,
-    });
-  },
-
-  setSfxEnabled: (sfxEnabled) => {
-    const next: GameSettings = {
-      musicEnabled: get().musicEnabled,
-      sfxEnabled,
-      animationsEnabled: get().animationsEnabled,
-    };
-    const res = saveSettings(next);
-    set({
-      sfxEnabled,
-      settingsError: res.ok ? null : res.message,
-    });
-  },
-
-  setAnimationsEnabled: (animationsEnabled) => {
-    const next: GameSettings = {
-      musicEnabled: get().musicEnabled,
-      sfxEnabled: get().sfxEnabled,
-      animationsEnabled,
-    };
-    const res = saveSettings(next);
-    set({
-      animationsEnabled,
-      settingsError: res.ok ? null : res.message,
-    });
-  },
-
-  resetSettings: () => {
-    const res = saveSettings(DEFAULT_GAME_SETTINGS);
-    set({
-      ...DEFAULT_GAME_SETTINGS,
-      settingsError: res.ok ? null : res.message,
-    });
-  },
-}));
+  return {
+    ...DEFAULT_GAME_SETTINGS,
+    hydrated: false,
+    settingsError: null,
+    hydrateSettings: () => set({ ...loadSettings(), hydrated: true, settingsError: null }),
+    setMusicEnabled: (musicEnabled) => updateSettings({ musicEnabled }),
+    setSfxEnabled: (sfxEnabled) => updateSettings({ sfxEnabled }),
+    setAnimationsEnabled: (animationsEnabled) => updateSettings({ animationsEnabled }),
+    setMusicVolume: (volume) => updateSettings({
+      musicVolume: normalizeVolume(volume, DEFAULT_GAME_SETTINGS.musicVolume),
+    }),
+    setSfxVolume: (volume) => updateSettings({
+      sfxVolume: normalizeVolume(volume, DEFAULT_GAME_SETTINGS.sfxVolume),
+    }),
+    resetSettings: () => updateSettings(DEFAULT_GAME_SETTINGS),
+  };
+});

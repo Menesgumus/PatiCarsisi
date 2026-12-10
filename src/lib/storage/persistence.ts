@@ -5,7 +5,10 @@ import {
   SETTINGS_STORAGE_KEY,
 } from './keys';
 import { migrateSaveEnvelope } from './migration';
+import { DEFAULT_GAME_SETTINGS } from './settings-defaults';
 import { validateGameSettings } from './validator';
+
+export { DEFAULT_GAME_SETTINGS } from './settings-defaults';
 
 export interface StorageLike {
   getItem: (key: string) => string | null;
@@ -22,12 +25,6 @@ function resolveStorage(customStorage?: StorageLike): StorageLike | null {
     return null;
   }
 }
-
-export const DEFAULT_GAME_SETTINGS: GameSettings = {
-  musicEnabled: true,
-  sfxEnabled: true,
-  animationsEnabled: true,
-};
 
 export function loadSaveEnvelope(
   customStorage?: StorageLike,

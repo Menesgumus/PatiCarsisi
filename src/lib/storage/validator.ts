@@ -21,6 +21,7 @@ import type {
   TurnPhase,
 } from '@/types';
 import { SAVE_SCHEMA_VERSION } from './keys';
+import { DEFAULT_GAME_SETTINGS, normalizeVolume } from './settings-defaults';
 
 export const VALID_PHASES = new Set<TurnPhase>([
   'SETUP',
@@ -460,5 +461,7 @@ export function validateGameSettings(raw: unknown): GameSettings | null {
     musicEnabled: raw.musicEnabled,
     sfxEnabled: raw.sfxEnabled,
     animationsEnabled: raw.animationsEnabled,
+    musicVolume: normalizeVolume(raw.musicVolume, DEFAULT_GAME_SETTINGS.musicVolume),
+    sfxVolume: normalizeVolume(raw.sfxVolume, DEFAULT_GAME_SETTINGS.sfxVolume),
   };
 }

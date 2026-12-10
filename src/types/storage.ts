@@ -12,6 +12,8 @@ export interface GameSettings {
   musicEnabled: boolean;
   sfxEnabled: boolean;
   animationsEnabled: boolean;
+  musicVolume: number;
+  sfxVolume: number;
 }
 
 export type StorageErrorCode =

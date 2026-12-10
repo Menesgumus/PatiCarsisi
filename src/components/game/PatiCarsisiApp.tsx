@@ -3,6 +3,7 @@
 import { useEffect, useState } from 'react';
 import { AlertTriangle, RefreshCw } from 'lucide-react';
 import { useHasHydrated } from '@/hooks/use-hydrated';
+import { mountAudioLifecycle } from '@/lib/audio/audio-lifecycle';
 import { useGameStore } from '@/stores/use-game-store';
 import { useSettingsStore } from '@/stores/use-settings-store';
 import { GameButton } from '../ui/GameButton';
@@ -41,7 +42,11 @@ export function PatiCarsisiApp() {
   useEffect(() => {
     hydrateSettings();
     const cleanup = hydrateFromStorage();
-    return cleanup;
+    const cleanupAudio = mountAudioLifecycle();
+    return () => {
+      cleanupAudio();
+      cleanup();
+    };
   }, [hydrateFromStorage, hydrateSettings]);
 
   const handleRequestNewGame = () => {
