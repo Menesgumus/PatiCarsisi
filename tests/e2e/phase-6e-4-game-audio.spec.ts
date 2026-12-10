@@ -263,16 +263,16 @@ test('wires live menu, setup, starting roll, gameplay, shop, ability cancel/use,
   await expect.poll(() => audioRequests).toContain('/assets/sounds/sfx/progression/game-start.wav');
   await expect
     .poll(async () => (await getTelemetry(page)).currentMusicSrc)
-    .toContain('/assets/sounds/music/m02.mp3');
+    .toContain('/assets/sounds/music/m02.m4a');
 
   // Accept handover -> m02 continues without restarting
   const m02PlaysBeforeHandover = (await getTelemetry(page)).musicPlayCalls.filter((c) =>
-    c.src.includes('m02.mp3'),
+    c.src.includes('m02.m4a'),
   ).length;
   await page.getByTestId('handover-ready-btn').click();
   await expect(page.getByTestId('game-screen')).toBeVisible();
   expect(
-    (await getTelemetry(page)).musicPlayCalls.filter((c) => c.src.includes('m02.mp3')).length,
+    (await getTelemetry(page)).musicPlayCalls.filter((c) => c.src.includes('m02.m4a')).length,
   ).toBe(m02PlaysBeforeHandover);
 
   // Verify passive music tracks were never requested
@@ -359,7 +359,7 @@ test('covers shop open/buy, ability cancel vs activate, level-up, card reveal, a
   await expect(page.getByTestId('game-screen')).toBeVisible();
   await expect
     .poll(async () => (await getTelemetry(page)).currentMusicSrc)
-    .toContain('/assets/sounds/music/m02.mp3');
+    .toContain('/assets/sounds/music/m02.m4a');
 
   // Cancel signature ability -> NO ability-activate sound
   await page.getByTestId('open-business-ability-btn').click();
@@ -377,7 +377,7 @@ test('covers shop open/buy, ability cancel vs activate, level-up, card reveal, a
 
   // Open upgrade shop -> shop-open plays, m02 does not restart; buy 3rd upgrade -> level-up plays once
   const m02BeforeShop = (await getTelemetry(page)).musicPlayCalls.filter((c) =>
-    c.src.includes('m02.mp3'),
+    c.src.includes('m02.m4a'),
   ).length;
   await page.getByTestId('panel-open-upgrade-shop-btn').click();
   await expect(page.getByTestId('upgrade-shop-modal')).toBeVisible();
@@ -385,7 +385,7 @@ test('covers shop open/buy, ability cancel vs activate, level-up, card reveal, a
     .poll(() => audioRequests)
     .toContain('/assets/sounds/sfx/economy/shop-open.wav');
   expect(
-    (await getTelemetry(page)).musicPlayCalls.filter((c) => c.src.includes('m02.mp3')).length,
+    (await getTelemetry(page)).musicPlayCalls.filter((c) => c.src.includes('m02.m4a')).length,
   ).toBe(m02BeforeShop);
 
   await page.getByTestId('upgrade-buy-btn-U08').click();
@@ -560,7 +560,7 @@ test('respects animationsEnabled=false, independent mute, rapid toggles, and tol
   await musicToggle.check();
   await expect
     .poll(async () => (await getTelemetry(page)).currentMusicSrc)
-    .toContain('/assets/sounds/music/m02.mp3');
+    .toContain('/assets/sounds/music/m02.m4a');
 
   expect(pageErrors).toEqual([]);
 });
@@ -669,8 +669,54 @@ test('suppresses rehydrated auto-completed movement audio on resume and pauses c
   // Background pagehide pauses music cleanly and pageshow resumes it
   await expect
     .poll(async () => (await getTelemetry(page)).currentMusicSrc)
-    .toContain('/assets/sounds/music/m02.mp3');
+    .toContain('/assets/sounds/music/m02.m4a');
   await expect.poll(async () => (await getTelemetry(page)).currentMusicTime).toBeGreaterThan(0);
+
+  // Verify 3 consecutive accelerated M02 loop wraps without pause, stalled, or track restart
+  const m02PlayCallsBeforeWrap = (await getTelemetry(page)).musicPlayCalls.filter((c) =>
+    c.src.includes('m02.m4a'),
+  ).length;
+  const wrapResult = await page.evaluate(async () => {
+    const t = (window as unknown as Record<string, unknown>).__audioTelemetry as {
+      lastMedia: HTMLAudioElement | null;
+    };
+    const audio = t.lastMedia;
+    if (!audio) throw new Error('Missing M02 audio element');
+    const unexpected: string[] = [];
+    const onUnexpected = (ev: Event) => unexpected.push(ev.type);
+    audio.addEventListener('pause', onUnexpected);
+    audio.addEventListener('stalled', onUnexpected);
+    audio.addEventListener('ended', onUnexpected);
+
+    const wraps: number[] = [];
+    for (let i = 0; i < 3; i++) {
+      audio.currentTime = Math.max(0, audio.duration - 0.35);
+      const t0 = performance.now();
+      await new Promise<void>((resolve, reject) => {
+        const timer = window.setTimeout(() => reject(new Error(`Wrap ${i + 1} timeout`)), 4000);
+        const tick = () => {
+          if (audio.currentTime < 1.0 && performance.now() - t0 > 180) {
+            window.clearTimeout(timer);
+            wraps.push(Number(audio.currentTime.toFixed(3)));
+            resolve();
+          } else {
+            requestAnimationFrame(tick);
+          }
+        };
+        requestAnimationFrame(tick);
+      });
+    }
+    audio.removeEventListener('pause', onUnexpected);
+    audio.removeEventListener('stalled', onUnexpected);
+    audio.removeEventListener('ended', onUnexpected);
+    return { wraps, unexpected };
+  });
+  expect(wrapResult.wraps).toHaveLength(3);
+  expect(wrapResult.unexpected).toEqual([]);
+  expect(
+    (await getTelemetry(page)).musicPlayCalls.filter((c) => c.src.includes('m02.m4a')).length,
+  ).toBe(m02PlayCallsBeforeWrap);
+
   await expect.poll(async () => (await getTelemetry(page)).currentMusicPaused).toBe(false);
   await page.evaluate(() =>
     window.dispatchEvent(new PageTransitionEvent('pagehide', { persisted: true })),

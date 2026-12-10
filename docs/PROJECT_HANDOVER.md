@@ -12,7 +12,9 @@ Phase 6E.1 tek hibrit ses motorunu, bağımsız müzik/efekt ayarlarını ve iki
 
 Phase 6E.2 ve 6E.3’te 30 hazır efekt ve altı hazır müzik eklendi. Varlıkların kaynakları, CC0/CC BY koşulları ve SHA-256 değerleri ses manifestinde. İki teknik fixture korunuyor. Son doğrulama **139/139 birim ve 55/55 Chromium E2E**. [Hazır ses koleksiyonu raporu](PHASE_6E_2_3_REPORT.md) · [Dinleme kataloğu](audio-preview/index.html) · [Lisanslar](AUDIO_LICENSES.md)
 
-Phase 6E.4, mevcut hibrit ses motorunu tek istemci köprüsü ve saf TypeScript olay eşleyicisiyle gerçek oyun olaylarına, UI etkileşimlerine, görünür piyon adımlarına ve `m01`/`m02`/`m06` müzik sahnelerine bağladı (`m03`/`m04`/`m05` katalogda pasif). İlk güvenilir tıklama unlock yarışı giderildi, pass-and-play ses gizliliği ile rehydration sessizliği eklendi ve Ayarlar içine daraltılabilir CC BY 4.0 atıf bölümü yerleştirildi. Son doğrulama **154/154 birim ve 60/60 Chromium E2E**, 173 WebP ve 36 ses SHA-256 eşleşmesi tam, oyun motoru ve kayıt şeması **v5** değişmedi. [Phase 6E.4 raporu](PHASE_6E_4_REPORT.md) · [Ses olay haritası](AUDIO_EVENT_MAPPING.md)
+Phase 6E.4, mevcut hibrit ses motorunu tek istemci köprüsü ve saf TypeScript olay eşleyicisiyle gerçek oyun olaylarına, UI etkileşimlerine, görünür piyon adımlarına ve `m01`/`m02`/`m06` müzik sahnelerine bağladı (`m03`/`m04`/`m05` katalogda pasif). İlk güvenilir tıklama unlock yarışı giderildi, pass-and-play ses gizliliği ile rehydration sessizliği eklendi ve Ayarlar içine daraltılabilir CC BY 4.0 atıf bölümü yerleştirildi. [Phase 6E.4 raporu](PHASE_6E_4_REPORT.md) · [Ses olay haritası](AUDIO_EVENT_MAPPING.md)
+
+Phase 6E.5, `m02` (*Calm fireplace guitar song*) sonundaki 3,48 sn sönümlenme/sessizliği temizleyip 2,00 sn equal-power crossfade ile 192 kbps AAC-LC `m02.m4a` (`97,57 sn`, `0,03 dB` dikiş farkı) üreterek döngü kesintisini çözdü; kullanıcı yerel dinlemede M02 düzeltmesini ve genel ses deneyimini onayladı. Son doğrulama **154/154 birim ve 60/60 Chromium E2E**, 173 WebP ve 36 ses SHA-256 eşleşmesi tam, oyun motoru ve kayıt şeması **v5** değişmedi. [Phase 6E.5 raporu](PHASE_6E_5_REPORT.md) · [Phase 6E nihai raporu](PHASE_6E_FINAL_REPORT.md)
 
 [Merkezi manifest](phase-6-asset-manifest.json) 173 canlı yolu, ölçüleri ve SHA-256 değerlerini içerir. Envanter 34 temel görsel, 30 işletme seviyesi, 20 eşya, 24 geliştirme, 40 şans kartı, 12 ödül kartı, 2 etkinlik, 5 yeni iç mekân ve 6 amblemden oluşur. Temel grubun içinde Pati Kafe ve genel iç mekân bulunur. Kökteki eski manifest ilk görsel paketin tarihsel kaydıdır.
 
@@ -60,4 +62,4 @@ npm run test:e2e
 
 ## Bilinen sınırlar ve sonraki faz
 
-Responsive ve ses doğrulaması Chromium üzerinde yapıldı. Fiziksel cihaz, Safari, `m02` kesintisiz döngü dikişi ve 36 varlığın işitsel kalite onayı manuel QA kapısı olarak açıktır (Phase 6E.5). Kayıt tek tarayıcı profiline bağlıdır ve sekmeler arası değişikliği store bildirir.
+Responsive ve ses doğrulaması Chromium üzerinde yapıldı. Safari (macOS/iOS) ve fiziksel mobil cihaz doğrulamaları yayın öncesi manuel QA listesinde açıktır; `m02` kesintisiz döngüsü ve genel ses deneyimi kullanıcı tarafından yerel uygulamada onaylandı. Sıradaki faz **Phase 6F — Premium Animations & Visual Effects** açık kullanıcı onayıyla başlar. Kayıt tek tarayıcı profiline bağlıdır ve sekmeler arası değişikliği store bildirir.

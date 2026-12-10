@@ -47,7 +47,7 @@ export const AUDIO_ASSETS: Readonly<Record<SfxId | MusicId, AudioAsset>> = {
   'game-victory': { kind: 'sfx', status: 'available', url: '/assets/sounds/sfx/progression/game-victory.wav' },
   'game-draw': { kind: 'sfx', status: 'available', url: '/assets/sounds/sfx/progression/game-draw.wav' },
   'm01': { kind: 'music', status: 'available', url: '/assets/sounds/music/m01.ogg' },
-  'm02': { kind: 'music', status: 'available', url: '/assets/sounds/music/m02.mp3' },
+  'm02': { kind: 'music', status: 'available', url: '/assets/sounds/music/m02.m4a' },
   'm03': { kind: 'music', status: 'available', url: '/assets/sounds/music/m03.ogg' },
   'm04': { kind: 'music', status: 'available', url: '/assets/sounds/music/m04.mp3' },
   'm05': { kind: 'music', status: 'available', url: '/assets/sounds/music/m05.ogg' },

@@ -354,12 +354,12 @@ window.patiAudioCatalog = [
     "id": "m02",
     "name": "Çarşıda Bir Sabah · Calm fireplace guitar song",
     "category": "Müzik",
-    "path": "public/assets/sounds/music/m02.mp3",
+    "path": "public/assets/sounds/music/m02.m4a",
     "sourceUrl": "https://opengameart.org/content/calm-fireplace-guitar-song",
     "creator": "ShggothSlave",
     "license": "CC0-1.0",
-    "durationSeconds": 103.028,
-    "fileSizeBytes": 2474571,
+    "durationSeconds": 97.57,
+    "fileSizeBytes": 2359337,
     "alternatives": [
       {
         "name": "A Small Fire Will Do",

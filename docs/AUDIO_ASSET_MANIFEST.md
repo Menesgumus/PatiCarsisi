@@ -35,12 +35,12 @@
 | `game-victory` | Galibiyet | `jingles_PIZZI14.ogg` | [Kenney](https://kenney.nl/assets/music-jingles) | CC0-1.0 | 0,872 | 76.950 |
 | `game-draw` | Beraberlik | `jingles_PIZZI15.ogg` | [Kenney](https://kenney.nl/assets/music-jingles) | CC0-1.0 | 0,736 | 64.984 |
 | `m01` | Pati Çarşısı · Through the Snow | `BGM_Snow_Theme_Loop.ogg` | [Cleyton Kauffman](https://opengameart.org/content/snow-theme) | CC0-1.0 | 24,935 | 1.012.749 |
-| `m02` | Çarşıda Bir Sabah · Calm fireplace guitar song | `calm_fireplace_guitar_song_0.mp3` | [ShggothSlave](https://opengameart.org/content/calm-fireplace-guitar-song) | CC0-1.0 | 103,028 | 2.474.571 |
+| `m02` | Çarşıda Bir Sabah · Calm fireplace guitar song | `calm_fireplace_guitar_song_0.mp3` | [ShggothSlave](https://opengameart.org/content/calm-fireplace-guitar-song) | CC0-1.0 | 97,57 | 2.359.337 |
 | `m03` | Dükkânların Sıcaklığı · Buy Something! | `Buy Something!.ogg` | [Cleyton Kauffman](https://opengameart.org/content/shop-theme) | CC0-1.0 | 88 | 3.564.380 |
 | `m04` | Bahar Festivali · Springly Sprigs | `springly_sprigs.mp3` | [troubadour](https://opengameart.org/content/fantasy-song-pack-volume-1) | CC0-1.0 | 142,212 | 3.340.593 |
 | `m05` | Gece Pazarı · Forest Whisper | `Forest Whisper.ogg` | [Cleyton Kauffman](https://opengameart.org/content/forest-whisper-theme) | CC0-1.0 | 82,286 | 2.001.071 |
 | `m06` | Mönes & Pril · Regret - Short Emotional Piano | `piano_nostalgia.mp3` | [Wolfgang_](https://opengameart.org/content/regret-short-emotional-piano) | CC0-1.0 | 49,293 | 1.973.898 |
 
-Efektler 44.100 Hz mono 16 bit PCM WAV. Müzik kaynak MP3 veya Ogg Vorbis kodlamasında. Dosya yolları, teknik veri, kaynak bağlantıları, varsa kaynak commit SHA’sı, düzenlemeler, atıflar ve tam SHA-256 değerleri [JSON envanterinde](audio-asset-manifest.json).
+Efektler 44.100 Hz mono 16 bit PCM WAV. Müzik kaynak MP3, Ogg Vorbis veya (`m02` için Phase 6E.5 kesintisiz döngü düzenlemesi sonrası) 192 kbps AAC-LC M4A kodlamasında. Dosya yolları, teknik veri, kaynak bağlantıları, varsa kaynak commit SHA’sı, düzenlemeler, atıflar ve tam SHA-256 değerleri [JSON envanterinde](audio-asset-manifest.json).
 
 Önceki iki [teknik fixture](../tests/fixtures/audio/) dosyası korunuyor. [Lisans ve atıf](AUDIO_LICENSES.md) · [Dinleme kataloğu](audio-preview/index.html) · [Görsel envanteri](PHASE_6_ASSET_MANIFEST.md)
